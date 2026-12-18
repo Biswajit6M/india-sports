@@ -1,0 +1,943 @@
+{
+ "medals": {
+  "updatedAt": "2026-12-17T17:48:00Z",
+  "source": "https://kiyg.telangana.gov.in/kimedaltally",
+  "table": [
+   {
+    "team": "Maharashtra",
+    "g": 43,
+    "s": 15,
+    "b": 28,
+    "t": 86
+   },
+   {
+    "team": "Haryana",
+    "g": 28,
+    "s": 10,
+    "b": 11,
+    "t": 49
+   },
+   {
+    "team": "Karnataka",
+    "g": 10,
+    "s": 20,
+    "b": 12,
+    "t": 42
+   },
+   {
+    "team": "Tamil Nadu",
+    "g": 9,
+    "s": 16,
+    "b": 14,
+    "t": 39
+   },
+   {
+    "team": "Manipur",
+    "g": 9,
+    "s": 12,
+    "b": 16,
+    "t": 37
+   },
+   {
+    "team": "Rajasthan",
+    "g": 9,
+    "s": 8,
+    "b": 4,
+    "t": 21
+   },
+   {
+    "team": "West Bengal",
+    "g": 6,
+    "s": 7,
+    "b": 9,
+    "t": 22
+   },
+   {
+    "team": "Telangana",
+    "g": 5,
+    "s": 7,
+    "b": 15,
+    "t": 27
+   },
+   {
+    "team": "Uttar Pradesh",
+    "g": 5,
+    "s": 7,
+    "b": 8,
+    "t": 20
+   },
+   {
+    "team": "Assam",
+    "g": 4,
+    "s": 8,
+    "b": 8,
+    "t": 20
+   },
+   {
+    "team": "Punjab",
+    "g": 3,
+    "s": 6,
+    "b": 11,
+    "t": 20
+   },
+   {
+    "team": "Tripura",
+    "g": 3,
+    "s": 4,
+    "b": 5,
+    "t": 12
+   },
+   {
+    "team": "Andhra Pradesh",
+    "g": 3,
+    "s": 3,
+    "b": 5,
+    "t": 11
+   },
+   {
+    "team": "Odisha",
+    "g": 3,
+    "s": 3,
+    "b": 4,
+    "t": 10
+   },
+   {
+    "team": "Delhi",
+    "g": 2,
+    "s": 3,
+    "b": 6,
+    "t": 11
+   },
+   {
+    "team": "Andaman and Nicobar Islands",
+    "g": 2,
+    "s": 3,
+    "b": 0,
+    "t": 5
+   },
+   {
+    "team": "Uttarakhand",
+    "g": 2,
+    "s": 1,
+    "b": 5,
+    "t": 8
+   },
+   {
+    "team": "Gujarat",
+    "g": 2,
+    "s": 0,
+    "b": 6,
+    "t": 8
+   },
+   {
+    "team": "Chandigarh",
+    "g": 2,
+    "s": 0,
+    "b": 4,
+    "t": 6
+   },
+   {
+    "team": "Madhya Pradesh",
+    "g": 1,
+    "s": 4,
+    "b": 8,
+    "t": 13
+   },
+   {
+    "team": "Jammu and Kashmir",
+    "g": 1,
+    "s": 2,
+    "b": 5,
+    "t": 8
+   },
+   {
+    "team": "Bihar",
+    "g": 1,
+    "s": 0,
+    "b": 0,
+    "t": 1
+   },
+   {
+    "team": "Kerala",
+    "g": 0,
+    "s": 5,
+    "b": 2,
+    "t": 7
+   },
+   {
+    "team": "Himachal Pradesh",
+    "g": 0,
+    "s": 3,
+    "b": 2,
+    "t": 5
+   },
+   {
+    "team": "Arunachal Pradesh",
+    "g": 0,
+    "s": 2,
+    "b": 2,
+    "t": 4
+   },
+   {
+    "team": "Chhattisgarh",
+    "g": 0,
+    "s": 2,
+    "b": 1,
+    "t": 3
+   },
+   {
+    "team": "Mizoram",
+    "g": 0,
+    "s": 1,
+    "b": 0,
+    "t": 1
+   },
+   {
+    "team": "Puducherry",
+    "g": 0,
+    "s": 1,
+    "b": 0,
+    "t": 1
+   },
+   {
+    "team": "Jharkhand",
+    "g": 0,
+    "s": 0,
+    "b": 2,
+    "t": 2
+   }
+  ]
+ },
+ "stars": {
+  "after": "after Day 7",
+  "items": [
+   {
+    "who": "Aditi Hegde and Saanvi Deshwal (Maharashtra)",
+    "text": "seven swimming golds each."
+   },
+   {
+    "who": "Nishad Naravane (Maharashtra)",
+    "text": "gymnastics all-round gold, then three more on pommel horse, rings and parallel bars."
+   },
+   {
+    "who": "Gunjan (Haryana)",
+    "text": "Youth Olympic boxing champion wins 48kg gold 5-0, one of 11 boxing golds for her state."
+   },
+   {
+    "who": "Telangana women",
+    "text": "the hosts' first basketball title, 85-52 over Tamil Nadu."
+   },
+   {
+    "who": "Tamil Nadu shuttlers",
+    "text": "all four badminton golds."
+   },
+   {
+    "who": "Lokesh Choudhary (Rajasthan)",
+    "text": "cycling hat-trick in the time trial, team sprint and individual pursuit."
+   }
+  ]
+ },
+ "results": [
+  {
+   "date": "17 Dec",
+   "sport": "Shooting",
+   "event": "Boys' 10m air pistol",
+   "winner": "Shubham Chauhan (Haryana)",
+   "score": "241",
+   "note": "One point ahead of state teammate Jatin Chaudhary (240).",
+   "video": "",
+   "sourceUrl": "https://openthemagazine.com/sports/khelo-india-youth-games-2026-haryana-shooters-strike-gold-as-young-talent-shines-in-telangana"
+  },
+  {
+   "date": "17 Dec",
+   "sport": "Shooting",
+   "event": "Girls' 10m air pistol",
+   "winner": "Himanshi (Haryana)",
+   "score": "241.2",
+   "note": "Raman Rana of Uttar Pradesh took silver with 239.4.",
+   "video": "",
+   "sourceUrl": "https://openthemagazine.com/sports/khelo-india-youth-games-2026-haryana-shooters-strike-gold-as-young-talent-shines-in-telangana"
+  },
+  {
+   "date": "17 Dec",
+   "sport": "Table tennis",
+   "event": "Boys' singles",
+   "winner": "Ritvik Gupta (Delhi)",
+   "score": "6-11, 12-10, 11-8, 11-8, 11-8",
+   "note": "Beat Rupam Sarkar of West Bengal after losing the first game.",
+   "video": "",
+   "sourceUrl": "https://openthemagazine.com/sports/khelo-india-youth-games-2026-haryana-shooters-strike-gold-as-young-talent-shines-in-telangana"
+  },
+  {
+   "date": "17 Dec",
+   "sport": "Table tennis",
+   "event": "Girls' singles",
+   "winner": "Hansini M (Tamil Nadu)",
+   "score": "8-11, 11-6, 11-5, 11-2, 11-9",
+   "note": "Came from a game down against Avisha Karmakar of West Bengal.",
+   "video": "",
+   "sourceUrl": "https://openthemagazine.com/sports/khelo-india-youth-games-2026-haryana-shooters-strike-gold-as-young-talent-shines-in-telangana"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Basketball",
+   "event": "Women's final",
+   "winner": "Telangana",
+   "score": "85-52",
+   "note": "Beat Tamil Nadu for the hosts' first basketball title.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Basketball",
+   "event": "Men's final",
+   "winner": "Rajasthan",
+   "score": "79-75",
+   "note": "Beat Tamil Nadu in the final; Delhi took bronze.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Women's 45-48kg",
+   "winner": "Gunjan (Haryana)",
+   "score": "5-0",
+   "note": "The Youth Olympic champion beat Monika Doley of Assam.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Women's 48-51kg",
+   "winner": "Zinat Shaikh (Maharashtra)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Women's 51-54kg",
+   "winner": "Jannat (Haryana)",
+   "score": "5-0",
+   "note": "Beat Radhika of Himachal Pradesh.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Women's 54-57kg",
+   "winner": "Cheshta Yaduvanshi (Haryana)",
+   "score": "3-2",
+   "note": "Split decision over state teammate Prachi.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Women's 57-60kg",
+   "winner": "Harsika (Haryana)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Women's 60-65kg",
+   "winner": "Riya Joshi (Uttarakhand)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Women's 65-70kg",
+   "winner": "Bareena (Jammu and Kashmir)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Women's 70-75kg",
+   "winner": "Anshika (Haryana)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Women's 75-80kg",
+   "winner": "Prachi Khatri (Chandigarh)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Women's 80kg+",
+   "winner": "Anushka Duhan (Haryana)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Men's 47-50kg",
+   "winner": "Chatla Shreyans (Telangana)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Men's 50-55kg",
+   "winner": "Udham Singh Raghav (Haryana)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Men's 55-60kg",
+   "winner": "Yogeshwar Nagar (Delhi)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Men's 60-65kg",
+   "winner": "Sunil Kumar G (Tamil Nadu)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Men's 65-70kg",
+   "winner": "Vaibhav (Haryana)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Men's 70-75kg",
+   "winner": "Kunal (Haryana)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Men's 75-80kg",
+   "winner": "Kunal (Haryana)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Men's 80-85kg",
+   "winner": "Saif Ali (Rajasthan)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Men's 85-90kg",
+   "winner": "Devansh (Haryana)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Boxing",
+   "event": "Men's 90kg+",
+   "winner": "Loven Gulia (Chandigarh)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Swimming",
+   "event": "Women's 1500m freestyle",
+   "winner": "Aditi Hegde (Maharashtra)",
+   "score": "17:49.50",
+   "note": "Her seventh gold of the Games.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Swimming",
+   "event": "Women's 50m breaststroke",
+   "winner": "Saanvi Deshwal (Maharashtra)",
+   "score": "34.11",
+   "note": "She also finishes with seven golds.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Swimming",
+   "event": "Women's 50m freestyle",
+   "winner": "Charita Phanindranath (Karnataka)",
+   "score": "26.44",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Swimming",
+   "event": "Women's 200m butterfly",
+   "winner": "Dakshina Joshi (Rajasthan)",
+   "score": "2:23.24",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Swimming",
+   "event": "Men's 50m freestyle",
+   "winner": "Archit Morvekar (Maharashtra)",
+   "score": "24.09",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Swimming",
+   "event": "Men's 50m breaststroke",
+   "winner": "Nitheesh MS (Tamil Nadu)",
+   "score": "29.86",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Swimming",
+   "event": "Men's 200m butterfly",
+   "winner": "Mongam Yagna Sai (Andhra Pradesh)",
+   "score": "2:08.19",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Swimming",
+   "event": "Men's 4x100m freestyle relay",
+   "winner": "Maharashtra",
+   "score": "3:34.26",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "16 Dec",
+   "sport": "Weightlifting",
+   "event": "Women's +77kg",
+   "winner": "Vashanvi (Haryana)",
+   "score": "202kg",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-day-6-results-aditi-hegde-saanvi-deshwal-win-7-golds-each-462115.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Badminton",
+   "event": "Boys' singles",
+   "winner": "K R Suhaas (Tamil Nadu)",
+   "score": "10-15, 15-7, 15-12",
+   "note": "Came from a game down against Aayush Adey of Maharashtra.",
+   "video": "",
+   "sourceUrl": "https://telanganatoday.com/telangana-win-four-silver-at-kiyg"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Badminton",
+   "event": "Girls' singles",
+   "winner": "Adarshini Shri NB (Tamil Nadu)",
+   "score": "15-13, 15-11",
+   "note": "Beat the top seed from Telangana in the final.",
+   "video": "",
+   "sourceUrl": "https://telanganatoday.com/telangana-win-four-silver-at-kiyg"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Badminton",
+   "event": "Boys' doubles",
+   "winner": "Nikhil Jaikumar / Kaveyugan Kalaiselvi Alagaraj (Tamil Nadu)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Badminton",
+   "event": "Girls' doubles",
+   "winner": "Anushkaa Jennifer AS / Dheeshitha Singha Gopinath Singh (Tamil Nadu)",
+   "score": "",
+   "note": "Completes a Tamil Nadu sweep of all four badminton golds.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Rowing",
+   "event": "Men's coxless pair",
+   "winner": "Dakshit / Lucky Singh (Haryana)",
+   "score": "7:55.1",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Rowing",
+   "event": "Men's double scull",
+   "winner": "Deepesh Kumar / Chintu (Haryana)",
+   "score": "7:28.5",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Rowing",
+   "event": "Men's coxless four",
+   "winner": "Haryana",
+   "score": "6:53.0",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Rowing",
+   "event": "Men's single scull",
+   "winner": "Ekamjot Singh Gill (Punjab)",
+   "score": "8:04.9",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Rowing",
+   "event": "Men's quadruple scull",
+   "winner": "Uttar Pradesh",
+   "score": "6:48.2",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Rowing",
+   "event": "Women's coxless pair",
+   "winner": "Kumkum / Palak Chahal (Haryana)",
+   "score": "8:55.3",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Rowing",
+   "event": "Women's coxless four",
+   "winner": "Haryana",
+   "score": "8:07.3",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Rowing",
+   "event": "Women's quadruple scull",
+   "winner": "Haryana",
+   "score": "7:45.0",
+   "note": "One of six rowing golds for Haryana on the day.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Rowing",
+   "event": "Women's double scull",
+   "winner": "Leitanthem Roshibina Devi / Swevia Heisnam (Manipur)",
+   "score": "8:35.7",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Gymnastics",
+   "event": "Men's pommel horse, rings and parallel bars",
+   "winner": "Nishad Naravane (Maharashtra)",
+   "score": "3 golds",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Gymnastics",
+   "event": "Men's floor, vault and horizontal bar",
+   "winner": "Yatharth Kesharwani (Uttar Pradesh)",
+   "score": "3 golds",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Gymnastics",
+   "event": "Women's balance beam and floor",
+   "winner": "Shreyanshi Roy (Tripura)",
+   "score": "2 golds",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Gymnastics",
+   "event": "Women's vault",
+   "winner": "Ravina (Rajasthan)",
+   "score": "12.150",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Gymnastics",
+   "event": "Women's uneven bars",
+   "winner": "Paromita Bera (West Bengal)",
+   "score": "10.767",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Swimming",
+   "event": "Men's 200m individual medley",
+   "winner": "Arnav Kadu (Maharashtra)",
+   "score": "2:09.42",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Swimming",
+   "event": "Men's 200m backstroke",
+   "winner": "Samarth Gowda BS (Karnataka)",
+   "score": "2:08.39",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Swimming",
+   "event": "Men's 800m freestyle",
+   "winner": "Sharan S (Karnataka)",
+   "score": "8:26.93",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Swimming",
+   "event": "Women's 200m individual medley",
+   "winner": "Saanvi Deshwal (Maharashtra)",
+   "score": "2:20.68",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Swimming",
+   "event": "Women's 200m backstroke",
+   "winner": "Naisha (Karnataka)",
+   "score": "2:24.04",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Table tennis",
+   "event": "Men's doubles",
+   "winner": "Rupam Sardar / Soham Mukherjee (West Bengal)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Table tennis",
+   "event": "Women's doubles",
+   "winner": "Sukrati Sharma / Kavya Bhatt (Maharashtra)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Fencing",
+   "event": "Men's sabre team",
+   "winner": "Uttarakhand",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Fencing",
+   "event": "Women's epee team",
+   "winner": "Maharashtra",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Fencing",
+   "event": "Women's foil team",
+   "winner": "Haryana",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Weightlifting",
+   "event": "Men's 95kg",
+   "winner": "Hemraj (Haryana)",
+   "score": "282kg",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Weightlifting",
+   "event": "Men's +95kg",
+   "winner": "Gulbhar (Uttar Pradesh)",
+   "score": "266kg",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Weightlifting",
+   "event": "Women's 77kg",
+   "winner": "Ananadi Sangale (Maharashtra)",
+   "score": "185kg",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Yogasana",
+   "event": "Men's traditional single",
+   "winner": "Vidhish Raut (Maharashtra)",
+   "score": "62.25",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Yogasana",
+   "event": "Men's artistic single",
+   "winner": "Ansh Mayekar (Maharashtra)",
+   "score": "108.25",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "15 Dec",
+   "sport": "Yogasana",
+   "event": "Men's artistic pair",
+   "winner": "Tanmay Mahalashkar / Ansh Mayekar (Maharashtra)",
+   "score": "94.03",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
+  },
+  {
+   "date": "12 Dec",
+   "sport": "Swimming",
+   "event": "Men's 50m butterfly",
+   "winner": "Baggu Goutham Shashi Vardhan Naidu (Telangana)",
+   "score": "24.81",
+   "note": "The hosts' first gold of the Games.",
+   "video": "",
+   "sourceUrl": "https://dailypioneer.com/telangana/telangana-gets-first-gold-medal-at-khelo-india-youth-games-2026"
+  }
+ ],
+ "videos": []
+}

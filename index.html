@@ -1,0 +1,1339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India Sports Tracker</title>
+<meta name="claude:search" content="A sports tracker for India with a Khelo India Youth Games 2026 medal table, results by sport, and cards for domestic and international events. People filter by sport, look up a state, and open each event for scores. Looks like a navy and gold stadium scoreboard in saffron, white and green.">
+<meta name="description" content="Medal tables, results and upcoming events for Indian sport, updated daily. Khelega India, Dekhega India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: proud, energetic stadium scoreboard; clear like a sports desk graphic
+   IDEA: the big medal board hanging over a multi-sport games venue
+   PICTURE: gold countdown / live-status box + full 36-team medal board
+   COLOUR and TYPE: navy field, single gold highlight box, India saffron & green as thin accents; Barlow Condensed + Inter
+   LAYOUT: brand bar, tabs (Domestic / International), event hero, medal board, sports by city, coming next */
+:root{color-scheme:light dark;
+--bg:light-dark(#fcfbf7,#07112a);--ink:light-dark(#0b1b3f,#eef2fb);--mut:light-dark(#36415c,#c3cce2);--solid:light-dark(rgba(255,255,255,.55),rgba(13,26,58,.55));--tint:light-dark(rgba(255,255,255,.5),rgba(30,52,110,.45));
+--card:light-dark(rgba(255,255,255,.92),rgba(14,29,64,.92));--line:light-dark(#dde3f0,#1f3263);--navy:#0b1b3f;--sat:#ff9933;--grn:#138808;--gold:#f2c14e;
+--satf:light-dark(#ffb870,rgba(255,153,51,.3));--midf:light-dark(#f5f1ea,rgba(255,255,255,.05));--grnf:light-dark(#93d18a,rgba(19,136,8,.34));
+--kick:light-dark(#b45a00,#f2c14e)}
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(170deg,var(--satf) 0,var(--midf) 42%,var(--midf) 58%,var(--grnf) 100%)}
+.bgfx{background:url(bg.jpg) center/cover no-repeat;opacity:.82}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bgfx{filter:brightness(.35) saturate(.9)}}
+:root[data-theme=dark] .bgfx{filter:brightness(.35) saturate(.9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Condensed",Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{color:#fff;background:#001128;text-align:center;padding:20px 16px 0!important}
+.top .wrap{width:100%}
+.brand{display:flex;flex-direction:column;align-items:center;gap:6px}
+.mban{margin:2px -16px 0;aspect-ratio:1915/700;background:url(banner.jpg) center 75%/cover}
+@media(min-width:760px){
+ .top{text-align:left;display:flex;align-items:center;padding:18px max(5vw,24px) 40px!important;
+  background:linear-gradient(90deg,rgba(0,17,40,.85) 0,rgba(0,17,40,.45) 38%,rgba(0,17,40,0) 55%),url(banner.jpg) right center/cover #001128;
+  width:100%;aspect-ratio:1915/821;max-height:470px;min-height:310px}
+ .top .wrap{margin:0}
+ .brand{align-items:flex-start;max-width:min(560px,52vw)}
+ .mban{display:none}
+}
+.brand b{font-size:15px;color:#ffd27a;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.brand h1{font-size:clamp(38px,7vw,60px);font-weight:800;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.65)}
+.flag{width:120px;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--sat) 33%,#fff 33% 66%,var(--grn) 66%);box-shadow:0 0 0 1px var(--line)}
+.who{font-size:14px;color:#e8ecf7;text-shadow:0 1px 6px rgba(0,0,0,.8)}.who strong{color:#fff}
+.tabs{display:inline-flex;gap:6px;margin-top:14px;padding:5px;border-radius:999px;background:rgba(5,10,28,.55);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.tabs a{min-height:44px;display:inline-flex;align-items:center;padding:0 22px;border-radius:999px;color:#e8ecf7;text-decoration:none;font-weight:700}
+.tabs a[aria-current=true]{background:#fff;color:var(--navy);box-shadow:0 0 0 2px var(--gold),0 4px 16px rgba(242,193,78,.6)}
+.tabs a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hero{padding-top:18px}
+.hero>.wrap{background:radial-gradient(120% 90% at 100% 0,#1a3270,var(--navy) 60%);color:#fff;border-radius:24px;padding:clamp(20px,3.5vw,40px);box-shadow:0 16px 40px rgba(11,27,63,.25)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:6px;background:var(--grn);color:#fff}
+.hero h2{font-size:clamp(34px,5.4vw,50px);font-weight:800;margin:10px 0}
+.hero p{color:#d7def0;margin:0 0 14px;max-width:60ch}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.facts div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:10px 4px;text-align:center;font-size:13px;line-height:1.25;color:#c9d2ea}
+.facts .num{display:block;font-size:clamp(19px,4.2vw,30px);color:#fff;font-weight:800;white-space:nowrap;margin-bottom:2px}
+.goldbox{background:linear-gradient(160deg,#FFF0B8,#F2C14E 55%,#CF9625);color:var(--navy);border-radius:20px;padding:24px;
+box-shadow:0 0 0 3px #fff,0 0 34px rgba(242,193,78,.55);text-align:center}
+.goldbox .lab{font-weight:700;font-size:15px}
+.goldbox .big{font-size:clamp(64px,13vw,104px);font-weight:800;display:block;margin:4px 0}
+.goldbox .sub{font-weight:600;font-size:15px}
+.prog{height:10px;background:rgba(11,27,63,.18);border-radius:9px;margin-top:14px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--navy);border-radius:9px}
+.sec h2{font-size:clamp(28px,4vw,38px);font-weight:800;margin-bottom:6px}
+.sec .lede{color:var(--mut);margin:12px 0 18px;max-width:70ch}
+.sec>.wrap{background:var(--solid);border:1px solid var(--line);border-radius:24px;padding:clamp(18px,3vw,34px);box-shadow:0 12px 32px rgba(11,27,63,.12)}
+.sec h2{padding-bottom:8px;border-bottom:4px solid;border-image:linear-gradient(90deg,var(--sat) 0 40px,transparent 40px 46px,var(--grn) 46px 86px,transparent 86px) 1;display:inline-block}
+.card{background:var(--tint);border:1px solid var(--line);border-radius:16px;padding:18px}
+.sec>.wrap .card.scroll{background:var(--solid)}
+.pts{margin:0 0 16px;padding:0;list-style:none;display:grid;gap:8px}
+.pts li{position:relative;padding-left:22px;color:#e3e8f6}
+.pts b{color:#fff}
+.stars{margin:4px 0 18px;padding:14px 16px 4px;border-radius:14px;background:rgba(246,196,83,.08);border:1px solid rgba(246,196,83,.35)}
+.stars h3{margin:0 0 10px;font-size:18px;color:#F6C453}.stars h3 span{font-size:13px;font-weight:600;color:#c9d6f2;margin-left:6px}
+.stars .pts{margin-bottom:10px}
+.rmore>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:12px;row-gap:2px;padding:14px 18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(246,196,83,.45);font-weight:800;font-size:17px}
+.rmore>summary::-webkit-details-marker{display:none}
+.rmore>summary em{grid-column:1;font-style:normal;font-size:13px;font-weight:700;color:#c9d6f2}
+.rmore>summary i{grid-column:2;grid-row:1/3;white-space:nowrap;padding:6px 12px;border-radius:999px;background:rgba(246,196,83,.15);font-style:normal;font-size:14px;color:#F6C453}
+.rmore[open]>summary{margin-bottom:14px}.rmore[open]>summary i{font-size:0}.rmore[open]>summary i::after{content:"Hide ▴";font-size:14px}
+.pts li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--gold);transform:rotate(45deg)}
+.champ{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:20px}
+.champ .card{text-align:center;padding:14px}.champ .num{font-size:clamp(26px,3vw,34px);font-weight:800}
+.champ small{display:block;color:var(--mut);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:nth-child(2),td:nth-child(2){text-align:left;white-space:normal}
+th{font-size:13px;color:var(--mut);font-weight:600}
+td.r{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:18px;color:var(--mut)}
+td.t{font-weight:700}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-left:4px}
+.g{background:#e0b33a}.s{background:#a9b2c3}.b{background:#c37c45}
+.badge{font-size:12px;font-weight:700;color:var(--navy);background:var(--gold);padding:1px 7px;border-radius:5px;margin-left:6px}
+.ctrl{display:flex;gap:10px;margin-bottom:12px}
+button.more{flex:none}
+input[type=search]{font:16px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);flex:1 1 0;width:100%}
+button.more{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.cities{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px;align-items:start}
+.clist{list-style:none;margin:0;padding:0}
+.clist li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.clist li:last-child{border-bottom:0}.clist .sp{flex:none}
+.sm{display:none}
+.cities h3{font-size:24px;font-weight:800}.cities .cnt{color:var(--mut);font-size:13px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button,.sp{font:500 14px Inter,sans-serif;min-height:36px;padding:4px 12px;border-radius:999px;border:1px solid transparent;background:light-dark(#e6eaf4,#1b3166);color:var(--ink);cursor:pointer}
+.chips button:hover,.sp:hover{border-color:var(--sat)}
+.chips button.new{background:var(--grn);color:#fff}
+.chips button i,.fp i{font-style:normal;font-size:12px;font-weight:700;margin-left:6px;padding:0 6px;border-radius:9px;background:var(--gold);color:var(--navy)}
+.tip{font-size:13px;color:var(--mut);margin:10px 0 0}
+.ogrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;align-items:start}
+.fpills{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin-bottom:6px;scrollbar-width:thin}
+.fp{flex:none;font:600 14px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--tint);color:var(--ink);cursor:pointer}
+.fp[aria-pressed=true]{background:var(--navy);color:#fff;box-shadow:0 0 0 2px var(--gold)}
+.res{display:grid;gap:10px}
+.rc{background:var(--tint);border:1px solid var(--line);border-radius:16px;padding:16px}
+.rc.ghost{border-style:dashed;opacity:.85}
+.rh{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:14px;color:var(--mut)}
+.sb{font-size:12px;font-weight:700;padding:3px 9px;border-radius:6px;background:var(--navy);color:#fff}
+.rh .ev{color:var(--ink);font-weight:600}.rh .dt{margin-left:auto}
+.win{font:800 24px/1.15 "Barlow Condensed",Inter,sans-serif;margin:8px 0 2px}
+.win span{color:var(--kick)}
+.take{margin:4px 0 10px;color:var(--mut);font-size:15px}
+.hl{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:10px;background:#c4302b;color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+.hl:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.empty{padding:14px 0;color:var(--mut)}
+.empty button{font:600 14px Inter,sans-serif;background:none;border:0;color:var(--kick);text-decoration:underline;cursor:pointer;padding:0}
+.watch h3{font-size:24px;font-weight:800;margin-bottom:4px}
+.wl{list-style:none;margin:8px 0 0;padding:0}
+.wl li{padding:10px 0;border-bottom:1px solid var(--line)}.wl li:last-child{border:0}
+.wl b{display:block}.wl span{font-size:14px;color:var(--mut)}
+.wl a{color:var(--kick);font-weight:600;font-size:14px}
+.next{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.next h3{font-size:24px;font-weight:800;margin:6px 0}.next p{margin:0;color:var(--mut);font-size:15px}
+.soon{font-size:12px;font-weight:700;color:var(--sat)}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+footer{background:var(--navy);color:#d7def0;font-size:14px}
+footer strong{color:#fff}footer a{color:var(--gold)}
+[hidden]{display:none!important}
+/* richer lower sections */
+:root{--deep:light-dark(#0b1b3f,#152a5e)}
+.sec>.wrap{background:linear-gradient(90deg,var(--sat),#fff 50%,var(--grn)) top/100% 6px no-repeat,var(--solid)}
+.champ .card{display:flex;align-items:center;gap:14px;text-align:left;background:var(--deep);color:#fff;border:0;box-shadow:0 8px 20px rgba(11,27,63,.18)}
+.champ .card small{color:#c9d2ea}.champ .num{color:#fff}
+.medal{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:800 22px "Barlow Condensed",Inter,sans-serif;color:var(--navy);box-shadow:inset 0 -3px 0 rgba(0,0,0,.18),0 0 0 3px rgba(255,255,255,.25)}
+.c1 .medal,.k1{background:linear-gradient(160deg,#FFF0B8,#F2C14E 55%,#CF9625)}
+.c2 .medal,.k2{background:linear-gradient(160deg,#ffffff,#c9d0dc 55%,#9aa4b5)}
+.c3 .medal,.k3{background:linear-gradient(160deg,#f6c9a0,#cd7f45 55%,#9c5527);color:#fff}
+.c1{box-shadow:0 0 0 2px var(--gold),0 8px 22px rgba(242,193,78,.35)!important}
+.mt{padding:0!important;overflow:hidden}
+.mt table{font-size:15px}
+.mt thead th{background:var(--deep);color:#fff;padding-top:12px;padding-bottom:12px;border:0}
+.mt th:first-child,.mt td:first-child{padding-left:14px}.mt th:last-child,.mt td:last-child{padding-right:14px}
+.mt tbody tr:nth-child(even){background:light-dark(#f5f7fc,#11234e)}
+.mt tbody tr:hover{background:light-dark(#fff6e3,#1d3266)}
+.mt td{border-bottom:1px solid var(--line)}
+.mt td:nth-child(3){font-weight:700;color:light-dark(#9a6b00,#f2c14e)}
+.mt td.t{color:var(--ink);font-size:16px}
+.mt tr.dc{box-shadow:inset 4px 0 0 var(--gold)}
+.mt tr.p1{background:light-dark(#fff4d6,#3a3010)!important}
+.rk{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:15px;color:var(--navy)}
+.rc{border-left:5px solid var(--sat);background:var(--tint)}
+.rc:nth-child(3n+2){border-left-color:var(--grn)}.rc:nth-child(3n+3){border-left-color:var(--navy)}
+.rc .sb{background:linear-gradient(90deg,var(--sat),#e07d12)}
+.watch{background:var(--deep);color:#fff;border:0;box-shadow:0 10px 24px rgba(11,27,63,.2)}
+.watch h3{color:#fff}.watch .soon{color:#ffd27a}.wl b{color:#fff}.wl span{color:#c9d2ea}.wl li{border-color:rgba(255,255,255,.15)}.wl a{color:#ffd27a}
+.hyd{background:var(--deep);color:#fff;border:0}
+.hyd h3{color:#fff}.hyd .cnt,.hyd .tip{color:#c9d2ea}
+.hyd .chips button{background:rgba(255,255,255,.12);color:#fff}
+.hyd .chips button.new{background:var(--grn)}
+.hyd .chips button:hover{border-color:var(--gold)}
+.next .card{border-top:5px solid var(--sat)}.next .card:nth-child(2){border-top-color:var(--grn)}
+/* glass panels */
+.sec>.wrap{border:1.5px solid light-dark(rgba(255,255,255,.85),rgba(255,255,255,.16));
+ box-shadow:0 0 0 1px light-dark(rgba(11,27,63,.22),rgba(242,193,78,.25)),0 18px 40px rgba(11,27,63,.16),inset 0 1px 0 rgba(255,255,255,.7);
+ -webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%)}
+.card,.rc,.fp{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.mt{background:light-dark(rgba(255,255,255,.72),rgba(13,26,58,.7))!important;border:1px solid light-dark(rgba(11,27,63,.3),rgba(242,193,78,.35))!important}
+.mt tbody tr:nth-child(even){background:light-dark(rgba(235,240,250,.55),rgba(17,35,78,.55))}
+.rc,.next .card,.card:not(.hyd):not(.watch):not(.c1):not(.c2):not(.c3):not(.mt){border-color:light-dark(rgba(255,255,255,.9),rgba(255,255,255,.14));box-shadow:0 0 0 1px light-dark(rgba(11,27,63,.12),transparent),inset 0 1px 0 rgba(255,255,255,.6)}
+.ra{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.src{font-size:14px;font-weight:600;color:var(--kick)}
+.live{display:inline-block;font-weight:700;color:#fff;background:var(--grn);padding:1px 8px;border-radius:6px;margin-right:4px}
+#vids h4{margin:14px 0 0;font-size:15px;color:#ffd27a}
+#vids span{display:block}
+.watch .wl a{word-break:break-word}
+/* round 2: embedded table, visible controls, glassy white cards */
+input.srch{background:light-dark(rgba(255,255,255,.92),rgba(13,26,58,.8)) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%230b1b3f' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='M12.5 12.5 17 17'/%3E%3C/svg%3E") no-repeat 14px center;
+ padding-left:42px;border:1.5px solid light-dark(rgba(11,27,63,.45),rgba(242,193,78,.5));box-shadow:inset 0 2px 4px rgba(11,27,63,.08),0 0 0 3px light-dark(rgba(255,255,255,.6),transparent)}
+input.srch::placeholder{color:light-dark(#4a5675,#a9b4cf)}
+input.srch:focus{outline:none;border-color:var(--sat);box-shadow:0 0 0 3px rgba(255,153,51,.35)}
+button.more{background:light-dark(rgba(255,255,255,.92),rgba(13,26,58,.8));border:1.5px solid light-dark(rgba(11,27,63,.45),rgba(242,193,78,.5))}
+.mt{border-radius:18px!important;box-shadow:inset 0 2px 10px rgba(11,27,63,.12),inset 0 0 0 1px rgba(255,255,255,.6),0 1px 0 rgba(255,255,255,.9)!important}
+.mt thead th{background:linear-gradient(180deg,#14295c,#0b1b3f);letter-spacing:0}
+.mt tbody td{border-bottom:1px solid light-dark(rgba(11,27,63,.08),rgba(255,255,255,.08))}
+.mt tbody tr:nth-child(even){background:light-dark(rgba(11,27,63,.035),rgba(255,255,255,.04))}
+.mt tbody tr:hover{background:light-dark(rgba(255,153,51,.1),rgba(255,153,51,.12))}
+.mt td:nth-child(3){color:inherit;font-weight:inherit}
+.mp{display:inline-grid;place-items:center;min-width:34px;height:28px;padding:0 8px;border-radius:9px;font-weight:700;font-variant-numeric:tabular-nums;
+ background:light-dark(rgba(11,27,63,.05),rgba(255,255,255,.07));color:var(--ink)}
+.mg{background:light-dark(rgba(242,193,78,.28),rgba(242,193,78,.22));color:light-dark(#7a5300,#ffd27a)}
+.ms{background:light-dark(rgba(160,170,190,.25),rgba(200,208,220,.16))}
+.mb{background:light-dark(rgba(205,127,69,.22),rgba(205,127,69,.25));color:light-dark(#7a3f12,#f3b98a)}
+.mt0{background:var(--navy);color:#fff}
+.fpills{padding:2px 2px 6px;margin-bottom:2px}
+.fp{border:1.5px solid light-dark(rgba(11,27,63,.35),rgba(242,193,78,.4));background:light-dark(rgba(255,255,255,.85),rgba(13,26,58,.7))}
+.ogrid{gap:14px}
+.res{gap:8px}
+.empty{padding:4px 0 8px;margin:0}
+.sec .lede{margin:10px 0 14px}
+.wl li.wr{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0}
+.wl li.wr span{display:block}
+.wo{flex:none;font-size:14px;font-weight:700;color:#ffd27a;text-decoration:none;padding:6px 12px;border:1px solid rgba(255,210,122,.55);border-radius:999px}
+.wo:hover{background:rgba(255,210,122,.12)}
+.rc,.rc.ghost,.next .card,.cities .card:not(.hyd){background:light-dark(rgba(255,255,255,.78),rgba(20,39,90,.55))!important;
+ border:1.5px solid light-dark(rgba(11,27,63,.28),rgba(242,193,78,.35))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 6px 16px rgba(11,27,63,.08)!important}
+.rc{border-left:5px solid var(--sat)!important}
+.rc.ghost{border-style:solid!important;border-left:5px solid var(--grn)!important;opacity:1}
+.next .card{border-top:5px solid var(--sat)!important}.next .card:nth-child(2){border-top-color:var(--grn)!important}
+.clist li{align-items:center;border-bottom:1px solid light-dark(rgba(11,27,63,.12),rgba(255,255,255,.12))}
+.sp{border:1.5px solid light-dark(rgba(11,27,63,.3),rgba(242,193,78,.4))!important;background:light-dark(rgba(255,255,255,.9),rgba(13,26,58,.7))!important}
+.hero+.sec{padding-top:6px}
+@media(max-width:600px){.mp{min-width:26px;height:24px;padding:0 4px;border-radius:7px;font-size:13px}.mt td{padding-left:2px!important;padding-right:2px!important}.mt td:nth-child(2){padding-left:6px!important}}
+@media(max-width:760px){.ogrid{grid-template-columns:minmax(0,1fr)}.rh .dt{margin-left:0}.hgrid{grid-template-columns:minmax(0,1fr)}.champ{grid-template-columns:minmax(0,1fr);gap:8px}.cities{grid-template-columns:minmax(0,1fr)}
+ .champ .card{padding:10px 14px}.medal{width:38px;height:38px;font-size:19px}
+ .champ .num{font-size:24px}.champ small{font-size:12px}}
+@media(max-width:600px){
+ .band{padding-left:10px;padding-right:10px}
+ .sec>.wrap{padding:18px 14px;border-radius:18px}
+ .hero>.wrap{padding:20px 16px;border-radius:18px}
+ .top{padding-left:16px!important;padding-right:16px!important}
+ table{font-size:14px;table-layout:fixed}
+ th,td{padding:9px 3px}
+ th:nth-child(1),td:nth-child(1){width:42px;text-align:left}
+ .mt table{font-size:14px}.mt th:first-child,.mt td:first-child{padding-left:10px}.mt th:last-child,.mt td:last-child{padding-right:10px}.rk{width:24px;height:24px;font-size:13px}
+ th:nth-child(n+3),td:nth-child(n+3){width:34px;text-align:center}
+ th:nth-child(6),td:nth-child(6){width:38px}
+ td:nth-child(2){white-space:normal;line-height:1.3}
+ .lg{display:none}.sm{display:inline}.dot{margin:0}
+ .badge{display:table;margin:4px 0 0}
+ .facts div{font-size:12px;padding:9px 2px}
+ .goldbox{padding:18px}
+}
+@media(prefers-reduced-motion:no-preference){.prog i{transition:width 1.2s ease}}
+/* ===== frosted navy panels ===== */
+.sec>.wrap{
+ --ink:#ffffff;--mut:#e3e9f7;--line:rgba(255,255,255,.2);--tint:rgba(255,255,255,.1);--solid:rgba(6,18,48,.35);--kick:#ffd27a;--deep:#0a1838;
+ color:#fff;
+ background:linear-gradient(90deg,var(--sat),#fff 50%,var(--grn)) top/100% 6px no-repeat,radial-gradient(70% 60% at 0% 0%,rgba(255,153,51,.16),transparent 70%),radial-gradient(70% 60% at 100% 100%,rgba(19,136,8,.18),transparent 70%),linear-gradient(150deg,#123a8c 0%,#0c2a6e 45%,#081b4d 100%) !important;
+ border:1.5px solid rgba(255,255,255,.35)!important;
+ box-shadow:0 0 0 1px rgba(11,27,63,.35),0 18px 40px rgba(11,27,63,.28),inset 0 1px 0 rgba(255,255,255,.35)!important}
+.sec>.wrap h2,.sec>.wrap h3{color:#fff}
+.sec>.wrap>h2,.sec>.wrap>.lede,.sec>.wrap .ogrid>div>.empty{text-shadow:0 1px 8px rgba(0,10,40,.75)}
+.sec>.wrap .lede,.sec>.wrap .note,.sec>.wrap .empty,.sec>.wrap .tip,.sec>.wrap .cnt{color:var(--mut)}
+/* navy cards inside: a shade deeper, with a light edge */
+.sec>.wrap .champ .card,.sec>.wrap .watch,.sec>.wrap .hyd{background:rgba(7,18,44,.82)!important;border:1px solid rgba(255,255,255,.16)!important;box-shadow:0 10px 24px rgba(0,0,0,.25)!important}
+.sec>.wrap .c1{box-shadow:0 0 0 2px var(--gold),0 8px 22px rgba(242,193,78,.35)!important}
+/* frosted controls */
+.sec>.wrap input.srch,.sec>.wrap button.more,.sec>.wrap .fp,.sec>.wrap .sp{
+ background-color:rgba(255,255,255,.14)!important;color:#fff;border:1.5px solid rgba(255,255,255,.45)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.25)!important;
+ -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.sec>.wrap input.srch{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='M12.5 12.5 17 17'/%3E%3C/svg%3E")!important}
+.sec>.wrap input.srch::placeholder{color:rgba(255,255,255,.75)}
+.sec>.wrap input.srch:focus{border-color:var(--sat)!important;box-shadow:0 0 0 3px rgba(255,153,51,.4)!important}
+.sec>.wrap .fp[aria-pressed=true]{background-color:#fff!important;color:var(--navy);border-color:#fff!important;box-shadow:0 0 0 2px var(--gold)!important}
+.sec>.wrap button.more:hover,.sec>.wrap .fp:hover,.sec>.wrap .sp:hover{background-color:rgba(255,255,255,.24)!important}
+/* medal table */
+.sec>.wrap .mt{background:rgba(6,18,48,.45)!important;border:1px solid rgba(255,255,255,.28)!important;box-shadow:inset 0 2px 12px rgba(0,0,0,.25)!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.sec>.wrap .mt thead th{background:rgba(5,14,38,.85);color:#fff}
+.sec>.wrap .mt tbody td{color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+.sec>.wrap .mt tbody tr:nth-child(even){background:rgba(255,255,255,.05)}
+.sec>.wrap .mt tbody tr:hover{background:rgba(255,153,51,.16)}
+.sec>.wrap .mt tr.p1{background:rgba(242,193,78,.18)!important}
+.sec>.wrap td.r{color:rgba(255,255,255,.7)}
+.sec>.wrap .mp{background:rgba(255,255,255,.12);color:#fff}
+.sec>.wrap .mg{background:rgba(242,193,78,.28);color:#ffd27a}
+.sec>.wrap .ms{background:rgba(220,228,240,.2);color:#eef2fb}
+.sec>.wrap .mb{background:rgba(205,127,69,.32);color:#f6c39a}
+.sec>.wrap .mt0{background:#fff;color:var(--navy)}
+/* result, city and coming-next cards */
+.sec>.wrap .rc,.sec>.wrap .rc.ghost,.sec>.wrap .next .card,.sec>.wrap .cities .card:not(.hyd){
+ background:rgba(255,255,255,.1)!important;border:1.5px solid rgba(255,255,255,.3)!important;color:#fff;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 6px 16px rgba(0,0,0,.15)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.sec>.wrap .rc{border-left:5px solid var(--sat)!important}
+.sec>.wrap .rc.ghost{border-left:5px solid var(--grn)!important}
+.sec>.wrap .next .card{border-top:5px solid var(--sat)!important}.sec>.wrap .next .card:nth-child(2){border-top-color:var(--grn)!important}
+.sec>.wrap .rh,.sec>.wrap .take,.sec>.wrap .next p{color:var(--mut)}
+.sec>.wrap .rh .ev{color:#fff}
+.sec>.wrap .src{color:#ffd27a}
+.sec>.wrap .clist li{border-bottom:1px solid rgba(255,255,255,.15)}
+.sec>.wrap .clist span{color:var(--mut)!important}
+.sec>.wrap .soon{color:#ffb36b}
+.sec>.wrap .chips button i,.sec>.wrap .fp i{background:var(--gold);color:var(--navy)}
+/* ===== hero polish ===== */
+.hero>.wrap{background:radial-gradient(120% 90% at 100% 0,#1a3270,#0B1938 60%)!important}
+.goldbox{background:linear-gradient(135deg,#FDE08D 0%,#F4C04E 50%,#D99B26 100%)!important;
+ box-shadow:inset 0 0 0 1px rgba(255,255,255,.45),inset 0 2px 0 rgba(255,255,255,.35),inset 0 -3px 6px rgba(120,70,0,.18),0 0 0 3px #fff,0 0 34px rgba(242,193,78,.5)!important}
+.prog{background:rgba(15,23,42,.22)!important}
+.hero .tag{background:#15803D!important;color:#fff;border:1px solid rgba(74,222,128,.3)}
+.pts li::before{background:#F59E0B!important}
+.facts div{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.14)!important}
+.facts .num{color:#FDE68A!important}
+.bgfx{opacity:1!important}
+.bgfx::after{content:"";position:absolute;inset:0;background:rgba(255,255,255,.12);
+ }
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bgfx::after{background:rgba(7,17,42,.55)}}
+:root[data-theme=dark] .bgfx::after{background:rgba(7,17,42,.55)}
+.sec>.wrap>h2,.sec>.wrap>.lede,.sec>.wrap .ogrid>div>.empty,.sec>.wrap .note,.sec>.wrap .tip{text-shadow:0 1px 6px rgba(0,20,60,.55)}
+/* inner tables & cards: calm solid blue */
+.sec>.wrap{--blue:radial-gradient(120% 90% at 0% 100%,#028AF3 0%,rgba(2,138,243,0) 55%),linear-gradient(115deg,#025DD1 0%,#0238B2 45%,#011E97 100%)}
+.sec>.wrap .mt{background:var(--blue)!important;border:1px solid rgba(255,255,255,.3)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 10px 24px rgba(0,0,0,.3)!important}
+.sec>.wrap .mt thead th{background:#0a2350}
+.sec>.wrap .mt tbody tr:nth-child(even){background:rgba(255,255,255,.06)}
+.sec>.wrap .mt tbody tr:hover{background:rgba(255,153,51,.2)}
+.sec>.wrap .mt tbody td{border-bottom:1px solid rgba(255,255,255,.14)}
+.sec>.wrap .mp{background:rgba(5,25,65,.45)}
+.sec>.wrap .mg{background:rgba(242,193,78,.3);color:#ffe08a}
+.sec>.wrap .ms{background:rgba(5,25,65,.45);color:#eef2fb}
+.sec>.wrap .mb{background:rgba(205,127,69,.38);color:#ffd0aa}
+.sec>.wrap .mp.mt0{background:#fff;color:var(--navy)}
+.sec>.wrap .rc,.sec>.wrap .rc.ghost,.sec>.wrap .next .card,.sec>.wrap .cities .card:not(.hyd){background:var(--blue)!important;border-color:rgba(255,255,255,.3)!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+.sec>.wrap .rc .rh,.sec>.wrap .rc .take,.sec>.wrap .next p,.sec>.wrap .cities .card:not(.hyd) .cnt,.sec>.wrap .clist span{color:#e6f0ff!important}
+.sec>.wrap .mt thead th{background:#01157a!important;color:#fff}
+.sec>.wrap .mt tbody tr:nth-child(even){background:rgba(255,255,255,.07)}
+.sec>.wrap .mt tbody td{border-bottom:1px solid rgba(255,255,255,.16);color:#fff}
+.sec>.wrap .mt tbody tr:hover{background:rgba(255,153,51,.22)}
+.sec>.wrap td.r{color:rgba(255,255,255,.75)}
+.sec>.wrap .mp{background:rgba(1,16,80,.45)}
+.sec>.wrap .ms{background:rgba(1,16,80,.45);color:#eef2fb}
+.sec>.wrap .mg{background:rgba(242,193,78,.32);color:#ffe08a}
+.sec>.wrap .mb{background:rgba(205,127,69,.4);color:#ffd6b5}
+.sec>.wrap .mp.mt0{background:#fff;color:#011E97}
+.sec>.wrap .mt,.sec>.wrap .rc,.sec>.wrap .rc.ghost,.sec>.wrap .next .card,.sec>.wrap .cities .card:not(.hyd){border-color:rgba(255,255,255,.35)!important}
+.sec>.wrap .sb{background:linear-gradient(90deg,#FF9933,#e07d12)}
+.sec>.wrap .sp{background-color:rgba(1,16,80,.35)!important}
+.sec>.wrap .mp.mg{background:linear-gradient(160deg,#FDE08D,#D99B26);color:#3b2600}
+.sec>.wrap .mp.ms{background:linear-gradient(160deg,#ffffff,#b9c3d4);color:#1b2640}
+.sec>.wrap .mp.mb{background:linear-gradient(160deg,#f3c39a,#b8692f);color:#3a1a05}
+.sec>.wrap{--blue:linear-gradient(160deg,rgba(1,14,70,.78),rgba(1,10,52,.85))}
+.sec>.wrap .mt thead th{background:#010b3d!important}
+.sec>.wrap .champ .card,.sec>.wrap .watch,.sec>.wrap .hyd{background:rgba(1,10,52,.85)!important}
+.sec>.wrap input.srch,.sec>.wrap button.more,.sec>.wrap .fp,.sec>.wrap .sp{background-color:rgba(255,255,255,.16)!important}
+.sec>.wrap .fp[aria-pressed=true]{background-color:#fff!important}
+.sec>.wrap{--blue:linear-gradient(180deg,rgba(4,14,44,.72),rgba(4,12,38,.82));border:1px solid rgba(255,255,255,.18)!important;
+ box-shadow:0 0 0 1px rgba(242,193,78,.35),0 22px 48px rgba(8,20,60,.35),inset 0 1px 0 rgba(255,255,255,.12)!important}
+.sec>.wrap *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.sec>.wrap .champ .card,.sec>.wrap .watch,.sec>.wrap .hyd{background:linear-gradient(180deg,#0a1a46,#071438)!important;border:1px solid rgba(255,255,255,.12)!important}
+.sec>.wrap .mt thead th{background:#06123a!important}
+.sec>.wrap .mt tbody tr:nth-child(even){background:rgba(255,255,255,.04)}
+.sec>.wrap input.srch,.sec>.wrap button.more,.sec>.wrap .fp,.sec>.wrap .sp{background-color:rgba(255,255,255,.1)!important;border:1.5px solid rgba(255,255,255,.32)!important}
+.sec>.wrap .fp[aria-pressed=true]{background-color:#fff!important;border-color:#fff!important}
+.sec>.wrap>h2,.sec>.wrap>.lede,.sec>.wrap .ogrid>div>.empty,.sec>.wrap .note,.sec>.wrap .tip{text-shadow:none!important}
+.evl .card{display:flex;flex-direction:column;gap:6px}
+.ev-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.ev-sport{font-size:12px;font-weight:700;padding:3px 9px;border-radius:6px;background:rgba(255,255,255,.14);color:#fff}
+.ev-st{font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;white-space:nowrap}
+.ev-st.live{background:#15803D;box-shadow:0 0 0 1px rgba(74,222,128,.45)}
+.ev-st.live::before{content:"● ";color:#86efac}
+.ev-st.soon2{background:linear-gradient(135deg,#FDE08D,#D99B26);color:#0b1b3f}
+.ev-st.done{background:rgba(255,255,255,.08);color:#c3cce2}
+.ev-st.just{background:linear-gradient(135deg,#FDE08D,#D99B26);color:#0b1938}.ev-st.just::before{content:"✓ "}
+.ev-st.onnow,.ev-st.onnow:not(.live):not(.done){background:rgba(255,255,255,.12);color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.3);white-space:normal;text-align:right}
+.evl h3{margin:2px 0!important}
+.ev-meta{font-size:14px;color:#ffd27a;font-weight:600}
+.ev-meta span{color:#e3e9f7;font-weight:500}
+.evl p{font-size:14.5px!important}
+.ev-tba{font-size:12px;color:#ffb36b;font-weight:600}
+.evl .card.done{opacity:.6}
+.sec>.wrap .evl .card,.sec>.wrap .evl .card:nth-child(2){border-top:4px solid var(--sat)!important}
+.sec>.wrap .evl .card:has(.ev-st.live){border-top-color:#22c55e!important}
+.hero .tag{color:#fff!important}
+.ev-st:not(.live):not(.done){background:linear-gradient(135deg,#FDE08D,#D99B26);color:#0b1b3f}
+/* India watch strip */
+.iw{background:linear-gradient(180deg,#0a1a46,#071438);border:1px solid rgba(255,255,255,.14);border-top:4px solid #22c55e;border-radius:18px;padding:18px;margin-bottom:14px;color:#fff}
+.iw-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;margin-bottom:12px}
+.iw-head h3{font-size:24px;font-weight:800;margin:0}
+.iw-head .upd{font-size:13px;color:#c3cce2}
+.iw-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:14px}
+.iw h4{font:800 17px "Barlow Condensed",Inter,sans-serif;letter-spacing:.2px;margin:0 0 8px;color:#ffd27a}
+.iw-ev{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.iw-ev:last-child{border:0}
+.iw-ev b{display:block;font-size:13px;color:#c3cce2;font-weight:600;margin-bottom:4px}
+.iw-chips{display:flex;flex-wrap:wrap;gap:5px}
+.iw-chip{font-size:13px;padding:3px 9px;border-radius:999px;background:rgba(34,197,94,.18);border:1px solid rgba(74,222,128,.45);color:#eafff0}
+.iw-chip i{font-style:normal;font-size:11px;font-weight:800;color:#FDE68A;margin-left:4px}
+.iw-chip.out{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.15);color:#9aa6c4;text-decoration:line-through}
+.iw-m{display:grid;grid-template-columns:22px minmax(0,1fr);gap:2px 8px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:14px}
+.iw-m:last-child{border:0}
+.iw-r{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800}
+.iw-r.w{background:#22c55e;color:#04220f}.iw-r.l{background:#ef4444;color:#fff}.iw-r.n{background:linear-gradient(135deg,#FDE08D,#D99B26);color:#0b1b3f}
+.iw-m small{grid-column:2;color:#c3cce2;font-size:12.5px}
+.iw-m .sc{color:#ffd27a;font-weight:700;white-space:nowrap}
+.iw-foot{font-size:12.5px;color:#9aa6c4;margin-top:10px}
+@media(max-width:900px){.iw-grid{grid-template-columns:minmax(0,1fr)}}
+.iwband{padding-top:14px;padding-bottom:0}.iwband .iw{margin:0;box-shadow:0 16px 40px rgba(11,27,63,.25)}
+.iwband .wrap:empty{display:none}
+.tagl{margin:4px 0 0;font:700 clamp(17px,2.2vw,22px)/1.2 Inter,sans-serif;color:#FDE68A;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.brand b{text-transform:none}
+.brand b{display:inline-block;padding:2px 10px;line-height:1.4;border:1px solid rgba(253,230,138,.6);border-radius:999px;background:rgba(5,10,28,.45);box-shadow:0 0 8px rgba(242,193,78,.18);font-size:12px!important;letter-spacing:.3px;margin-bottom:2px}
+.flag{width:clamp(200px,26vw,300px)!important;height:6px!important;border-radius:6px;
+ background:linear-gradient(90deg,#E8741C 0%,#FF9F43 18%,#FFB561 33%,#FFFFFF 33.5%,#F3F5FA 50%,#FFFFFF 66%,#2FA84F 66.5%,#1E8E3E 82%,#0F6B2C 100%)!important;
+ box-shadow:0 0 0 1px rgba(253,230,138,.55),0 2px 10px rgba(242,193,78,.35)!important;margin:4px 0 2px}
+.who .handles{display:block;margin-top:2px;color:#e8ecf7}
+.cs{margin-top:6px;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2)}
+.cs-row{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700}
+.cs-n{font-size:15px;color:#fff;white-space:nowrap}.cs-n.in{color:#ffd27a}
+.cs-s{font-family:"Barlow Condensed",Inter,sans-serif;font-size:30px;font-weight:800;color:#fff;white-space:nowrap}
+.cs-bar{height:8px;border-radius:8px;background:#94a3b8;overflow:hidden;margin:8px 0 6px}
+.cs-bar i{display:block;height:100%;background:linear-gradient(90deg,#FF9933,#F2C14E)}
+.cs-m{font-size:13px;color:#c3cce2}
+.wc{background:radial-gradient(80% 120% at 100% 0,#1a3270,#0a1a46 55%,#071438);border:1px solid rgba(255,255,255,.16);border-top:4px solid #F2C14E;border-radius:20px;padding:20px;color:#fff;box-shadow:0 16px 40px rgba(11,27,63,.3)}
+.wc-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.wc-tag{font-size:13px;font-weight:700;padding:4px 10px;border-radius:7px;background:rgba(255,255,255,.12)}
+.wc h3{font-size:clamp(24px,3vw,32px);font-weight:800;margin:10px 0 2px}
+.wc-v{margin:0 0 14px;font-size:14px;color:#c3cce2}
+.wc-sb{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+.wc-p b{display:block;font-size:clamp(17px,2vw,22px)}.wc-p span{font-size:13px;color:#c3cce2}
+.wc-p.in b{color:#FDE68A}.wc-p.r{text-align:right}
+.wc-score{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:800;font-size:clamp(40px,6vw,58px);line-height:1;display:flex;gap:10px;align-items:center}
+.wc-score i{font-style:normal;color:#94a3b8;font-size:.6em}
+.wc-race{height:8px;border-radius:8px;background:rgba(255,255,255,.1);margin-top:12px;overflow:hidden}
+.wc-race.b{margin-top:6px}
+.wc-race .ra{display:block;height:100%;background:linear-gradient(90deg,#FF9933,#F2C14E)}
+.wc-race .rb{display:block;height:100%;background:linear-gradient(90deg,#60a5fa,#c3cce2)}
+.wc-rl{font-size:13px;color:#c3cce2;margin:6px 0 12px}
+.wc-g{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));gap:5px}
+.wc-g .rest{background:transparent;border-style:dashed;border-color:rgba(255,255,255,.2)}.wc-g .rest em,.wc-g .rest strong{color:#9aa6c4;font-weight:600}
+.wc-g .g{border-radius:10px;padding:6px 2px;text-align:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12)}
+.wc-g em{display:block;font-style:normal;font-size:11px;color:#c3cce2}
+.wc-g strong{display:block;font-size:12px;margin:2px 0}
+.wc-g small{display:block;font-size:10.5px;color:#9aa6c4}
+.wc-g .rD{background:rgba(255,255,255,.1)}
+.wc-g .rS{background:rgba(96,165,250,.22);border-color:rgba(96,165,250,.5)}
+.wc-g .rG{background:rgba(242,193,78,.28);border-color:rgba(242,193,78,.6)}
+.wc-g .rL{background:#15803D;border-color:#4ade80}
+.wc-n{font-size:14px;color:#e3e9f7;margin:12px 0 0}.wc-n b{color:#86efac}
+@media(max-width:760px){.wc-g{grid-template-columns:repeat(6,minmax(0,1fr))}.wc-sb{gap:8px;padding:12px}.wc-p span{font-size:12px}}
+.iwband+.iwband{padding-top:14px}
+.rw{border-top-color:#F59E0B}
+.rw-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.rw-c{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 14px}
+.rw-c .rw-s{font-size:12px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;color:#FDE68A}
+.rw-c h4{color:#fff;font:800 18px "Barlow Condensed",Inter,sans-serif;margin:4px 0 6px}
+.rw-c p{font-size:13.5px;color:#dbe3f5;margin:0 0 8px;line-height:1.45}
+.rw-c p b{color:#FDE68A;font-weight:800}
+.rw-c small{font-size:12px;color:#9aa6c4}
+.rw-m{display:inline-block;font-size:11.5px;font-weight:800;padding:2px 9px;border-radius:999px;margin-right:6px;color:#1b1300;background:linear-gradient(135deg,#FDE08D,#D99B26)}
+.rw-m.s{background:linear-gradient(135deg,#f1f5f9,#94a3b8)}
+.rw-m.b{background:linear-gradient(135deg,#f6c9a0,#cd7f45);color:#fff}
+@media(max-width:1000px){.rw-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.rw-grid{grid-template-columns:minmax(0,1fr)}}
+
+.wc-g .ls{display:none}
+@media(max-width:760px){.wc-g .lf{display:none}.wc-g .ls{display:inline}.wc-p.r b,.wc-p b{font-size:16px}}
+
+
+/* Updated stamp, changelog, maintenance */
+.upband{padding-top:12px;padding-bottom:0}
+.upd-d{background:rgba(8,20,52,.88);border:1px solid rgba(255,255,255,.16);border-radius:14px;color:#e8ecf7;font-size:14px}
+.upd-d summary{cursor:pointer;list-style:none;padding:10px 14px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.upd-d summary::-webkit-details-marker{display:none}
+.upd-d summary b{color:#FDE68A}
+.upd-d summary span{color:#c3cce2}
+.upd-d summary em{font-style:normal;margin-left:auto;color:#FDE68A;font-weight:700;text-decoration:underline}
+.upd-d[open] summary em::after{content:" ▴"}.upd-d:not([open]) summary em::after{content:" ▾"}
+.upd-d ul{margin:0;padding:4px 14px 12px 30px;border-top:1px solid rgba(255,255,255,.1)}
+.upd-d li{margin:8px 0 0;line-height:1.45}.upd-d li a{color:#fff;text-decoration:underline;text-decoration-color:rgba(253,230,138,.6);text-underline-offset:3px}.upd-d li a:hover{color:#FDE68A}.upd-d li b{color:#FDE68A;font-weight:700;margin-right:6px}
+.maint{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,#FDE08D,#D99B26);color:#1b1300;font-size:15px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.maint .mi{flex:none;width:30px;height:30px;border-radius:50%;background:#0b1938;color:#FDE68A;display:grid;place-items:center;font-weight:800}
+.maint b{display:block;font-size:17px;color:#0b1938}
+.kiyg-lead{padding-top:14px}
+[id^="ev-"],#chess-live,#india-watch,#recent-wins{scroll-margin-top:12px}
+.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,40%{box-shadow:0 0 0 3px #F2C14E;border-radius:18px}100%{box-shadow:0 0 0 0 transparent}}
+
+.ev-med{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:10px 0 4px}
+.ev-med .m{border-radius:8px;padding:6px 4px;text-align:center;font-size:11.5px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;line-height:1.1}
+.ev-med .m b{display:block;font-size:22px;font-weight:900;letter-spacing:0;margin-bottom:1px}
+.ev-med .g{background:linear-gradient(160deg,#FFF0B8,#F2C14E 55%,#CF9625);color:#3a2a05}
+.ev-med .s{background:linear-gradient(160deg,#f8fafc,#cbd5e1 55%,#94a3b8);color:#1e293b}
+.ev-med .b{background:linear-gradient(160deg,#f6c9a0,#cd7f45 60%,#a35a26);color:#fff}
+.ev-med .t{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);color:#e8ecf7}
+.ev-win{margin:10px 0 0;padding:8px 12px;border-radius:10px;background:linear-gradient(90deg,rgba(245,158,11,.22),rgba(245,158,11,.06));border:1px solid rgba(245,158,11,.45);color:#fde7b0;font-size:15px}
+.ev-win b{color:#fff}
+.ev-secs{margin:10px 0 0;display:grid;gap:8px}
+.ev-sec{border-radius:10px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);padding:8px 10px}
+.ev-sec h4{margin:0 0 4px;font-size:13px;letter-spacing:.02em;color:#F59E0B;text-transform:uppercase}
+.ev-sec h4 i{font-style:normal;text-transform:none;color:#9fb0d0;font-weight:500;margin-left:6px}
+.ev-row{display:flex;justify-content:space-between;gap:10px;font-size:14px;line-height:1.5;color:#dbe3f5;padding:2px 0;border-top:1px dashed rgba(255,255,255,.08)}
+.ev-row:first-of-type{border-top:0}
+.ev-row span:last-child{text-align:right;color:#fff;font-weight:600;white-space:nowrap}
+.ev-row .rg{color:#FCD34D}.ev-row .rs{color:#E5E7EB}.ev-row .rb{color:#F0A868}
+.ev-more{margin:10px 0 0}
+.ev-more>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:8px;background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.4);color:#FCD34D;font-size:13px;font-weight:700;letter-spacing:.02em}
+.ev-more>summary::-webkit-details-marker{display:none}
+.ev-more>summary::after{content:"▾";transition:transform .2s}
+.ev-more[open]>summary::after{transform:rotate(180deg)}
+.ev-more[open]>summary .l1{display:none}.ev-more:not([open])>summary .l2{display:none}
+.ev-more>summary:focus-visible{outline:2px solid #FCD34D;outline-offset:2px}
+.ev-later{grid-column:1/-1;margin:2px 0 0;padding:10px 14px;border-radius:10px;border:1px dashed rgba(255,255,255,.18);color:#b9c6e4;font-size:14px;line-height:1.5}
+.ev-later b{color:#fff}
+.ev-pts{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.ev-pts li{position:relative;padding-left:16px;font-size:14px;line-height:1.45;color:#dbe3f5}
+.ev-pts li::before{content:"";position:absolute;left:2px;top:.55em;width:7px;height:7px;transform:rotate(45deg);background:#F59E0B;border-radius:1px}
+.ev-pts b{color:#FDE68A;font-weight:800}
+
+.kmore-bar{padding-top:12px;padding-bottom:0}
+.kmore-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;cursor:pointer;padding:12px 16px;border-radius:14px;background:linear-gradient(160deg,#123a8c,#0b1938);border:1.5px solid rgba(242,193,78,.6);box-shadow:0 8px 20px rgba(5,12,32,.3);color:#fff;font:inherit}
+.kmore-btn b{display:block;font-size:16px;font-weight:800}
+.kmore-btn small{display:block;font-size:13px;color:#c9d2ea;margin-top:2px}
+.kmore-btn i{font-style:normal;flex:none;font-weight:800;font-size:13px;color:#0b1b3f;background:linear-gradient(135deg,#FDE08D,#D99B26);padding:6px 12px;border-radius:8px}
+[data-kclosed]{display:none!important}
+/* Filters */
+.fbband{padding-top:12px;padding-bottom:4px;scroll-margin-top:8px}
+.fbar{display:flex;flex-direction:column;gap:8px;padding:10px 12px;border-radius:16px;background:rgba(8,20,52,.88);border:1px solid rgba(242,193,78,.45);box-shadow:0 10px 30px rgba(5,12,32,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.frow{display:flex;flex-wrap:wrap;gap:6px}
+.frow::-webkit-scrollbar{display:none}
+.fchip{flex:0 0 auto;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#e8ecf7;font:700 14px Inter,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.fchip i{font-style:normal;font-size:11.5px;font-weight:800;min-width:20px;height:20px;padding:0 6px;border-radius:999px;display:inline-grid;place-items:center;background:rgba(255,255,255,.14)}
+.fchip.lv::before{content:"";width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.25)}
+.fchip[aria-pressed=true]{background:linear-gradient(135deg,#FDE08D,#D99B26);color:#0b1b3f;border-color:transparent}
+.fchip[aria-pressed=true] i{background:rgba(11,27,63,.18)}
+.frow.fsp .fchip{min-height:32px;font-size:13px;font-weight:600}
+.frow.fsp .fchip[aria-pressed=true]{background:#fff;color:#0b1b3f}
+.frow.fsp .fchip.z{opacity:.45}
+.flab{font-size:11.5px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:#9aa6c4;margin:0 2px -2px}
+.fempty{margin:10px 0 0;padding:14px 16px;border-radius:14px;background:rgba(8,20,52,.85);color:#e8ecf7;font-size:15px}
+.fempty button{background:none;border:0;color:#FDE68A;font:700 15px Inter,sans-serif;cursor:pointer;text-decoration:underline;padding:0}
+[data-fhide]{display:none!important}
+/* Collapsible strips */
+.czs{display:none;margin:2px 0 0;font-size:15px;color:#FDE68A;font-weight:600}
+.cz.closed .czb{display:none}
+.cz.closed .czs{display:block}
+.czt{margin-top:12px;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(242,193,78,.55);background:rgba(255,255,255,.06);color:#fff;font:700 14px Inter,sans-serif;cursor:pointer}
+.czt::after{content:" ▾"}.cz:not(.closed) .czt::after{content:" ▴"}
+
+/* Compact soft-corner pills (overrides) */
+.fchip,.fp,.chips button,.sp,.wo,.czt{border-radius:8px!important}
+.ev-st,.iw-chip{border-radius:6px!important}
+.tabs{border-radius:12px!important;padding:4px;gap:4px}
+.tabs a{border-radius:8px!important;min-height:34px;padding:0 14px;font-size:14px}
+.tabs{margin-top:10px!important;border-radius:10px!important;padding:3px!important;gap:3px!important}
+.brand b{border-radius:6px!important}
+.rw-m,.fchip i,.fp i{border-radius:5px!important}
+.fbar{gap:6px;padding:9px 10px}
+.frow{gap:5px}
+.flab{margin:0 2px -3px}
+.fchip{min-height:30px;padding:0 10px;font-size:13px;gap:5px}
+.fchip i{height:18px;min-width:18px;padding:0 5px;font-size:11px}
+.frow.fsp .fchip{min-height:28px;font-size:12.5px}
+.fpills{flex-wrap:wrap;overflow:visible;gap:5px}
+.fp{min-height:30px;padding:0 10px;font-size:13px}
+.chips{gap:5px}
+.chips button,.sp{min-height:28px;padding:2px 9px;font-size:13px}
+.ev-st{padding:3px 8px;font-size:11.5px}
+.iw-chip{padding:2px 8px;font-size:12.5px}
+.iw-chips{gap:4px}
+.wo{padding:4px 10px;font-size:13px}
+.czt{min-height:34px;padding:0 14px;font-size:13px}
+.champ .card{padding:10px 14px!important;gap:10px}
+.champ .num{font-size:24px!important;line-height:1.05}
+.champ small{display:block;margin-top:3px;font-size:12.5px}
+.champ .medal{width:36px;height:36px;font-size:18px}
+.intro{padding-top:12px}
+.intro>.wrap{padding:14px 18px!important;border-radius:14px!important;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center}
+.intro .tag{grid-row:1;font-size:11.5px;padding:2px 8px}
+.intro h2{grid-row:1;font-size:clamp(20px,2.4vw,26px)!important;margin:0!important;line-height:1.15}
+.intro p{grid-column:1/-1;margin:0!important;font-size:14px;line-height:1.45;max-width:none}
+@media(max-width:560px){.intro>.wrap{grid-template-columns:1fr}.intro .tag{justify-self:start}.intro h2{grid-row:auto}}
+.intro{padding-bottom:0!important}
+.intro+.fbband{padding-top:8px!important}
+.upband{padding-top:10px!important}
+.upd-d{font-size:13px}
+.upd-d summary{padding:7px 12px;flex-wrap:nowrap;gap:8px}
+.upd-d summary span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.upd-d summary em{white-space:nowrap}
+
+.champ.podon{display:block;margin-bottom:16px}
+.pod{display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:end;gap:8px;max-width:560px;margin:0 auto}
+.pc{text-align:center;min-width:0}
+.pn{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:800;font-size:clamp(17px,2.6vw,24px);line-height:1.05;color:#fff;overflow-wrap:anywhere}
+.p1 .pn{color:#F6C453;font-size:clamp(19px,3vw,28px)}
+.ps{font-size:12px;line-height:1.3;color:#c9d2ea;margin:3px 0 6px}.ps b{color:#fff}
+.pb{border-radius:12px 12px 3px 3px;display:grid;place-items:center;font-family:"Barlow Condensed",Inter,sans-serif;font-weight:800;font-size:30px;color:#0B1B3F;box-shadow:inset 0 2px 0 rgba(255,255,255,.5)}
+.p1 .pb{height:78px;background:linear-gradient(180deg,#FFE58F,#F2C14E 55%,#CF9625);font-size:36px}
+.p2 .pb{height:56px;background:linear-gradient(180deg,#fff,#cfd6e2 55%,#9aa6b8)}
+.p3 .pb{height:42px;background:linear-gradient(180deg,#F7C79A,#D08A4E 55%,#A0612E);color:#fff}
+.totop{position:fixed;right:16px;bottom:18px;z-index:60;width:48px;height:48px;border-radius:50%;border:2px solid #F6C453;background:#0B1B3F;color:#F6C453;font-size:22px;font-weight:800;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.35);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+
+.spot{display:block;text-decoration:none;color:#fff;border-radius:20px;padding:22px 22px 18px;background:radial-gradient(120% 90% at 100% 0%,rgba(255,153,51,.28),transparent 55%),radial-gradient(120% 90% at 0% 100%,rgba(19,136,8,.28),transparent 55%),linear-gradient(160deg,#0B1F5C,#07143A);border:2px solid #F6C453;box-shadow:0 12px 30px rgba(0,0,0,.35),0 0 0 4px rgba(246,196,83,.15)}
+.spot-tag{display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.6px;color:#0B1B3F;background:linear-gradient(180deg,#FFE58F,#F2C14E);padding:5px 12px;border-radius:999px}
+.spot h2{margin:12px 0 6px;font-size:clamp(30px,5vw,46px);color:#F6C453;line-height:1}
+.spot p{margin:0 0 14px;color:#dfe6f7;font-size:16px}.spot p b{color:#fff}
+.spot-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.spot-grid div{background:rgba(255,255,255,.07);border:1px solid rgba(246,196,83,.35);border-radius:14px;padding:12px 14px}
+.spot-grid b{display:block;font-size:17px;color:#F6C453;margin-bottom:4px}.spot-grid span{font-size:14px;color:#dfe6f7;line-height:1.35}
+.spot-tri{display:block;width:150px;height:6px;border-radius:4px;margin:0 0 12px;background:linear-gradient(90deg,#FF9933 0 33.3%,#fff 33.3% 66.6%,#138808 66.6%)}
+.spot-go{display:inline-block;margin-top:12px;font-size:14px;font-weight:700;color:#F6C453}
+@media(max-width:560px){.spot-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.pod .pc .pn{font-size:17px!important;overflow-wrap:normal;white-space:nowrap}}
+</style>
+</head>
+<body>
+<div class="bgfx" aria-hidden="true"></div>
+
+<header class="top band">
+ <div class="wrap">
+  <div class="brand">
+   <b>GlobalTechStories presents</b><h1>India Sports Tracker</h1>
+   <div class="flag"></div>
+   <p class="tagl">Khelega India, Dekhega India</p>
+   <div class="who">Built by <strong>Biswajit Mohanty</strong><span class="handles"><strong>@biswajit_6m</strong> · <strong>@indiasportstracker</strong></span></div>
+  </div>
+  <nav class="tabs" aria-label="Sections">
+   <a href="#domestic" id="t-domestic">Domestic</a>
+   <a href="#international" id="t-international">International</a>
+  </nav>
+ </div>
+ <div class="mban" aria-hidden="true"></div>
+</header>
+
+<main>
+<div class="band upband"><div class="wrap" id="site-status"></div></div>
+<section id="v-domestic">
+ <div class="hero band intro">
+  <div class="wrap">
+   <span class="tag">Domestic · Across India</span>
+   <h2>The heartbeat of Indian sport</h2>
+   <p>Track every national championship, multi-sport game, and homegrown league shaping the future of Indian sport.</p>
+  </div>
+ </div>
+ <div class="band fbband"><div class="wrap"><div class="fbar" id="fb-domestic" role="group" aria-label="Filter events"></div><p class="fempty" id="fe-domestic" hidden></p></div></div>
+ <div class="hero band kiyg-lead" data-kiyg>
+  <div class="wrap hgrid">
+   <div>
+    <span class="tag">Domestic · Multi-sport games</span>
+    <h2>Khelo India Youth Games 2026, Telangana</h2>
+    <ul class="pts">
+     <li><b>Historic Host:</b> Telangana hosts the 8th edition for the very first time.</li>
+     <li><b>Pan-India Participation:</b> Young athletes from all 36 states and union territories compete.</li>
+     <li><b>Multi-City Action:</b> Events span across Hyderabad and five other Telangana cities.</li>
+     <li><b>New Additions:</b> Softball makes its medal debut, while sailing joins as a demonstration sport.</li>
+    </ul>
+    <div class="stars" id="kiyg-stars">
+     <h3>⭐ Star performers <span>after Day 2</span></h3>
+     <ul class="pts">
+      <li><b>Lokesh Choudhary (Rajasthan):</b> cycling hat-trick, golds in the 1000m time trial, team sprint and individual pursuit.</li>
+      <li><b>Harsabardhan Sahu (Odisha):</b> lifts 221kg for boys' 55kg gold, his second straight Khelo India title.</li>
+      <li><b>Aditi Hegde (Maharashtra):</b> swimming double in the girls' 200m and 800m freestyle.</li>
+      <li><b>I S Brindey (Andaman &amp; Nicobar):</b> two cycling golds, the 500m time trial and individual sprint.</li>
+      <li><b>Baggu Goutham (Telangana):</b> wins the hosts' first gold, boys' 50m butterfly in 24.81s.</li>
+      <li><b>Maharashtra clean sweep:</b> gold, silver and bronze in the girls' 100m breaststroke.</li>
+     </ul>
+    </div>
+    <div class="facts">
+     <div><span class="num">27</span>sports</div>
+     <div><span class="num">~6K</span>athletes</div>
+     <div><span class="num">6</span>cities</div>
+     <div><span class="num">11–22</span>December</div>
+    </div>
+   </div>
+   <div class="goldbox" aria-live="polite">
+    <div class="lab" id="gb-lab">Medal tracker</div>
+    <span class="big num" id="gb-big">–</span>
+    <div class="sub" id="gb-sub"></div>
+    <div class="prog"><i id="gb-bar" style="width:0"></i></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="band kmore-bar" id="kmore-bar" data-kiyg hidden><div class="wrap"><button type="button" class="kmore-btn" id="kmore-btn" aria-expanded="false"><span><b>Medal table, results &amp; venues</b><small id="kmore-sub">Opens automatically on 10 Dec, a day before the Games</small></span><i>Show ▾</i></button></div></div>
+ <div class="band sec" data-kiyg data-kmore>
+  <div class="wrap">
+   <h2 id="mt-title">Medal table</h2>
+   <p class="lede" id="mt-lede"></p>
+   <div class="champ" id="champ">
+    <div class="card c1"><span class="medal">1</span><div><div class="num">Maharashtra</div><small>2025 champions · 5th title · 58 gold</small></div></div>
+    <div class="card c2"><span class="medal">2</span><div><div class="num">Haryana</div><small>2025 runners-up · 39 gold</small></div></div>
+    <div class="card c3"><span class="medal">3</span><div><div class="num">Rajasthan</div><small>2025 third place · 24 gold</small></div></div>
+   </div>
+   <div class="ctrl">
+    <input type="search" class="srch" id="q" placeholder="Find state or UT" aria-label="Find your state or union territory">
+    <button class="more" id="all" type="button">Show all 36</button>
+   </div>
+   <div class="card scroll mt">
+    <table>
+     <thead><tr><th>#</th><th>State / UT</th><th><span class="lg">Gold</span><span class="sm">G</span></th><th><span class="lg">Silver</span><span class="sm">S</span></th><th><span class="lg">Bronze</span><span class="sm">B</span></th><th><span class="lg">Total</span><span class="sm">Tot</span></th></tr></thead>
+     <tbody id="tb"></tbody>
+    </table>
+   </div>
+   <p class="note"><span id="upd"></span></p>
+  </div>
+ </div>
+
+ <div class="band sec" style="padding-top:0" id="outcomes" data-kiyg data-kmore>
+  <div class="wrap">
+   <h2>Latest outcomes and highlights</h2>
+   <p class="lede">Gold medal results from the latest days of the Games, with a source for each. Tap any sport to filter the feed.</p>
+   <div class="ogrid">
+    <div>
+     <details class="rmore" id="rmore">
+      <summary><span>More on individual events</span><em id="rmore-n"></em><i>Show ▾</i></summary>
+      <div class="fpills" id="fpills" role="group" aria-label="Filter by sport"></div>
+      <div class="res" id="res" aria-live="polite"></div>
+     </details>
+    </div>
+    <aside class="card watch" aria-labelledby="wtitle">
+     <h3 id="wtitle">Where to watch live</h3>
+     <span class="soon">Based on past Khelo India Games. The 2026 broadcast partner hasn't been announced yet.</span>
+     <ul class="wl" id="wl"></ul>
+     <div id="vids"></div>
+    </aside>
+   </div>
+  </div>
+ </div>
+
+ <div class="band sec" style="padding-top:0" data-kiyg data-kmore>
+  <div class="wrap cz" data-sum="Hyderabad plus 5 more cities · see which sports are where">
+   <h2>27 sports, 6 cities</h2>
+   <p class="lede">Hyderabad hosts 22 sports across major venues like LB Stadium and Gachibowli—featuring softball’s medal debut and sailing as a demonstration event.</p>
+   <p class="czs"></p>
+   <div class="czb"><div class="cities" id="cities"></div></div>
+  </div>
+ </div>
+
+ <div class="band sec" style="padding-top:0" data-fwrap>
+  <div class="wrap">
+   <h2>More domestic events</h2>
+   <p class="lede">National championships coming up across India, in date order.</p>
+   <div class="next evl" id="ev-domestic"></div>
+  </div>
+ </div>
+</section>
+
+<section id="v-international" hidden>
+ <div class="hero band intro">
+  <div class="wrap">
+   <span class="tag">International · Team India</span>
+   <h2>India on the global stage</h2>
+   <p>From home soil to world arenas, follow every international clash, championship, and medal hunt against the world’s best.</p>
+  </div>
+ </div>
+ <div class="band fbband"><div class="wrap"><div class="fbar" id="fb-international" role="group" aria-label="Filter events"></div><p class="fempty" id="fe-international" hidden></p></div></div>
+ <div class="band iwband" id="spot-band" data-until="2026-12-19"><div class="wrap">
+  <a class="spot" id="spotlight" href="#ev-fih-youth-hockey5s-world-cup-2026">
+   <span class="spot-tag">🏆 Hockey · FIH Youth Hockey5s World Cup · Cairo</span>
+   <h2>Double world champions!</h2><i class="spot-tri" aria-hidden="true"></i>
+   <p>India win <b>both the men's and women's titles</b> at the first-ever Youth Hockey5s World Cup.</p>
+   <div class="spot-grid">
+    <div><b>Men · Champions</b><span>Beat South Africa 8–5 in the final · unbeaten all tournament · coach Sardar Singh</span></div>
+    <div><b>Women · Champions</b><span>Beat Ukraine 3–2 in the final · shootout win over China in the semis · coach Rani Rampal</span></div>
+   </div>
+   <span class="spot-go">See the full run ↓</span>
+  </a>
+ </div></div>
+ <div class="band iwband"><div class="wrap" id="india-watch"></div></div>
+ <div class="band iwband" data-fwrap><div class="wrap" id="recent-wins"></div></div>
+ <div class="band iwband"><div class="wrap" id="chess-live"></div></div>
+ <div class="band sec" data-fwrap>
+  <div class="wrap"><h2>World events hosted in India</h2><p class="lede">International competitions coming to Indian venues, in date order.</p><div class="next evl" id="ev-intl"></div></div>
+ </div>
+ <div class="band sec" style="padding-top:0" data-fwrap>
+  <div class="wrap"><h2>Team India abroad</h2><p class="lede">Indian teams competing in international events overseas.</p><div class="next evl" id="ev-abroad"></div></div>
+ </div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <p><strong>GlobalTechStories presents · India Sports Tracker.</strong> Created by <strong>Biswajit Mohanty</strong>. Follow <strong>@biswajit_6m</strong> and <strong>@indiasportstracker</strong> on Instagram and Facebook.</p>
+  <p>Event facts from the KIYG 2026 schedule as reported by myKhel, Telangana Today and Utkarsh (Nov 2026); FIH Pro League details from UNI (Oct 2026); other event dates from BAI, BWF, ISSF, AKFI, AFI and news reports (Dec 2026); chess score from FIDE match reports. Medal counts come from the official KIYG 2026 medal table and are updated daily.</p>
+ </div>
+</footer>
+
+<script>
+{
+/* ===== LIVE DATA =====
+   This page reads data/kiyg.json and data/content.json, which are updated daily.
+   The lists below are only the fallback when those files can't be loaded. */
+const API = "data/kiyg.json";
+let VIDEOS = [];
+
+/* ===== FALLBACK DATA (used only if the API is unreachable) =====
+   Add medals as [gold, silver, bronze]. States not listed show 0.
+   Example: "Maharashtra": [5, 3, 4],                                   */
+let MEDALS = {
+};
+let UPDATED = ""; // e.g. "12 Dec 2026, 9:00 PM IST"
+
+/* ===== RESULTS: add each finished event at the TOP of this list =====
+   sport must match a sport name below exactly (e.g. "Athletics").
+   video: paste an official highlights link (SAI / Khelo India / Prasar Bharati
+   YouTube, or the broadcaster's page). Leave "" if there isn't one yet.
+   Example:
+   {date:"12 Dec", sport:"Athletics", event:"Boys 100m final",
+    winner:"Athlete name (State)", score:"10.71s", note:"One-line takeaway.",
+    video:"https://www.youtube.com/watch?v=..."},                         */
+let RESULTS = [
+];
+
+/* ===== WHERE TO WATCH: update once the 2026 broadcaster is confirmed ===== */
+let WATCH = [
+ {name:"DD Sports", how:"TV channel · live telecast"},
+ {name:"Prasar Bharati Sports", how:"YouTube · free live streams", url:"https://www.youtube.com/results?search_query=Prasar+Bharati+Sports+Khelo+India"},
+ {name:"Waves", how:"Prasar Bharati's OTT app"},
+ {name:"Khelo India", how:"Official schedule and results", url:"https://www.kheloindia.gov.in"}
+];
+
+const TEAMS = ["Andhra Pradesh","Arunachal Pradesh","Assam","Bihar","Chhattisgarh","Goa","Gujarat","Haryana","Himachal Pradesh","Jharkhand","Karnataka","Kerala","Madhya Pradesh","Maharashtra","Manipur","Meghalaya","Mizoram","Nagaland","Odisha","Punjab","Rajasthan","Sikkim","Tamil Nadu","Telangana","Tripura","Uttar Pradesh","Uttarakhand","West Bengal","Andaman and Nicobar Islands","Chandigarh","Dadra and Nagar Haveli and Daman and Diu","Delhi","Jammu and Kashmir","Ladakh","Lakshadweep","Puducherry"];
+const CITIES = [
+ ["Hyderabad",["Badminton","Basketball","Boxing","Cycling","Fencing","Football","Gatka","Gymnastics","Hockey","Kalarippayattu","Kho Kho","Mallakhamb","Rowing","Shooting","Softball","Swimming","Tennis","Thang Ta","Volleyball","Weightlifting","Wrestling","Yogasana"]],
+ ["Hanamkonda",["Athletics"]],["Khammam",["Archery"]],["Karimnagar",["Judo"]],
+ ["Nizamabad",["Table tennis"]],["Mahbubnagar",["Kabaddi"]]
+];
+const esc = v => String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+let rows=[],started=false;
+function computeRows(){
+rows = [...new Set([...TEAMS,...Object.keys(MEDALS)])].map(n=>{const m=MEDALS[n]||[0,0,0];return {n,g:m[0],s:m[1],b:m[2],t:m[0]+m[1]+m[2]}});
+started = rows.some(r=>r.t>0);
+rows.sort((a,b)=>b.g-a.g||b.s-a.s||b.b-a.b||(a.n==="Maharashtra"?-1:b.n==="Maharashtra"?1:a.n.localeCompare(b.n)));
+let rank=0,prev=null;rows.forEach((r,i)=>{const k=r.g+"-"+r.s+"-"+r.b;if(k!==prev){rank=i+1;prev=k}r.r=started?rank:"–"});
+}
+computeRows();
+
+const tb=document.getElementById("tb"),q=document.getElementById("q"),allBtn=document.getElementById("all");
+let showAll=false;
+function render(){
+ const f=q.value.trim().toLowerCase();
+ let list=rows.filter(r=>r.n.toLowerCase().includes(f));
+ if(!f&&!showAll)list=list.slice(0,10);
+ tb.innerHTML=list.map(r=>`<tr class="${r.n==="Maharashtra"?"dc":""}${started&&r.r<=3?" p"+r.r:""}"><td class="r">${started&&r.r<=3?`<span class="rk k${r.r}">${r.r}</span>`:r.r}</td><td>${esc(r.n)}${r.n==="Maharashtra"?'<span class="badge">Defending champion</span>':""}${r.n==="Telangana"?'<span class="badge">Host</span>':""}</td><td><span class="mp mg">${r.g}</span></td><td><span class="mp ms">${r.s}</span></td><td><span class="mp mb">${r.b}</span></td><td class="t"><span class="mp mt0">${r.t}</span></td></tr>`).join("")||`<tr><td></td><td>No state or UT matches that.</td><td></td><td></td><td></td><td></td></tr>`;
+ allBtn.textContent=showAll?"Show top 10":"Show all "+rows.length;
+ allBtn.hidden=!!f;
+ renderChamp();
+}
+/* Podium cards: last year's top 3 before the Games, this year's leaders once medals are won */
+const champEl=document.getElementById("champ"),champ2025=champEl.innerHTML;
+function renderChamp(){
+ const gamesOn=Date.now()>=Date.UTC(2026,11,11)-5.5*36e5;
+ if(!started){champEl.classList.remove("podon");champEl.innerHTML=champ2025;champEl.hidden=gamesOn;return}
+ const lbl=["Leading","2nd","3rd"],fin=Date.now()>=Date.UTC(2026,11,23)-5.5*36e5;
+ champEl.hidden=false;champEl.classList.add("podon");
+ const top=rows.slice(0,3),ord=[1,0,2].filter(i=>top[i]);
+ champEl.innerHTML=`<div class="pod" role="list" aria-label="${fin?"Final podium":"Top 3 right now"}">`+ord.map(i=>{const r=top[i];return `<div class="pc p${i+1}" role="listitem"><div class="pn">${esc(r.n)}</div><div class="ps">${fin?["Champions","Runners-up","Third place"][i]:lbl[i]}<br><b>${r.g}</b> gold · <b>${r.t}</b> medal${r.t===1?"":"s"}</div><div class="pb">${r.r}</div></div>`}).join("")+`</div>`;
+}
+q.addEventListener("input",render);
+allBtn.addEventListener("click",()=>{showAll=!showAll;render()});
+render();
+
+const SPORTS=CITIES.flatMap(c=>c[1]).sort((a,b)=>a.localeCompare(b));
+let N={};function countN(){N={};RESULTS.forEach(r=>{N[r.sport]=(N[r.sport]||0)+1})}
+countN();
+const cnt=s=>N[s]?`<i>${N[s]}</i>`:"";
+const [hyd,...rest]=CITIES;
+function renderCities(){document.getElementById("cities").innerHTML=`<div class="card hyd"><h3>${esc(hyd[0])}</h3><div class="cnt">${hyd[1].length} sports</div><div class="chips">${hyd[1].map(s=>`<button type="button" data-sport="${esc(s)}" class="${s==="Softball"?"new":""}">${esc(s)}${s==="Softball"?" · debut":""}${cnt(s)}</button>`).join("")}</div><p class="tip">Tap a sport to see its results.</p></div>
+<div class="card"><h3>Other host cities</h3><div class="cnt">One sport each, plus the demo event</div><ul class="clist">${rest.map(([c,sp])=>`<li><b>${esc(c)}</b><button type="button" class="sp" data-sport="${esc(sp[0])}">${esc(sp[0])}${cnt(sp[0])}</button></li>`).join("")}<li><b>Sailing (demo)</b><span style="color:var(--mut);font-size:14px">No medals · venue TBA</span></li></ul></div>`;}
+renderCities();
+
+const safeUrl=u=>/^https:\/\//.test(u||"")?u:"";
+let cur="All";
+const fp=document.getElementById("fpills"),resEl=document.getElementById("res");
+function renderPills(){
+ fp.innerHTML=["All",...SPORTS].map(s=>`<button type="button" class="fp" data-f="${esc(s)}" aria-pressed="${s===cur}">${s==="All"?"All sports":esc(s)}${s==="All"?(RESULTS.length?`<i>${RESULTS.length}</i>`:""):cnt(s)}</button>`).join("");
+}
+function card(r){
+ const v=safeUrl(r.video),src=safeUrl(r.sourceUrl);
+ return `<article class="rc"><div class="rh"><span class="sb">${esc(r.sport)}</span><span class="ev">${esc(r.event)}</span><span class="dt">${esc(r.date||"")}</span></div>
+ <div class="win">${esc(r.winner)}${r.score?` <span>· ${esc(r.score)}</span>`:""}</div>
+ ${r.note?`<p class="take">${esc(r.note)}</p>`:""}
+ ${v||src?`<div class="ra">${v?`<a class="hl" href="${esc(v)}" target="_blank" rel="noopener">Watch official highlights ↗</a>`:""}${src?`<a class="src" href="${esc(src)}" target="_blank" rel="noopener">Source ↗</a>`:""}</div>`:""}</article>`;
+}
+function renderRes(){
+ const list=cur==="All"?RESULTS:RESULTS.filter(r=>r.sport===cur);
+ if(list.length){resEl.innerHTML=list.map(card).join("");return}
+ if(cur!=="All"){resEl.innerHTML=`<p class="empty">No ${esc(cur)} results yet. They'll appear here once the event is held. <button type="button" data-f="All">Show all sports</button></p>`;return}
+ resEl.innerHTML=Date.now()>=Date.UTC(2026,11,11)-5.5*36e5?`<p class="empty">Results are on the way. Check back shortly.</p>`:`<p class="empty">First results arrive 11 December, when the Games begin. Each result will show the winner, the score and a link to official highlights.</p>`;
+}
+function setF(s,jump){cur=s;renderPills();renderRes();
+ const rn=document.getElementById("rmore-n");if(rn)rn.textContent=RESULTS.length?`${RESULTS.length} results so far · filter by sport`:"";
+ if(jump){document.getElementById("rmore").open=true;document.getElementById("outcomes").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
+  const b=fp.querySelector(`[data-f="${CSS.escape(s)}"]`);if(b)b.scrollIntoView({inline:"center",block:"nearest"})}}
+document.addEventListener("click",e=>{
+ const f=e.target.closest("[data-f]");if(f){setF(f.dataset.f,false);return}
+ const s=e.target.closest("[data-sport]");if(s)setF(s.dataset.sport,true);
+});
+setF("All",false);
+function renderWatch(){
+ document.getElementById("wl").innerHTML=WATCH.map(w=>{const u=safeUrl(w.url);return `<li class="wr"><div><b>${esc(w.name)}</b><span>${esc(w.how)}</span></div>${u?`<a class="wo" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Open ${esc(w.name)}">Open ↗</a>`:""}</li>`}).join("");
+ const vids=VIDEOS.filter(v=>safeUrl(v.url)).slice(0,4);
+ document.getElementById("vids").innerHTML=vids.length?`<h4>Latest official videos</h4><ul class="wl">${vids.map(v=>`<li><a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener">${esc(v.title)} ↗</a>${v.sport?`<span>${esc(v.sport)}${v.live?" · live":""}</span>`:""}</li>`).join("")}</ul>`:"";
+}
+renderWatch();
+
+/* Countdown / status, based on India time */
+const DAY=864e5, IST=5.5*36e5;
+const start=Date.UTC(2026,11,11)-IST, end=Date.UTC(2026,11,23)-IST;
+const lab=document.getElementById("gb-lab"),big=document.getElementById("gb-big"),sub=document.getElementById("gb-sub"),bar=document.getElementById("gb-bar");
+const lede=document.getElementById("mt-lede"),title=document.getElementById("mt-title");
+function tick(){
+ const now=Date.now();
+ if(now<start){
+  const d=Math.ceil((start-now)/DAY);
+  lab.textContent="Medal tracker";
+  big.textContent=d+(d===1?" day":" days");sub.textContent="to go · Games start 11 December";
+  bar.style.width="0%";
+  lede.textContent="Live medal tracking starts 11 December, ranked by Gold, Silver, and Bronze to match the official standings. Until then, explore all 36 participating states and UTs alongside last year’s podium finishers.";
+ }else if(now<end){
+  const d=Math.floor((now-start)/DAY)+1;
+  lab.textContent="Medal tracker";big.textContent="Day "+d;sub.textContent="of 12 · Games in progress";
+  bar.style.width=(d/12*100)+"%";title.textContent="Medal table";
+  lede.textContent="Ranked by gold, then silver, then bronze. Updated daily.";
+ }else{
+  lab.textContent="Final medal table";big.textContent="Complete";sub.textContent="11–22 December 2026";bar.style.width="100%";
+  title.textContent="Final medal table";lede.textContent="Ranked by gold, then silver, then bronze.";
+ }
+}
+tick();setInterval(tick,60000);
+function renderUpd(){document.getElementById("upd").textContent=UPDATED?"Medals last updated: "+UPDATED:"Medal counts start when the first medals are awarded.";}
+renderUpd();
+
+/* Live data from the API */
+const fmtIST=iso=>{try{return new Intl.DateTimeFormat("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit",timeZone:"Asia/Kolkata"}).format(new Date(iso))+" IST"}catch{return ""}};
+function apply(d){
+ if(!d||!d.medals||!Array.isArray(d.results))return;
+ MEDALS={};(d.medals.table||[]).forEach(r=>{if(r.t>0||!TEAMS.includes(r.team))MEDALS[r.team]=[r.g,r.s,r.b]});
+ UPDATED=d.medals.updatedAt?fmtIST(d.medals.updatedAt):"";
+ RESULTS=d.results;
+ if(Array.isArray(d.watch)&&d.watch.length)WATCH=d.watch;
+ VIDEOS=Array.isArray(d.videos)?d.videos:[];
+ computeRows();render();countN();renderCities();setF(cur,false);renderWatch();renderUpd();
+ if(d.stars&&Array.isArray(d.stars.items)&&d.stars.items.length){const box=document.getElementById("kiyg-stars");
+  box.querySelector("h3 span").textContent=d.stars.after||"";
+  box.querySelector("ul").innerHTML=d.stars.items.map(x=>`<li><b>${esc(x.who)}:</b> ${esc(x.text)}</li>`).join("")}
+}
+async function refresh(){
+ try{const r=await fetch(API,{cache:"no-store"});if(r.ok)apply(await r.json())}catch{}
+}
+refresh();
+setInterval(()=>{if(document.visibilityState==="visible")refresh()},600000);
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")refresh()});
+
+/* ===== TRACKER SECTIONS =====
+   On your site, everything below (event cards, chess, India watch, recent wins, site status)
+   loads from data/content.json. The lists here are the
+   fallback when that file can't be loaded. Edit the JSON file, not these lists. */
+function bootContent(CT){CT=CT||{};
+/* ===== EVENTS: add or edit events here =====
+   type: "domestic" | "intl" (world events hosted in India) | "abroad" (Team India overseas)
+   start/end: YYYY-MM-DD. tba: true if the dates aren't final yet. */
+/* ===== SPORT TIERS =====
+   Tier 1: the 10 core sports, followed all season (upcoming events show up to 3 months ahead).
+   Tier 2: every other sport, event-only: shown 2 weeks before it starts, while it runs, and for 2 days
+   after it ends. After that it stays only if India won a medal or title (medals or winner set). */
+const TIER1=window.TIER1=["Cricket","Badminton","Shooting","Chess","Hockey","Athletics","Wrestling","Boxing","Football","Para sports"];
+const sportGroup=window.sportGroup=s=>/^Para/i.test(s)?"Para sports":s;
+const isT1=window.isT1=s=>s==="Khelo India"||TIER1.includes(sportGroup(s));
+let EVENTS=[
+ {type:"intl",sport:"Badminton",name:"Guwahati Masters 2026",level:"BWF Super 100",start:"2026-12-01",end:"2026-12-06",strip:"2026-12-08",venue:"Guwahati, Assam",note:"",points:["**Last edition** on the BWF calendar for now","Dropped from the **2027–30** Super 100 list"]},
+ {type:"abroad",sport:"Badminton",name:"BWF World Tour Finals 2026",level:"Season finale",start:"2026-12-09",end:"2026-12-13",venue:"Hangzhou Olympic Sports Centre Gymnasium, China",note:"",badge:"Lakshya out in semis",points:["**Semi-final (12 Dec)**: **Lakshya Sen** loses **11-21, 13-21** to **Anders Antonsen** in 47 minutes; Antonsen avenges his group-stage defeat","**Lakshya Sen** topped Group B **unbeaten**, beating world No. 1 **Kunlavut Vitidsarn**, world No. 3 **Anders Antonsen** and world champion **Alex Lanier**","**PV Sindhu** went out after losses to Chen Yu Fei and Akane Yamaguchi, then signed off with a **21-12, 21-9** win over Pornpawee Chochuwong","Top 8 of the season in each event; two groups of four, top two reach the semi-finals","Finals on **13 Dec**"],sections:[{t:"Lakshya Sen · Men's singles Group B",rows:[["vs Kunlavut Vitidsarn (THA) · 9 Dec","Won 21-10, 21-12"],["vs Anders Antonsen (DEN) · 10 Dec","Won 18-21, 21-19, 21-15"],["vs Alex Lanier (FRA) · 11 Dec","Won 21-12, 21-13"],["Semi-final vs Anders Antonsen · 12 Dec","Lost 11-21, 13-21"]]},{t:"PV Sindhu · Women's singles Group A",rows:[["vs Chen Yu Fei (CHN) · 9 Dec","Lost 19-21, 18-21"],["vs Akane Yamaguchi (JPN) · 10 Dec","Lost"],["vs Pornpawee Chochuwong (THA) · 11 Dec","Won 21-12, 21-9"]]}]},
+ {type:"domestic",sport:"Badminton",name:"Khelo India Youth Games · Badminton",gamesStart:"2026-12-11",level:"KIYG 2026",start:"2026-12-12",end:"2026-12-15",venue:"Gachibowli Indoor Stadium, Hyderabad",note:"",points:["Badminton competitions of the **Khelo India Youth Games 2026** began on **12 Dec**; medals decided by **15 Dec**","Under-18 players from states across India · results feed into the KIYG medal table above"]},
+ {type:"domestic",sport:"Tennis",name:"World Tennis League 2026",level:"Season 5 · team exhibition",start:"2026-12-17",end:"2026-12-20",venue:"KSLTA S.M. Krishna Tennis Stadium, Bengaluru",note:"",points:["Indian players named: **Sumit Nagal**, **Dhakshineswar Suresh**, **Ramkumar Ramanathan**, **Yuki Bhambri**, **Maaya Rajeshwaran Revathi**, **Shrivalli Rashmikaa Bhamidipaty**, **Rutuja Bhosale** and **Vaishnavi Adkar**","Indian players share the court with leading international names","**Dhakshineswar Suresh** won all three of his matches in India's 2026 Davis Cup tie against the Netherlands"]},
+ {type:"domestic",sport:"Badminton",name:"88th Senior National Badminton Championships",level:"BAI",start:"2026-12-17",end:"2026-12-24",venue:"Bhubaneswar, Odisha",note:"",points:["India's **national championships**, with team and individual events for men and women","Dates and venue as per the **BAI calendar**"]},
+ {type:"intl",sport:"Tennis",name:"Davis Cup 2027 Qualifiers · India vs Canada",level:"Qualifiers 1st round · home tie",start:"2027-02-05",end:"2027-02-07",when:"Feb 2027",venue:"India · venue to be confirmed by AITA",note:"",points:["India host **8th seeds Canada** in the opening round; the two-day tie is on **5–6 or 6–7 Feb**","Winner plays **USA or Chinese Taipei** in the Qualifiers 2nd round (17–19 Sep 2027); loser drops to World Group I","Format: two singles on day 1, then doubles and two reverse singles on day 2","In 2026 India beat the **Netherlands 3–2** in Bengaluru, then lost **3–1 to South Korea** in Seoul"]},
+ {type:"intl",sport:"Badminton",name:"Odisha Masters 2026",level:"BWF Super 100",start:"2026-12-08",end:"2026-12-13",venue:"Jawaharlal Nehru Indoor Stadium, Cuttack",note:"",badge:"Finals today",points:["**Semi-finals (12 Dec)**: **Pranay Shettigar** beats Tushar Suveer (7) in the all-Indian men's singles semi-final and plays the **final on 13 Dec**","**Tanya Hemanth (5)** loses her women's singles semi-final to Yataweemin Ketklieng (8); top seeds **Hariharan Amsakarunan / M R Arjun** lose the men's doubles semi-final","**Quarter-finals (11 Dec)**: **Tanya Hemanth** beats Isharani Baruah **22-20, 21-13**; **Tushar Suveer** beats Lakshay Sharma **21-23, 22-20, 21-17**; **Pranay Shettigar** beats Aidil Sholeh **21-15, 21-7**","Out in the quarter-finals: **Rounak Chouhan (2)** (17-21 in the decider to Eogene Ewe), Surya Tamiri, Malvika Bansod and Vennala Kalagotla","**Day 3 (10 Dec)**: **Lakshay Sharma** stuns 3rd seed **Cheam June Wei 21-11, 21-14**; **Pranay Shettigar** beats 5th seed Harry Huang **21-15, 7-21, 21-18**; Ginpaul Sonna loses in three games to 6th seed Eogene Ewe","**Day 1 (8 Dec)**: Manav Choudhary, Aditya Tripathi, Kaushal Dharmamer, Bharat Raghav, Dhruv Negi and Mithun Manjunath win men's singles matches","Mixed doubles: **Rutaparna Panda / Viraj Kuvale** win **21-8, 21-17**","**Day 2**: defending champion **Kiran George**, Ginpaul Sonna, Pranay Shettigar and Tushar Suveer reach the **men's singles last 16**","Women's singles last 16: **Isharani Baruah**, Tanvi Patri, Surya Tamiri, Aakarshi Kashyap, Vennala Kalagotla, Naisha Kaur Bhatoye","2025 champions: **Kiran George** and **Unnati Hooda**","Dropped from the **2027–30** calendar: this is its **final scheduled edition**"]},
+ {type:"domestic",sport:"Kabaddi",name:"73rd Senior National Kabaddi Championship (Men)",start:"2027-01-07",end:"2027-01-10",venue:"Sir M Vishveshvaraiah Stadium, Mandya, Karnataka",note:"",points:["**30+** teams in the draw","**Indian Railways** defend the title they won in Vadodara"]},
+ {type:"domestic",sport:"Hockey",name:"Hockey India League 2027",start:"2027-01-01",end:"2027-01-31",venue:"Venues to be announced",note:"",points:["**Men's and women's** franchise hockey","Schedule **not announced yet**"],tba:true,when:"January 2027"},
+ {type:"intl",sport:"Badminton",name:"India Open 2027",level:"BWF Super 750",start:"2027-02-02",end:"2027-02-07",venue:"Indira Gandhi Indoor Stadium, New Delhi",note:"",points:["Moved from **January to February**","Follows players' complaints about Delhi's **winter air** and **cold courts**"]},
+ {type:"domestic",sport:"Multi-sport",name:"39th National Games",start:"2027-03-10",end:"2027-03-30",venue:"Meghalaya",note:"",points:["India's **biggest** domestic multi-sport event","Coincides with Meghalaya's **55th year** of statehood"],tba:true},
+ {type:"intl",sport:"Shooting",name:"ISSF World Cup (Rifle/Pistol/Shotgun)",start:"2027-04-21",end:"2027-04-30",venue:"Dr Karni Singh Shooting Range, New Delhi",note:"",points:["A key **LA 2028** Olympic qualifier","**12 quota places** on offer"]},
+ {type:"intl",sport:"Athletics",name:"3rd Asian Relays Championships",start:"2027-05-01",end:"2027-05-31",venue:"Sector 7 Sports Complex, Chandigarh",note:"",points:["**First time** India hosts it","Men's, women's and mixed **4x100m** and **4x400m** relays"],tba:true,when:"May 2027"},
+ {type:"intl",sport:"Cricket",name:"Border-Gavaskar Trophy 2027 · India vs Australia",level:"5 Tests",start:"2027-01-21",end:"2027-03-03",venue:"Nagpur · Chennai · Guwahati · Ranchi · Ahmedabad",note:"",points:["India's **last series** of this World Test Championship cycle","WTC table: India **4th** on **48.72%**, a big series win needed for the final","**Nagpur** 21–25 Jan · **Chennai** 29 Jan–2 Feb","**Guwahati** 11–15 Feb · **Ranchi** 19–23 Feb · then **Ahmedabad**"]},
+ {type:"abroad",sport:"Para archery",name:"Fazza World Archery Para Series 2026",level:"World Archery Para Series · Stage 5",start:"2026-12-09",end:"2026-12-10",venue:"Dubai Club for People of Determination, UAE",note:"",medals:{g:8,s:4,b:4},winner:"India top the medal table · 16 medals",points:["**Bhawna** and **Vijay Sundi** won **three golds each**, including the recurve individual titles","**Sheetal Devi** won compound women's individual gold, beating Kazakhstan's Zhanat Aitimova **136–133**","India reached the final in **all seven team events**, winning five of them"],sections:[{t:"Individual finals · 10 Dec",rows:[["🥇 Vijay Sundi · Recurve men","Won 7–3 vs Stephane Vaudier (FRA)"],["🥇 Bhawna · Recurve women","Won 6–0 vs Hayeon Kwon (KOR)"],["🥇 Sheetal Devi · Compound women","Won 136–133 vs Zhanat Aitimova (KAZ)"],["🥉 Payal Nag · Compound women","Bronze"]]},{t:"Team finals · 9 Dec",rows:[["🥇 Vivek Chikara / Shyam Sunder Swami","Compound men's doubles · 147–145 vs France"],["🥇 Vivek Chikara / Sheetal Devi","Compound mixed team · 148–145 vs France"],["🥇 Vijay Sundi / Dhanna Ram Godara","Recurve men's doubles · vs Hong Kong"],["🥇 Bhawna / Pooja Kumari","Recurve women's doubles"],["🥇 Bhawna / Vijay Sundi","Recurve mixed team"]]}]},
+ {type:"abroad",sport:"Para powerlifting",name:"World Para Powerlifting Championships",level:"Elite · Next Gen · Rookie",start:"2026-11-27",end:"2026-12-02",venue:"Manama, Bahrain",results:true,note:"",medals:{g:7,s:7,b:3},points:["**Ashok Malik**: Elite gold in men's 65 kg with **193 kg**","**Jhandu Kumar** (72 kg, **196 kg**) and **Jaspreet Kaur** (women's 50 kg, **285 kg**): Elite silver. Jaspreet is India's **first woman** world medallist in the sport","**Mixed team** bronze, incl. Manish Kumar: India's **first team medal**","**2 gold each**: Makeshwaren (+107 kg), Nitin Kumar (65 kg), Pritam Punia (80 kg)","Next Gen silver: **Rao Suhail** (2), **Ganeshan Harishaktivel**, **Syed Mehdi Haider Jafri**, **Ajay Pateliya**; bronze: Harishaktivel, Jafri"]},
+ {type:"abroad",sport:"Shooting",name:"ISSF World Cup Final 2026",level:"Season finale",start:"2026-12-04",end:"2026-12-07",venue:"Rome, Italy",results:true,note:"",medals:{g:0,s:1,b:1},sections:[
+  {t:"Women's 10m air pistol",rows:[["Suruchi Singh","🥉 Bronze · 222.3"],["Esha Singh","4th · 200.9"],["Sainyam","7th · 139.8"]]},
+  {t:"Men's 10m air pistol",rows:[["Jaypal Malviya","4th · 198.8"],["Udhayveer Sidhu","7th · 137.1"]]},
+  {t:"Women's 10m air rifle",rows:[["Sonam Maskar","4th · shoot-off"]]},
+  {t:"Men's 50m rifle 3 positions",rows:[["Niraj Kumar","5th · 327.3"]]},
+  {t:"Women's 25m pistol",rows:[["Simranpreet Kaur Brar","🥈 Silver · 35 hits"],["Esha Singh","6th · after 3 shoot-offs"],["Manu Bhaker","10th in qualification"]]}]},
+ {type:"abroad",sport:"Hockey",name:"FIH Hockey Pro League 2026–27",start:"2026-12-08",end:"2027-06-27",venue:"Home and away legs",note:"",points:["India's **men's and women's** teams both play","**16 matches** each in a **nine-team** league"]},
+ {type:"intl",sport:"Basketball",name:"SABA Men's Basketball Championship 2026",level:"South Asian championship",start:"2026-12-05",end:"2026-12-10",venue:"Jawaharlal Nehru Indoor Stadium, Chennai",note:"",winner:"India · 7th SABA title, unbeaten",sections:[{t:"India's results",rows:[["vs Maldives · 5 Dec","Won 112–42"],["vs Bangladesh · 6 Dec","Won 105–43"],["vs Nepal · 9 Dec","Won 104–51"],["vs Bhutan · 10 Dec","Won 121–64"]]}],points:["India won **all four games**, scoring **100+** in every one; **Bangladesh** finished second","Seven titles in seven appearances since 2002","Veteran **Vishesh Bhriguvanshi** retired from international basketball after the final game","Sri Lanka withdrew; captain **Pranav Prince** led the side"]},
+{type:"intl",sport:"Basketball",name:"FIBA Women's Asia Cup 2027 Qualifiers · South Asia",level:"Women's · SABA Division B",start:"2026-12-06",end:"2026-12-10",venue:"Jawaharlal Nehru Indoor Stadium, Chennai",note:"",winner:"India · qualify for 2027 Asia Cup Division B",sections:[{t:"India's games",rows:[["vs Nepal · 6 Dec","Won 112–38"],["vs Sri Lanka · 7 Dec","Won 73–29"],["vs Maldives · 8 Dec","Won 87–31"]]},{t:"Final · 10 Dec",rows:[["🥇 India vs Nepal","Won 104–17"]]}],points:["India won **all four games** to take the only South Asia spot in **Division B**"]},
+{type:"intl",sport:"Cricket",name:"India vs Sri Lanka 2026",level:"3 ODIs · 3 T20Is",start:"2026-12-13",end:"2026-12-27",venue:"Visakhapatnam · Bengaluru · Ahmedabad · Rajkot · Cuttack · Pune",note:"",points:["**ODIs**: 13 Dec Visakhapatnam · 16 Dec Bengaluru · 19 Dec Ahmedabad","**T20Is**: 22 Dec Rajkot · 24 Dec Cuttack · 27 Dec Pune","**Jasprit Bumrah** returns to the ODI squad"]},
+ {type:"abroad",sport:"Hockey",name:"FIH Youth Hockey5s World Cup 2026",level:"Men's & women's",start:"2026-12-09",end:"2026-12-12",venue:"Zamalek Sporting Club, Cairo",winner:"India · men's and women's titles",note:"",points:["**Double world champions**: India win **both titles** at the first-ever Youth Hockey5s World Cup, **men beating South Africa 8–5** and **women beating Ukraine 3–2** in the finals on 12 Dec; both teams **unbeaten**","Men beat **Austria 6–2** in the semi-final, **Shahrukh Ali** with his third hat-trick of the tournament","Women beat **China 3–1 in a shootout** after a **4–4** draw: **Nousheen Naz** equalised late and goalkeeper **Mahak Parihar** starred in the shootout","Men topped Pool B with **three wins**; women topped Pool A on goal difference after coming back from **0–2** to draw with Kazakhstan","Inaugural edition · **12 teams** each in men's and women's · Coaches: **Sardar Singh** (men) and **Rani Rampal** (women)","**Diya** scored twice against Brazil, including the **first goal of the tournament**"],sections:[{t:"Men · Pool B · 1st",rows:[["vs Bangladesh · 9 Dec","Won 8–4"],["vs Switzerland · 10 Dec","Won 5–1"],["vs Chile · 10 Dec","Won 10–1"],["Semi-final vs Austria · 11 Dec","Won 6–2"],["Final vs South Africa · 12 Dec","🥇 Won 8–5 · Champions"]]},{t:"Women · Pool A · 1st",rows:[["vs Brazil · 9 Dec","Won 4–3"],["vs Egypt · 9 Dec","Won 7–0"],["vs Kazakhstan · 10 Dec","Drew 5–5"],["Semi-final vs China · 11 Dec","Drew 4–4, won 3–1 on shootout"],["Final vs Ukraine · 12 Dec","🥇 Won 3–2 · Champions"]]}]},
+ {type:"abroad",sport:"Cricket",name:"India Women tour of South Africa",level:"1 Test · 3 ODIs · 3 T20Is",start:"2026-12-09",sessions:["2026-12-09T13:30","2026-12-10T13:30","2026-12-11T13:30","2026-12-12T13:30","2026-12-16T13:30","2026-12-26T21:30","2026-12-29T21:30"],dur:7.5,end:"2026-12-30",venue:"Gqeberha · Paarl · Cape Town · Bloemfontein · Benoni · Potchefstroom",note:"",points:["**Test, final day (12 Dec)**: South Africa batted through, reaching **309/5** (Sune Luus 71) before rain; India were **23/1** in their second innings, with the Test **heading for a draw**","**Day 3**: India all out for **457**, a **181-run lead** · **Harmanpreet Kaur 131** (maiden Test hundred), **Smriti Mandhana 95**, **Richa Ghosh 88** · debutant Caitlin Wyngaard **5/77**","**Day 3**: South Africa **159/2** at stumps (Wolvaardt 70, Candler 54)","**Day 1**: South Africa **276 all out** (Kapp 60, Luus 51) · **Sayali Satghare 4/52**, **Sneh Rana 3/75**","**Smriti Mandhana** debuts as Test captain and leads all three formats","ODIs count for the **ICC Women's Championship**"],sections:[{t:"Test",rows:[["Only Test · Gqeberha","SA 276 & 309/5 · India 457 & 23/1"]]},{t:"ODIs",rows:[["1st ODI · Paarl","16 Dec"],["2nd ODI · Cape Town","19 Dec"],["3rd ODI · Bloemfontein","22 Dec"]]},{t:"T20Is",rows:[["1st T20I · Benoni","26 Dec"],["2nd T20I · Potchefstroom","29 Dec"],["3rd T20I · Potchefstroom","30 Dec"]]}]},
+ {type:"abroad",sport:"Football",name:"AFC Champions League 2 · Al-Shorta vs East Bengal",level:"Club · Group stage",start:"2026-12-08",end:"2026-12-08",venue:"Al-Shorta Stadium, Baghdad",sessions:["2026-12-08T21:30"],dur:2.25,note:"",points:["**Lost 0–3** in Baghdad: goals from Ateba (61'), Zirwa (77') and Mohanad Ali (88')","East Bengal finish **bottom of Group D** with **5 points** and are **out** of ACL Two","Al-Shorta top the group with 13 points; Al Hussein also go through"]},
+ {type:"domestic",sport:"Cricket",name:"Syed Mushtaq Ali Trophy 2026 · Final",badge:"Final today",level:"National T20",start:"2026-12-06",end:"2026-12-06",venue:"Vidarbha Cricket Association Stadium, Nagpur",note:"",winner:"Baroda · 3rd title",points:["**Baroda** beat **Andhra** by **7 wickets** with 18 balls to spare","**Andhra 150** all out: Ricky Bhui 42, **Safvan Patel 3/22**","**Baroda 154/3** in 17 overs: **Rasikh Salam 67*** off 36 balls"]},
+ {type:"domestic",sport:"Basketball",name:"76th Senior National Basketball Championship",level:"Men's & women's",start:"2026-12-20",end:"2026-12-27",venue:"Indore, Madhya Pradesh",note:"",points:["State teams from across India compete for the **men's and women's** national titles"]},
+{type:"domestic",sport:"Football",name:"Indian Super League 2026–27",badge:"Season in progress",level:"ISL · 13th season",start:"2026-10-10",end:"2027-05-08",venue:"Across India",note:"",sessions:["2026-12-14T19:30","2026-12-16T19:30"],dur:2,points:["Season runs **10 Oct – 8 May**; **East Bengal** are defending champions","This week: **Bengaluru FC** go top after a **1–0** win at Mohun Bagan · **FC Goa 5–3 Odisha FC** (Chiki hat-trick) · **Kerala Blasters 1–1 SC Delhi**","Coming up: **Kerala Blasters vs Punjab FC** (14 Dec, 7:30 PM) · **Odisha FC vs SC Delhi** (16 Dec, 7:30 PM)","ISL Cup final on **8 May 2027**"]},
+];
+if(Array.isArray(CT.events))EVENTS=CT.events;
+{
+const DAYMS=864e5,IST=5.5*36e5;
+const today=Math.floor((Date.now()+IST)/DAYMS);
+const dnum=s=>Math.floor(Date.parse(s+"T00:00:00Z")/DAYMS);
+const fmt=s=>new Date(s+"T00:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"});
+const range=e=>e.when?e.when:e.start===e.end?`${fmt(e.start)} ${e.start.slice(0,4)}`:`${fmt(e.start)} – ${fmt(e.end)} ${e.end.slice(0,4)}`;
+/* "Live now" = play is actually under way. Only events with known start times (sessions, IST "YYYY-MM-DDTHH:MM")
+   can be live; each session counts as live for e.dur hours (default 3). Everything else between start and end
+   is "In progress". */
+const nowM=()=>Math.floor((Date.now()+IST)/60000);
+const sm=x=>Math.floor(Date.parse(x+":00Z")/60000);
+const hm=x=>{const h=+x.slice(11,13),m=x.slice(14,16);return `${h%12||12}:${m} ${h<12?"AM":"PM"}`};
+function status(e){
+ const s=dnum(e.start),en=dnum(e.end),now=nowM(),dur=(e.dur||3)*60;
+ const ss=(e.sessions||[]).map(x=>[sm(x),x]).sort((a,b)=>a[0]-b[0]);
+ if(ss.some(([t])=>now>=t&&now<t+dur))return["live","Live now"];
+ if(today>en)return today-en<=2?["just","Just finished"]:["done","Completed"];
+ const nx=ss.find(([t])=>t>now),nxToday=nx&&dnum(nx[1].slice(0,10))===today;
+ const started=ss.some(([t])=>t<=now);
+ if(today>=s){
+  if(nxToday&&!started&&today===s)return["soon2",`Starts today · ${hm(nx[1])} IST`];
+  if(nxToday)return["onnow",`Today · ${hm(nx[1])} IST`];
+  if(e.badge)return["onnow",e.badge];
+  if(today===s&&!e.when&&e.start===e.end)return["onnow","Match day"];
+  if(e.gamesStart)return["onnow",`KIYG Day ${today-dnum(e.gamesStart)+1} · ${e.sport} Day ${today-s+1}`];
+  return["onnow",e.when?"In progress":`In progress · Day ${today-s+1}`];
+ }
+ const d=s-today;
+ if(e.when)return["",`Coming ${e.when.split(" ")[0]}`];
+ if(d<=30)return["soon2",d===1?"Starts tomorrow":`In ${d} days`];
+ return["",`In ${Math.round(d/30)} month${Math.round(d/30)>1?"s":""}`];
+}
+function scoreBox(s){const t=s.as+s.bs,pa=t?s.as/t*100:50;
+ return `<div class="cs"><div class="cs-row"><span class="cs-n in">${esc(s.a)} (IND)</span><span class="cs-s">${esc(String(s.as))} – ${esc(String(s.bs))}</span><span class="cs-n">${esc(s.b)}</span></div>
+ <div class="cs-bar"><i style="width:${pa}%"></i></div><div class="cs-m">${esc(s.after)} · ${esc(s.next)}</div></div>`}
+function render(type,id){
+ const el=document.getElementById(id);if(!el)return;
+ const list=EVENTS.filter(e=>e.type===type&&!(e.strip&&today>=dnum(e.start)&&today<=dnum(e.strip))).sort((a,b)=>{
+  const da=dnum(a.end)<today,db=dnum(b.end)<today;
+  return da-db||a.start.localeCompare(b.start)});
+ const t2keep=e=>{const s=dnum(e.start),en=dnum(e.end),won=e.winner||(e.medals&&e.medals.g+e.medals.s+e.medals.b>0);
+  return today<s?s-today<=14:today<=en+2?true:!!won};
+ const vis=list.filter(e=>isT1(e.sport)||t2keep(e));
+ const later=vis.filter(e=>dnum(e.start)-today>90),shown=vis.filter(e=>!later.includes(e));
+ el.innerHTML=shown.map(e=>{const[c,t]=status(e);const fs=c==="live"?"live":c==="onnow"?"on":c==="just"?"recent":c==="done"?(today-dnum(e.end)<=30?"recent":"old"):"up";return `<div class="card ${c==="done"?"done":""}" id="ev-${e.name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}" data-st="${fs}" data-sp="${esc(e.sport)}" data-key="${esc(e.name)}">
+  <div class="ev-top"><span class="ev-sport">${esc(e.sport)}${e.level?" · "+esc(e.level):""}</span><span class="ev-st ${c}">${esc(t)}</span></div>
+  <h3>${esc(e.name)}</h3>
+  <div class="ev-meta">${esc(range(e))}<br><span>${esc(e.venue)}</span></div>
+  ${e.tba&&!e.when?`<div class="ev-tba">Proposed dates, not yet final</div>`:""}
+  ${e.medals?`<div class="ev-med"><span class="m g"><b>${e.medals.g}</b>Gold</span><span class="m s"><b>${e.medals.s}</b>Silver</span><span class="m b"><b>${e.medals.b}</b>Bronze</span><span class="m t"><b>${e.medals.g+e.medals.s+e.medals.b}</b>Total</span></div>`:""}
+  ${e.winner?`<p class="ev-win">🏆 <b>Champions: ${esc(e.winner)}</b></p>`:""}
+  ${(()=>{const pts=e.points||[],secs=e.sections?`<div class="ev-secs">${e.sections.map(x=>`<div class="ev-sec"><h4>${esc(x.t)}${x.sub?`<i>${esc(x.sub)}</i>`:""}</h4>${x.rows.map(([n,r])=>`<div class="ev-row"><span>${esc(n)}</span><span class="${/^🥇|^Gold/.test(r)?"rg":/^🥈|^Silver/.test(r)?"rs":/^🥉|^Bronze/.test(r)?"rb":""}">${esc(r)}</span></div>`).join("")}</div>`).join("")}</div>`:"",
+   ul=a=>a.length?`<ul class="ev-pts">${a.map(x=>`<li>${esc(x).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}</li>`).join("")}</ul>`:"",note=e.note?`<p>${esc(e.note)}</p>`:"";
+   const long=e.sections||pts.length>2||(e.note&&pts.length);
+   if(!long)return note+ul(pts);
+   return ul(pts.slice(0,1))+`<details class="ev-more"><summary><span class="l1">More details</span><span class="l2">Less</span></summary>${secs}${note}${ul(pts.slice(1))}</details>`})()}${e.score?scoreBox(e.score):""}</div>`}).join("")+(later.length?`<p class="ev-later">Later this season, beyond the next 3 months: <b>${later.map(e=>esc(e.name)).join("</b> · <b>")}</b>. They appear here automatically when they get closer.</p>`:"");
+}
+function all(){render("domestic","ev-domestic");render("intl","ev-intl");render("abroad","ev-abroad");window.applyFilters&&applyFilters()}
+all();setInterval(all,5*60e3);
+}
+
+/* ===== WORLD CHESS CHAMPIONSHIP: update after each game =====
+   r: "G" Gukesh won, "S" Sindarov won, "D" draw, "L" live now, "" not played. */
+let CHESS={
+ name:"FIDE World Chess Championship 2026",start:"2026-11-24",end:"2026-12-12",venue:"Fondation Martin Bodmer, Cologny, Geneva",
+ a:"Gukesh D",ac:"India",b:"Javokhir Sindarov",bc:"Uzbekistan",
+ games:[["24 Nov","D"],["25 Nov","D"],["26 Nov","D"],["28 Nov","D"],["29 Nov","S"],["30 Nov","S"],["2 Dec","D"],["3 Dec","D"],["4 Dec","D"],["6 Dec","D"],["7 Dec","G"],["8 Dec","S"],["10 Dec","D"],["11 Dec",""]],
+ rest:["27 Nov","1 Dec","5 Dec","9 Dec"],
+ start_time:"7:30 PM IST · 9:00 AM ET",
+ note:"Javokhir Sindarov is the new world champion. He drew Game 13 with White on 10 Dec to win the match 7½–5½, ending Gukesh's two-year reign. Game 14 (11 Dec) and tiebreaks will not be played. Gukesh won Game 11, India's only win of the match."
+};
+if(CT.chess&&Array.isArray(CT.chess.games))CHESS=CT.chess;
+{
+const el=document.getElementById("chess-live"),C=CHESS;
+const DAYMS=864e5,IST=5.5*36e5,today=Math.floor((Date.now()+IST)/DAYMS),dn=s=>Math.floor(Date.parse(s+"T00:00:00Z")/DAYMS);
+if(el&&C&&today>=dn(C.start)&&today<=dn(C.end)+3){
+ let A=0,B=0;C.games.forEach(([,r])=>{if(r==="G")A+=1;else if(r==="S")B+=1;else if(r==="D"){A+=.5;B+=.5}});
+ const f=x=>String(x).replace(".5","½").replace(/^0½/,"½");
+ const played=C.games.filter(g=>"GSD".includes(g[1])&&g[1]).length;
+ const done=A>=7.5||B>=7.5;
+ /* A game is live only from its start (7:30 PM IST) for up to 6 hours, while its result is still empty. */
+ const nowM=Math.floor((Date.now()+IST)/60000),yr=C.start.slice(0,4);
+ const gDay=d=>dn(new Date(`${d} ${yr} 00:00 UTC`).toISOString().slice(0,10));
+ const gStart=d=>gDay(d)*1440+19*60+30;
+ const live=C.games.findIndex(([d,r])=>(r===""||r==="L")&&nowM>=gStart(d)&&nowM<gStart(d)+360);
+ const tdy=C.games.findIndex(([d,r])=>(r===""||r==="L")&&gDay(d)===today);
+ const nxt=C.games.findIndex(([d,r])=>r===""||r==="L");
+ const badge=done?["done","Final"]:live>=0?["live",`Live · Game ${live+1}`]:tdy>=0&&nowM<gStart(C.games[tdy][0])?["onnow",`Game ${tdy+1} today · 7:30 PM IST`]:tdy>=0?["onnow",`Game ${tdy+1} · result to come`]:nxt>=0&&gDay(C.games[nxt][0])<today?["onnow",`Game ${nxt+1} · result to come`]:nxt>=0?["onnow",`Next · Game ${nxt+1} on ${C.games[nxt][0]}`]:["onnow","In progress"];
+ const lab={G:"Gukesh",S:"Sindarov",D:"Draw",L:"Live",'':""};
+ el.innerHTML=`<div class="wc" aria-label="${esc(C.name)} live score">
+ <div class="wc-top"><span class="wc-tag">♛ Chess · World Championship</span><span class="ev-st ${badge[0]}">${esc(badge[1])}</span></div>
+ <h3>${esc(C.name)}</h3><p class="wc-v">${esc(C.venue)} · 24 Nov – 12 Dec · 14 games, first to 7½</p>
+ <div class="wc-sb">
+  <div class="wc-p in"><b>${esc(C.a)}</b><span>${esc(C.ac)} · Champion</span></div>
+  <div class="wc-score"><span>${f(A)}</span><i>–</i><span>${f(B)}</span></div>
+  <div class="wc-p r"><b>${esc(C.b)}</b><span>${esc(C.bc)} · Challenger</span></div>
+ </div>
+ <p class="czs"></p><div class="czb">
+ <div class="wc-race"><i style="width:${Math.min(A/7.5*100,100)}%" class="ra"></i></div>
+ <div class="wc-race b"><i style="width:${Math.min(B/7.5*100,100)}%" class="rb"></i></div>
+ <p class="wc-rl">Race to 7½ · ${esc(C.a.split(" ")[0])} ${f(A)} · ${esc(C.b.split(" ").pop())} ${f(B)}</p>
+ <div class="wc-g">${(()=>{const dv=d=>{const[a,m]=d.split(" ");return (m==="Dec"?30:0)+ +a};
+  const t=[...C.games.map(([d,r],i)=>({d,r,i})),...(C.rest||[]).map(d=>({d,rest:1}))].sort((x,y)=>dv(x.d)-dv(y.d));
+  return t.map(o=>o.rest?`<div class="g rest"><em>Rest</em><strong>day</strong><small>${esc(o.d)}</small></div>`:`<div class="g ${o.r?("r"+o.r):"rN"}"><em>G${o.i+1}</em><strong><span class="lf">${esc(lab[o.r]||"–")}</span><span class="ls">${esc(({G:"GUK",S:"SIN",D:"½–½",L:"LIVE"})[o.r]||"–")}</span></strong><small>${esc(o.d)}</small></div>`).join("")})()}</div>
+ <p class="wc-n">${esc(C.note)} ${live>=0?`<b>Game ${live+1} is live now</b> (${esc(C.start_time)}).`:""}</p>
+ </div></div>`;
+ const nx=C.games.findIndex(g=>!g[1]||g[1]==="L");
+ const box=el.querySelector(".wc");box.classList.add("cz");
+ box.dataset.sum=done?`Final score ${f(A)}–${f(B)}`:live>=0?`Game ${live+1} is live now · ${C.start_time}`:nx>=0?`Next: Game ${nx+1} on ${C.games[nx][0]} · ${C.start_time}`:"";
+ const band=el.closest(".band");band.dataset.st=done?"recent":live>=0?"live":"on";band.dataset.sp="Chess";band.dataset.key="chess";
+}
+}
+
+/* ===== INDIA WATCH: update daily while an event runs =====
+   status "in" = still in the draw, "out" = knocked out (add round, e.g. "R32").
+   results: newest first. win:true/false. today: matches still to play. */
+let INDIA_WATCH={
+ event:"Guwahati Masters 2026",start:"2026-12-01",end:"2026-12-06",
+ updated:"12 Dec 2026, 8:30 PM IST",
+ summary:"Complete · Isharani Baruah champion · Rounak Chouhan runner-up",
+ source:"https://bwfbadminton.com/tournament/5276/yonex-sunrise-guwahati-masters-2026/results",
+ seeds:[
+  {ev:"Men's singles",p:[["Prannoy H. S.",1,"out","R16"],["Tharun Mannepalli",4,"out","R32"],["Rounak Chouhan",5,"out","Final"],["Kiran George",7,"out","R32"]]},
+  {ev:"Women's singles",p:[["Tanvi Sharma",1,"out","Final"],["Ashmita Chaliha",2,"out","QF"],["Isharani Baruah",4,"in","Champion"],["Rakshitha Ramraj",5,"out","R32"],["Anmol Kharb",6,"out","SF"],["Malvika Bansod",7,"out","QF"]]},
+  {ev:"Men's doubles",p:[["Hariharan A. / Arjun M. R.",1,"out","QF"],["K. P. Garaga / Pruthvi Roy",6,"out","R16"]]},
+  {ev:"Women's doubles",p:[["Ashwini Bhat K. / Shikha Gautam",6,"out"]]},
+  {ev:"Mixed doubles",p:[["Dhruv Rawat / K. Maneesha",3,"out","R16"],["Hariharan A. / Radhika Sharma",5,"out","QF"]]}
+ ],
+ results:[
+  {win:true,who:"Isharani Baruah (4)",vs:"Tanvi Sharma (1)",score:"21-15, 21-12",ev:"WS · Final · champion, maiden Super 100 title"},
+  {win:false,who:"Rounak Chouhan (5)",vs:"Arnaud Merkle (FRA, 3)",score:"13-21, 19-21",ev:"MS · Final · runner-up"},
+  {win:true,who:"Rounak Chouhan (5)",vs:"Cheam June Wei (MAS, 6)",score:"21-19, 21-13",ev:"MS · Semi-final · into the final"},
+  {win:true,who:"Isharani Baruah (4)",vs:"Ishika Jaiswal (USA, 8)",score:"21-15, 21-16",ev:"WS · Semi-final · all-Indian final set"},
+  {win:true,who:"Tanvi Sharma (1)",vs:"Anmol Kharb (6)",score:"21-15, 18-21, 21-11",ev:"WS · Semi-final · into the final"},
+  {win:true,who:"Tanvi Sharma (1)",vs:"Malvika Bansod (7)",score:"21-16, 11-21, 21-10",ev:"WS · Quarter-final · into the semis"},
+  {win:true,who:"Anmol Kharb (6)",vs:"Sarunrak Vitidsarn (THA)",score:"21-16, 21-13",ev:"WS · Quarter-final · into the semis"},
+  {win:false,who:"Ashmita Chaliha (2)",vs:"Ishika Jaiswal (USA, 8)",score:"11-21, 21-14, 18-21",ev:"WS · Quarter-final"},
+  {win:false,who:"Hariharan A. / Arjun M. R. (1)",vs:"Junaidi Arif / Muhammad Haikal (MAS)",score:"15-21, 18-21",ev:"MD · Quarter-final"},
+  {win:true,who:"Rounak Chouhan (5)",vs:"S Sankar Muthusamy Subramanian",score:"21-14, 21-13",ev:"MS · Quarter-final · into the semis"},
+ ],
+ today:[],
+ todayNote:"Tournament complete. Isharani Baruah is women's singles champion, with Tanvi Sharma runner-up and Anmol Kharb bronze. Rounak Chouhan is men's singles runner-up. Next for India: Odisha Masters in Cuttack, 8–13 Dec."
+};
+if(CT.indiaWatch&&Array.isArray(CT.indiaWatch.seeds))INDIA_WATCH=CT.indiaWatch;
+{
+const el=document.getElementById("india-watch");
+const DAYMS=864e5,IST=5.5*36e5,today=Math.floor((Date.now()+IST)/DAYMS),dn=s=>Math.floor(Date.parse(s+"T00:00:00Z")/DAYMS);
+const W=INDIA_WATCH;
+if(el&&W&&today>=dn(W.start)&&today<=dn(W.end)+2){
+ const src=safeUrl(W.source);
+ el.innerHTML=`<div class="iw" aria-label="How India is doing at ${esc(W.event)}">
+ <div class="iw-head"><h3>${esc(W.event)} · How India is doing</h3><span class="upd">Updated ${esc(W.updated)}</span></div>
+ <p class="czs"></p><div class="czb"><div class="iw-grid">
+  <div><h4>Indian seeds</h4>${W.seeds.map(s=>`<div class="iw-ev"><b>${esc(s.ev)}</b><div class="iw-chips">${s.p.map(([n,seed,st,rd])=>`<span class="iw-chip ${st==="out"?"out":""}">${esc(n)}<i>${seed}</i>${st==="out"&&rd?` · ${esc(rd)}`:""}</span>`).join("")}</div></div>`).join("")}</div>
+  <div><h4>Latest India results</h4>${W.results.map(r=>`<div class="iw-m"><span class="iw-r ${r.win?"w":"l"}">${r.win?"W":"L"}</span><span>${esc(r.who)} <span style="color:#c3cce2">vs</span> ${esc(r.vs)} <span class="sc">${esc(r.score)}</span></span><small>${esc(r.ev)}</small></div>`).join("")||`<p class="iw-foot">No results yet.</p>`}</div>
+  <div><h4>Next up for India</h4>${W.today.map(m=>`<div class="iw-m"><span class="iw-r n">›</span><span>${esc(m.who)} <span style="color:#c3cce2">vs</span> ${esc(m.vs)}</span><small>${esc(m.ev)}</small></div>`).join("")||`<p class="iw-foot">${esc(W.todayNote||"No more Indian matches today.")}</p>`}</div>
+ </div></div>
+ <p class="iw-foot">Green = still in the draw · seed number in gold.${src?` Full draws: <a href="${esc(src)}" target="_blank" rel="noopener" style="color:#ffd27a">BWF results ↗</a>`:""}</p></div>`;
+ const box=el.querySelector(".iw");box.classList.add("cz");
+ const seedsIn=W.seeds.reduce((n,s)=>n+s.p.filter(p=>p[2]!=="out").length,0);
+ box.dataset.sum=W.summary||`${seedsIn} Indian seeds still in · ${W.results.length} latest results · ${W.today.length?W.today.length+" matches up next":"Finals on 6 Dec"}`;
+ const band=el.closest(".band");band.dataset.st=today<=dn(W.end)?"on":"recent";band.dataset.sp="Badminton";band.dataset.key="iw";
+}
+}
+
+/* ===== RECENT WINS: newest first. Each card shows for 30 days after "date". ===== */
+let RECENT_WINS=[
+ {sport:"Hockey",title:"Double Hockey5s world champions",text:"India win **both the men's and women's titles** at the first FIH Youth Hockey5s World Cup, beating **South Africa 8–5** and **Ukraine 3–2** in the finals.",medal:"2 titles",where:"Cairo, Egypt",date:"2026-12-12"},
+ {sport:"Para archery",title:"India top Dubai para archery",text:"**8 gold, 4 silver, 4 bronze** at the Fazza World Archery Para Series. **Bhawna** and **Vijay Sundi** won three golds each; **Sheetal Devi** took compound gold.",medal:"8 gold",where:"Dubai",date:"2026-12-10"},
+ {sport:"Basketball",title:"Women qualify for Asia Cup",text:"India beat **Nepal 104–17** in the final in Chennai, winning all four games to reach the **2027 FIBA Women's Asia Cup Division B**.",medal:"1st",where:"Chennai",date:"2026-12-10"},
+ {sport:"Basketball",title:"Men win 7th SABA title",text:"Unbeaten in four games, **100+ points** in each. **Vishesh Bhriguvanshi** signed off from international basketball.",medal:"Title",where:"Chennai",date:"2026-12-10"},
+ {sport:"Shooting",title:"Simranpreet takes silver in Rome",text:"**Women's 25m pistol** silver at the **ISSF World Cup Final** with **35 hits**, a year after winning gold. India finish with **2 medals**.",medal:"Silver",tone:"s",where:"Rome, Italy",date:"2026-12-07"},
+ {sport:"Badminton",title:"Isharani wins Guwahati Masters",text:"Maiden **Super 100** title, beating top seed **Tanvi Sharma 21-15, 21-12** in an all-Indian final. **Rounak Chouhan** was men's runner-up.",medal:"Title",where:"Guwahati, Assam",date:"2026-12-06"},
+ {sport:"Shooting",title:"Suruchi bronze in Rome",text:"**Bronze** in women's 10m air pistol at the ISSF World Cup Final with **222.3**, India's first medal of the finale.",medal:"Bronze",tone:"b",where:"Rome, Italy",date:"2026-12-04"},
+ {sport:"Para powerlifting",title:"17 medals at the Worlds",text:"**7 gold, 7 silver, 3 bronze**. Ashok Malik won **65 kg gold**; Jaspreet Kaur became India's **first woman** medallist.",medal:"7 Gold",where:"Manama, Bahrain",date:"2026-12-02"},
+ {sport:"Para table tennis",title:"Sonalben Patel makes history",text:"**Bronze** in women's singles Class 3, India's **first-ever medal** at the World Para Table Tennis Championships.",medal:"Bronze",tone:"b",where:"Pattaya, Thailand",date:"2026-11-18"},
+ {sport:"Hockey",title:"Women's Asian Champions Trophy",text:"India beat China **3–1** in the final for a record **4th title**, and a **third in a row**.",medal:"Gold",where:"Bhopal",date:"2026-11-28"},
+ {sport:"Athletics",title:"BIMSTEC U-23 champions",text:"India topped the table with **47 medals**: 22 gold, 18 silver, 7 bronze.",medal:"1st",where:"Bhubaneswar",date:"2026-11-27"},
+ {sport:"Boxing · Youth Olympics",title:"Ambekar & Gunjan strike gold",text:"**Two boxing golds** led India's **10-medal** haul (2 gold, 3 silver, 5 bronze) at Dakar 2026.",medal:"2 Gold",where:"Dakar, Senegal",date:"2026-11-13"}
+];
+if(Array.isArray(CT.recentWins))RECENT_WINS=CT.recentWins;
+{
+const el=document.getElementById("recent-wins");
+const DAYMS=864e5,IST=5.5*36e5,today=Math.floor((Date.now()+IST)/DAYMS),dn=s=>Math.floor(Date.parse(s+"T00:00:00Z")/DAYMS);
+const fmt=s=>new Date(s+"T00:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"});
+const list=RECENT_WINS.filter(w=>today-dn(w.date)<=14);
+if(el&&list.length){
+ el.innerHTML=`<div class="iw rw" aria-label="Recent wins for India">
+ <div class="iw-head"><h3>Recent wins for India</h3><span class="upd">Last 2 weeks</span></div>
+ <div class="rw-grid">${list.map(w=>`<div class="rw-c" data-st="recent" data-sp="${esc(w.sport.split(" · ")[0])}" data-key="${esc(w.title)}"><span class="rw-s">${esc(w.sport)}</span><h4>${esc(w.title)}</h4><p>${esc(w.text).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}</p><small><span class="rw-m ${w.tone||""}">${esc(w.medal)}</span>${esc(w.where)} · ${esc(fmt(w.date))}</small></div>`).join("")}</div></div>`;
+}
+}
+
+/* ===== SITE STATUS: edit on every update =====
+   updated: shown at the top of the page. changes: newest first, keep about 8.
+   maintenance.on: true shows a "being updated" banner above everything. */
+let SITE={
+ updated:"12 Dec 2026, 10:25 PM IST",
+ maintenance:{on:false,title:"Tracker under maintenance",msg:"We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."},
+ changes:[
+  {d:"12 Dec",t:"Hockey: DOUBLE WORLD CHAMPIONS! India win both men's and women's Youth Hockey5s World Cup titles in Cairo",go:"spotlight"},
+  {d:"12 Dec",t:"Badminton: Lakshya Sen's World Tour Finals run ends in the semi-finals, 11-21, 13-21 to Anders Antonsen",go:"ev-bwf-world-tour-finals-2026"},
+  {d:"12 Dec",t:"Tennis: India vs Canada Davis Cup 2027 Qualifiers tie (Feb 2027) added",go:"ev-davis-cup-2027-qualifiers-india-vs-canada"},
+  {d:"12 Dec",t:"Tennis: World Tennis League (17–20 Dec, Bengaluru) added with Sumit Nagal and Yuki Bhambri",go:"ev-world-tennis-league-2026"},
+  {d:"12 Dec",t:"New: Khelo India top 3 shown as a podium, plus a back-to-top button",go:"mt-title"},
+  {d:"12 Dec",t:"Khelo India: Day 1 and Day 2 results added, plus star performers so far",go:"outcomes"},
+  {d:"12 Dec",t:"Khelo India: Maharashtra lead after Day 2; Lokesh Choudhary completes a cycling hat-trick and Telangana win their first gold",go:"mt-title"},
+  {d:"12 Dec",t:"Hockey: both Indian teams reach the Youth Hockey5s World Cup finals; men face South Africa, women face Ukraine",go:"ev-fih-youth-hockey5s-world-cup-2026"},
+  {d:"12 Dec",t:"Badminton: Pranay Shettigar reaches the Odisha Masters final",go:"ev-odisha-masters-2026"},
+  {d:"11 Dec",t:"Badminton: Lakshya Sen beats world champion Alex Lanier to top his World Tour Finals group unbeaten",go:"ev-bwf-world-tour-finals-2026"},
+  {d:"11 Dec",t:"Cricket: Harmanpreet Kaur's 131 gives India a 181-run first-innings lead in Gqeberha",go:"ev-india-women-tour-of-south-africa"},
+  {d:"11 Dec",t:"Para archery: India top the Fazza World Archery Para Series in Dubai with 16 medals, 8 of them gold",go:"ev-fazza-world-archery-para-series-2026"},
+  {d:"11 Dec",t:"Badminton: Lakshya Sen beats world No. 1 and No. 3 to reach the BWF World Tour Finals semi-finals",go:"ev-bwf-world-tour-finals-2026"},
+  {d:"11 Dec",t:"Badminton: Khelo India Youth Games badminton (12–15 Dec) and Senior Nationals (17–24 Dec) added",go:"ev-88th-senior-national-badminton-championships"},
+  {d:"10 Dec",t:"Chess: Javokhir Sindarov draws Game 13 to win the world title 7½–5½, ending Gukesh's reign",go:"chess-live"},
+  {d:"10 Dec",t:"Cricket: Harmanpreet Kaur's maiden Test hundred puts India 388/6, 112 ahead of South Africa",go:"ev-india-women-tour-of-south-africa"},
+  {d:"10 Dec",t:"Basketball: India women beat Nepal 104–17 in the final and qualify for the 2027 Asia Cup Division B",go:"ev-fiba-women-s-asia-cup-2027-qualifiers-south-asia"},
+  {d:"10 Dec",t:"Basketball: India men win their 7th SABA title, unbeaten in four games",go:"ev-saba-men-s-basketball-championship-2026"},
+  {d:"10 Dec",t:"Hockey: both Indian teams reach the Youth Hockey5s World Cup semi-finals unbeaten",go:"ev-fih-youth-hockey5s-world-cup-2026"},
+  {d:"10 Dec",t:"Badminton: Lakshay Sharma beats 3rd seed June Wei; two all-Indian Odisha Masters quarter-finals today",go:"ev-odisha-masters-2026"},
+  {d:"9 Dec",t:"Cricket: Sayali Satghare takes 4/52 as India bowl South Africa out for 276 on Test Day 1",go:"ev-india-women-tour-of-south-africa"},
+  {d:"9 Dec",t:"Hockey: India women beat Brazil 4–3 at the Youth Hockey5s World Cup, Diya scores twice",go:"ev-fih-youth-hockey5s-world-cup-2026"},
+  {d:"9 Dec",t:"Badminton: Kiran George and Isharani Baruah lead 10 Indians into the Odisha Masters last 16",go:"ev-odisha-masters-2026"},
+  {d:"9 Dec",t:"Hockey: India men open the Youth Hockey5s World Cup with an 8–4 win over Bangladesh in Cairo",go:"ev-fih-youth-hockey5s-world-cup-2026"},
+  {d:"9 Dec",t:"Cricket: India Women's Test in Gqeberha is under way, South Africa 147/4 on Day 1",go:"ev-india-women-tour-of-south-africa"},
+  {d:"8 Dec",t:"Chess: Sindarov wins Game 12 with a queen sacrifice, leads 7–5. Gukesh must win both remaining games",go:"chess-live"},
+  {d:"8 Dec",t:"Football: East Bengal lose 0–3 to Al-Shorta in Baghdad and exit the AFC Champions League Two",go:"ev-afc-champions-league-2-al-shorta-vs-east-bengal"},
+  {d:"8 Dec",t:"Badminton: six Indian men win on Odisha Masters day 1; Rutaparna Panda and Viraj Kuvale advance in mixed doubles",go:"ev-odisha-masters-2026"},
+  {d:"8 Dec",t:"Football: East Bengal play Al-Shorta in Baghdad tonight at 9:30 PM IST, their last ACL Two group game",go:"ev-afc-champions-league-2-al-shorta-vs-east-bengal"},
+  {d:"8 Dec",t:"Badminton: Odisha Masters under way in Cuttack, the last scheduled edition",go:"ev-odisha-masters-2026"},
+  {d:"7 Dec",t:"Basketball: India women beat Sri Lanka 73–29 in the Asia Cup qualifiers, two wins from two",go:"ev-fiba-women-s-asia-cup-2027-qualifiers-south-asia"},
+  {d:"7 Dec",t:"Chess: Gukesh beats Sindarov with Black in Game 11, gap cut to 6–5 with three games left",go:"chess-live"},
+  {d:"7 Dec",t:"Shooting: Simranpreet Kaur Brar wins 25m pistol silver at the ISSF World Cup Final, India's second medal in Rome",go:"ev-issf-world-cup-final-2026"},
+  {d:"7 Dec",t:"India Women in South Africa: warm-up cancelled, full Test, ODI and T20I schedule added. Test starts 9 Dec in Gqeberha",go:"ev-india-women-tour-of-south-africa"},
+  {d:"7 Dec",t:"Basketball: India men beat Bangladesh 105–43 at the SABA Championship in Chennai",go:"ev-saba-men-s-basketball-championship-2026"},
+  {d:"7 Dec",t:"Basketball: India women open Asia Cup qualifiers with a 112–38 win over Nepal",go:"ev-fiba-women-s-asia-cup-2027-qualifiers-south-asia"},
+  {d:"7 Dec",t:"ISSF World Cup Final: every Indian shooter's finish, event by event. Women's 25m pistol final today",go:"ev-issf-world-cup-final-2026"},
+ ]};
+if(CT.site&&Array.isArray(CT.site.changes))SITE=CT.site;
+{
+const el=document.getElementById("site-status");
+if(el){
+ const M=SITE.maintenance;
+ el.innerHTML=(M&&M.on?`<div class="maint" role="status"><span class="mi">!</span><div><b>${esc(M.title)}</b>${esc(M.msg)}</div></div>`:"")+
+ `<details class="upd-d"><summary><b>Updated</b><span>${esc(SITE.updated)}</span><em>What's new</em></summary><ul>${SITE.changes.map(c=>`<li><b>${esc(c.d)}</b>${c.go?`<a href="#${esc(c.go)}" data-go="${esc(c.go)}">${esc(c.t)} ›</a>`:esc(c.t)}</li>`).join("")}</ul></details>`;
+}
+}
+
+/* ===== Khelo India details: collapsed until 10 Dec (IST), a day before the Games ===== */
+{
+const DAYMS=864e5,IST=5.5*36e5,today=Math.floor((Date.now()+IST)/DAYMS),open0=Math.floor(Date.parse("2026-12-10T00:00:00Z")/DAYMS);
+const bar=document.getElementById("kmore-bar"),btn=document.getElementById("kmore-btn"),secs=[...document.querySelectorAll("[data-kmore]")];
+if(bar&&today<open0){
+ bar.hidden=false;
+ const set=open=>{secs.forEach(x=>open?x.removeAttribute("data-kclosed"):x.setAttribute("data-kclosed",""));btn.setAttribute("aria-expanded",open);btn.querySelector("i").textContent=open?"Hide ▴":"Show ▾"};
+ set(false);
+ btn.onclick=()=>set(btn.getAttribute("aria-expanded")!=="true");
+ window.openKiyg=()=>set(true);
+}
+}
+
+/* ===== FILTERS + COLLAPSIBLE STRIPS ===== */
+{
+const DAYMS=864e5,IST=5.5*36e5,today=Math.floor((Date.now()+IST)/DAYMS),dn=s=>Math.floor(Date.parse(s+"T00:00:00Z")/DAYMS);
+const k0=dn("2026-12-11"),k1=dn("2026-12-22");
+const kst=today<k0?"up":today<=k1?"on":(today-k1<=30?"recent":"old");
+document.querySelectorAll("[data-kiyg]").forEach(b=>{b.dataset.st=kst;b.dataset.sp="Khelo India";b.dataset.key="kiyg"});
+const mobile=matchMedia("(max-width:760px)").matches;
+document.querySelectorAll(".cz").forEach(box=>{
+ const s=box.querySelector(".czs");if(s&&box.dataset.sum)s.textContent=box.dataset.sum;
+ const b=document.createElement("button");b.type="button";b.className="czt";
+ const set=open=>{box.classList.toggle("closed",!open);b.textContent=open?"Hide details":"Show details";b.setAttribute("aria-expanded",open)};
+ b.onclick=()=>set(box.classList.contains("closed"));
+ box.appendChild(b);set(!mobile);
+});
+const ST=[["live","Live now"],["on","In progress"],["up","Upcoming"],["recent","Recent results"],["all","All"]];
+const state={};
+function items(root){return [...root.querySelectorAll("[data-st]")].filter(i=>!i.closest("[data-gone]"))}
+function uniq(list){const m=new Map();list.forEach(i=>m.set(i.dataset.key,i));return [...m.values()]}
+const mSt=(i,st)=>st==="all"||i.dataset.st===st,
+ mSp=(i,sp)=>sp==="all"||(sp==="more"?!isT1(i.dataset.sp):sportGroup(i.dataset.sp)===sp);
+function build(tab,clicked){
+ const root=document.getElementById("v-"+tab),bar=document.getElementById("fb-"+tab),empty=document.getElementById("fe-"+tab);
+ if(!root||!bar)return;
+ const all=items(root),S=state[tab]||(state[tab]={st:null,sp:"all"});
+ const n=(st,sp)=>uniq(all.filter(i=>mSt(i,st)&&mSp(i,sp))).length;
+ if(!S.st)S.st=n("live","all")?"live":"all";
+ const has=new Set(all.map(i=>sportGroup(i.dataset.sp)));
+ const sports=[...(has.has("Khelo India")?["Khelo India"]:[]),...TIER1,...(all.some(i=>!isT1(i.dataset.sp))?["more"]:[])];
+ bar.innerHTML=`<p class="flab">Show</p><div class="frow">${ST.map(([k,l])=>`<button type="button" class="fchip ${k==="live"?"lv":""}" data-fs="${k}" aria-pressed="${S.st===k}">${l}<i>${n(k,S.sp)}</i></button>`).join("")}</div>`+
+  (sports.length>1?`<p class="flab">Sport</p><div class="frow fsp">${["all",...sports].map(sp=>{const c=n(S.st,sp);return `<button type="button" class="fchip ${c?"":"z"}" data-fsp="${esc(sp)}" aria-pressed="${S.sp===sp}">${sp==="all"?"All sports":sp==="more"?"More sports":esc(sp)}<i>${c}</i></button>`}).join("")}</div>`:"");
+ bar.querySelectorAll("[data-fs]").forEach(b=>b.onclick=()=>{S.st=b.dataset.fs;build(tab,true)});
+ bar.querySelectorAll("[data-fsp]").forEach(b=>b.onclick=()=>{S.sp=b.dataset.fsp;build(tab,true)});
+ let shown=0;
+ all.forEach(i=>{if(mSt(i,S.st)&&mSp(i,S.sp)){i.removeAttribute("data-fhide");shown++}else i.setAttribute("data-fhide","")});
+ root.querySelectorAll("[data-fwrap]").forEach(w=>{const any=items(w).some(i=>!i.hasAttribute("data-fhide"));if(any)w.removeAttribute("data-fhide");else w.setAttribute("data-fhide","")});
+ empty.hidden=!!shown;
+ if(!shown){empty.innerHTML=`Nothing matches this filter right now. <button type="button">Show everything</button>`;empty.querySelector("button").onclick=()=>{S.st="all";S.sp="all";build(tab,true)}}
+ if(clicked){const top=bar.closest(".fbband").getBoundingClientRect().top;if(top<0||top>innerHeight*.5)bar.closest(".fbband").scrollIntoView({behavior:"smooth",block:"start"})}
+}
+window.applyFilters=()=>{build("domestic");build("international")};
+window.goTo=id=>{
+ const el=document.getElementById(id);if(!el)return;
+ if(el.closest("[data-kclosed]")&&window.openKiyg)openKiyg();
+ const sec=el.closest("section[id^='v-']");if(!sec)return;
+ const tab=sec.id.slice(2);
+ if(location.hash!=="#"+tab)history.replaceState(null,"","#"+tab);
+ if(window.route)route();
+ const item=el.closest("[data-st]")||el.querySelector("[data-st]")||el;
+ if(item.hasAttribute("data-fhide")||item.closest("[data-fhide]")){state[tab]={st:"all",sp:"all"};build(tab)}
+ const cz=el.querySelector(".cz.closed")||(el.classList.contains("cz")&&el.classList.contains("closed")?el:null);
+ if(cz)cz.querySelector(".czt").click();
+ el.querySelectorAll("details.ev-more").forEach(x=>x.open=true);
+ const d=document.querySelector(".upd-d");if(d)d.open=false;
+ setTimeout(()=>{el.scrollIntoView({behavior:"smooth",block:"start"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1600)},60);
+};
+document.addEventListener("click",e=>{const a=e.target.closest("[data-go]");if(a){e.preventDefault();goTo(a.dataset.go)}});
+applyFilters();
+}
+
+}
+
+/* Tabs */
+window.route=route;function route(){
+ const v=location.hash==="#international"?"international":"domestic";
+ document.getElementById("v-domestic").hidden=v!=="domestic";
+ document.getElementById("v-international").hidden=v!=="international";
+ document.getElementById("t-domestic").setAttribute("aria-current",v==="domestic");
+ document.getElementById("t-international").setAttribute("aria-current",v==="international");
+}
+addEventListener("hashchange",route);route();
+
+/* Load tracker sections from the API, then draw them. Falls back to the built-in lists. */
+{let done=false;const go=c=>{if(done)return;done=true;bootContent(c)};
+ const t=setTimeout(()=>go(null),10000);
+ fetch("data/content.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{clearTimeout(t);go(d&&d.content)}).catch(()=>{clearTimeout(t);go(null)});}
+}
+</script>
+<script>(()=>{const b=document.getElementById("spot-band");if(b&&Date.now()>Date.parse(b.dataset.until+"T23:59:59+05:30"))b.remove()})()</script>
+<button type="button" class="totop" id="totop" aria-label="Back to top">↑</button>
+<script>(()=>{const b=document.getElementById("totop");const f=()=>b.classList.toggle("show",scrollY>700);addEventListener("scroll",f,{passive:true});f();b.addEventListener("click",()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}))})()</script>
+</body>
+</html>
