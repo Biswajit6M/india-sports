@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T09:15:00Z",
+ "updatedAt": "2026-12-19T02:41:34Z",
  "content": {
   "events": [
    {
@@ -101,6 +101,8 @@
     "venue": "KSLTA S.M. Krishna Tennis Stadium, Bengaluru",
     "note": "",
     "points": [
+     "**Day 2 (18 Dec)**: **Hawks 24–21 Falcons**. **Dhakshineswar Suresh** beat **Zizou Bergs 7-6** on a sudden-death point in the men's singles set",
+     "**Ramkumar Ramanathan** and Bergs won the men's doubles set **6-3** for the Hawks; **Shrivalli Bhamidipaty** and Harri Heliovaara won the mixed **7-6** for the Falcons",
      "**Day 1 (17 Dec)**: **Kites 19–16 Hawks** and **Eagles 23–17 Falcons**",
      "**Dhakshineswar Suresh** beat **Sumit Nagal 7-6** in the all-Indian men's singles set; **Rutuja Bhosale** and Nick Kyrgios won the mixed doubles **6-1**",
      "**Yuki Bhambri** and Alexander Bublik won the men's doubles set **6-3** · final on **20 Dec**",
@@ -755,7 +757,6 @@
     "type": "domestic",
     "sport": "Cricket",
     "name": "Syed Mushtaq Ali Trophy 2026 · Final",
-    "badge": "Final today",
     "level": "National T20",
     "start": "2026-12-06",
     "end": "2026-12-06",
@@ -797,8 +798,8 @@
     "dur": 2,
     "points": [
      "Season runs **10 Oct – 8 May**; **East Bengal** are defending champions",
-     "This week: **Kerala Blasters 0–0 Punjab FC** (14 Dec) · **SC Delhi win 1–0 at Odisha FC** through Mohammed Aimen and go sixth (16 Dec)",
-     "Coming up: **Odisha FC vs Kerala Blasters** (20 Dec, 7:30 PM)",
+     "Recent results: **Kerala Blasters 0–0 Punjab FC** (14 Dec) · **SC Delhi win 1–0 at Odisha FC** through Mohammed Aimen and go sixth (16 Dec)",
+     "Next listed: **Odisha FC vs Kerala Blasters** (20 Dec, 7:30 PM)",
      "ISL Cup final on **8 May 2027**"
     ]
    }
@@ -1079,6 +1080,15 @@
   },
   "recentWins": [
    {
+    "sport": "Squash",
+    "title": "First World Team medal",
+    "text": "India's men win **bronze**, their **first-ever medal** at the World Squash Team Championships. They beat **Switzerland 2–0** in the quarter-final, then lost **1–2** to **France** in the semi-final.",
+    "medal": "Bronze",
+    "tone": "b",
+    "where": "Cheongju, South Korea",
+    "date": "2026-12-18"
+   },
+   {
     "sport": "Hockey",
     "title": "Double Hockey5s world champions",
     "text": "India win **both the men's and women's titles** at the first FIH Youth Hockey5s World Cup, beating **South Africa 8–5** and **Ukraine 3–2** in the finals.",
@@ -1179,13 +1189,32 @@
    }
   ],
   "site": {
-   "updated": "18 Dec 2026, 2:45 PM IST",
+   "updated": "19 Dec 2026, 8:11 AM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "18 Dec",
+     "t": "Squash: India's men win bronze, their first-ever World Team Championships medal, after a 1–2 semi-final loss to France"
+    },
+    {
+     "d": "18 Dec",
+     "t": "Khelo India: Maharashtra lead with 45 golds, Haryana have 31 and Rajasthan climb to third with 12",
+     "go": "mt-title"
+    },
+    {
+     "d": "18 Dec",
+     "t": "Khelo India: 20 Day 8 golds added, with meet records in the men's javelin and high jump",
+     "go": "outcomes"
+    },
+    {
+     "d": "18 Dec",
+     "t": "Tennis: Hawks beat Falcons 24–21 on day 2 of the World Tennis League",
+     "go": "ev-world-tennis-league-2026"
+    },
     {
      "d": "17 Dec",
      "t": "Khelo India: Maharashtra lead with 43 golds, Haryana second on 28 after winning both 10m air pistol titles",
@@ -1315,26 +1344,6 @@
      "d": "10 Dec",
      "t": "Cricket: Harmanpreet Kaur's maiden Test hundred puts India 388/6, 112 ahead of South Africa",
      "go": "ev-india-women-tour-of-south-africa"
-    },
-    {
-     "d": "10 Dec",
-     "t": "Basketball: India women beat Nepal 104–17 in the final and qualify for the 2027 Asia Cup Division B",
-     "go": "ev-fiba-women-s-asia-cup-2027-qualifiers-south-asia"
-    },
-    {
-     "d": "10 Dec",
-     "t": "Basketball: India men win their 7th SABA title, unbeaten in four games",
-     "go": "ev-saba-men-s-basketball-championship-2026"
-    },
-    {
-     "d": "10 Dec",
-     "t": "Hockey: both Indian teams reach the Youth Hockey5s World Cup semi-finals unbeaten",
-     "go": "ev-fih-youth-hockey5s-world-cup-2026"
-    },
-    {
-     "d": "10 Dec",
-     "t": "Badminton: Lakshay Sharma beats 3rd seed June Wei; two all-Indian Odisha Masters quarter-finals today",
-     "go": "ev-odisha-masters-2026"
     }
    ]
   }

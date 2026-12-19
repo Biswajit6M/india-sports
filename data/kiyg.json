@@ -1,35 +1,42 @@
 {
  "medals": {
-  "updatedAt": "2026-12-17T17:48:00Z",
+  "updatedAt": "2026-12-19T01:22:00Z",
   "source": "https://kiyg.telangana.gov.in/kimedaltally",
   "table": [
    {
     "team": "Maharashtra",
-    "g": 43,
-    "s": 15,
-    "b": 28,
-    "t": 86
+    "g": 45,
+    "s": 17,
+    "b": 30,
+    "t": 92
    },
    {
     "team": "Haryana",
-    "g": 28,
-    "s": 10,
-    "b": 11,
-    "t": 49
+    "g": 31,
+    "s": 12,
+    "b": 12,
+    "t": 55
+   },
+   {
+    "team": "Rajasthan",
+    "g": 12,
+    "s": 9,
+    "b": 6,
+    "t": 27
    },
    {
     "team": "Karnataka",
     "g": 10,
-    "s": 20,
+    "s": 22,
     "b": 12,
-    "t": 42
+    "t": 44
    },
    {
     "team": "Tamil Nadu",
-    "g": 9,
-    "s": 16,
+    "g": 10,
+    "s": 19,
     "b": 14,
-    "t": 39
+    "t": 43
    },
    {
     "team": "Manipur",
@@ -39,11 +46,11 @@
     "t": 37
    },
    {
-    "team": "Rajasthan",
-    "g": 9,
-    "s": 8,
-    "b": 4,
-    "t": 21
+    "team": "Telangana",
+    "g": 7,
+    "s": 7,
+    "b": 15,
+    "t": 29
    },
    {
     "team": "West Bengal",
@@ -53,18 +60,11 @@
     "t": 22
    },
    {
-    "team": "Telangana",
-    "g": 5,
-    "s": 7,
-    "b": 15,
-    "t": 27
-   },
-   {
     "team": "Uttar Pradesh",
     "g": 5,
-    "s": 7,
-    "b": 8,
-    "t": 20
+    "s": 10,
+    "b": 11,
+    "t": 26
    },
    {
     "team": "Assam",
@@ -74,18 +74,32 @@
     "t": 20
    },
    {
-    "team": "Punjab",
-    "g": 3,
-    "s": 6,
-    "b": 11,
-    "t": 20
+    "team": "Madhya Pradesh",
+    "g": 4,
+    "s": 7,
+    "b": 10,
+    "t": 21
    },
    {
     "team": "Tripura",
-    "g": 3,
+    "g": 4,
     "s": 4,
     "b": 5,
+    "t": 13
+   },
+   {
+    "team": "Odisha",
+    "g": 4,
+    "s": 4,
+    "b": 4,
     "t": 12
+   },
+   {
+    "team": "Punjab",
+    "g": 3,
+    "s": 7,
+    "b": 13,
+    "t": 23
    },
    {
     "team": "Andhra Pradesh",
@@ -95,18 +109,18 @@
     "t": 11
    },
    {
-    "team": "Odisha",
+    "team": "Gujarat",
     "g": 3,
-    "s": 3,
-    "b": 4,
-    "t": 10
+    "s": 1,
+    "b": 8,
+    "t": 12
    },
    {
     "team": "Delhi",
     "g": 2,
     "s": 3,
-    "b": 6,
-    "t": 11
+    "b": 9,
+    "t": 14
    },
    {
     "team": "Andaman and Nicobar Islands",
@@ -118,30 +132,23 @@
    {
     "team": "Uttarakhand",
     "g": 2,
-    "s": 1,
-    "b": 5,
-    "t": 8
+    "s": 2,
+    "b": 6,
+    "t": 10
    },
    {
-    "team": "Gujarat",
+    "team": "Chandigarh",
     "g": 2,
     "s": 0,
     "b": 6,
     "t": 8
    },
    {
-    "team": "Chandigarh",
-    "g": 2,
-    "s": 0,
-    "b": 4,
-    "t": 6
-   },
-   {
-    "team": "Madhya Pradesh",
+    "team": "Kerala",
     "g": 1,
-    "s": 4,
-    "b": 8,
-    "t": 13
+    "s": 5,
+    "b": 2,
+    "t": 8
    },
    {
     "team": "Jammu and Kashmir",
@@ -151,18 +158,32 @@
     "t": 8
    },
    {
+    "team": "Arunachal Pradesh",
+    "g": 1,
+    "s": 2,
+    "b": 3,
+    "t": 6
+   },
+   {
+    "team": "Jharkhand",
+    "g": 1,
+    "s": 0,
+    "b": 3,
+    "t": 4
+   },
+   {
     "team": "Bihar",
     "g": 1,
     "s": 0,
-    "b": 0,
-    "t": 1
+    "b": 1,
+    "t": 2
    },
    {
-    "team": "Kerala",
+    "team": "Chhattisgarh",
     "g": 0,
-    "s": 5,
+    "s": 4,
     "b": 2,
-    "t": 7
+    "t": 6
    },
    {
     "team": "Himachal Pradesh",
@@ -172,18 +193,11 @@
     "t": 5
    },
    {
-    "team": "Arunachal Pradesh",
+    "team": "Puducherry",
     "g": 0,
-    "s": 2,
-    "b": 2,
-    "t": 4
-   },
-   {
-    "team": "Chhattisgarh",
-    "g": 0,
-    "s": 2,
+    "s": 1,
     "b": 1,
-    "t": 3
+    "t": 2
    },
    {
     "team": "Mizoram",
@@ -191,26 +205,20 @@
     "s": 1,
     "b": 0,
     "t": 1
-   },
-   {
-    "team": "Puducherry",
-    "g": 0,
-    "s": 1,
-    "b": 0,
-    "t": 1
-   },
-   {
-    "team": "Jharkhand",
-    "g": 0,
-    "s": 0,
-    "b": 2,
-    "t": 2
    }
   ]
  },
  "stars": {
-  "after": "after Day 7",
+  "after": "after Day 8",
   "items": [
+   {
+    "who": "Krishna Chandra (Madhya Pradesh)",
+    "text": "javelin gold with a meet record 79.31m, almost four metres past the old mark."
+   },
+   {
+    "who": "Virendra Ranaware (Maharashtra)",
+    "text": "high jump gold and a meet record of 2.10m."
+   },
    {
     "who": "Aditi Hegde and Saanvi Deshwal (Maharashtra)",
     "text": "seven swimming golds each."
@@ -224,20 +232,212 @@
     "text": "Youth Olympic boxing champion wins 48kg gold 5-0, one of 11 boxing golds for her state."
    },
    {
-    "who": "Telangana women",
-    "text": "the hosts' first basketball title, 85-52 over Tamil Nadu."
-   },
-   {
-    "who": "Tamil Nadu shuttlers",
-    "text": "all four badminton golds."
-   },
-   {
     "who": "Lokesh Choudhary (Rajasthan)",
     "text": "cycling hat-trick in the time trial, team sprint and individual pursuit."
    }
   ]
  },
  "results": [
+  {
+   "date": "18 Dec",
+   "sport": "Athletics",
+   "event": "Men's high jump",
+   "winner": "Virendra Ranaware (Maharashtra)",
+   "score": "2.10m",
+   "note": "Meet record, beating the 2.07m set in 2022.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Athletics",
+   "event": "Men's javelin throw",
+   "winner": "Krishna Chandra (Madhya Pradesh)",
+   "score": "79.31m",
+   "note": "Meet record, beating the previous best of 75.40m.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Athletics",
+   "event": "Men's 100m",
+   "winner": "Athul TM (Kerala)",
+   "score": "10.74s",
+   "note": "S V Hemaprasad of Tamil Nadu took silver in 10.78s.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Athletics",
+   "event": "Women's 100m",
+   "winner": "T Mrithika (Tamil Nadu)",
+   "score": "11.85s",
+   "note": "Srishti V of Karnataka took silver in 12.12s.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Athletics",
+   "event": "Men's 1000m",
+   "winner": "Ranveer Farakate (Maharashtra)",
+   "score": "2:28.80",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Athletics",
+   "event": "Women's 1000m",
+   "winner": "Deepika (Rajasthan)",
+   "score": "2:53.05",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Athletics",
+   "event": "Women's shot put",
+   "winner": "Hema (Haryana)",
+   "score": "16.13m",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Hockey",
+   "event": "Men's final",
+   "winner": "Odisha",
+   "score": "4-2",
+   "note": "Beat Madhya Pradesh; Uttar Pradesh took bronze.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Hockey",
+   "event": "Women's final",
+   "winner": "Jharkhand",
+   "score": "4-1",
+   "note": "Beat defending champions Odisha; Chhattisgarh took bronze.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Shooting",
+   "event": "Men's 50m rifle 3 positions",
+   "winner": "H Abhyun (Telangana)",
+   "score": "347.1",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Shooting",
+   "event": "Men's 25m rapid fire pistol",
+   "winner": "Arsh Rana (Haryana)",
+   "score": "22",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Shooting",
+   "event": "Mixed 10m air pistol team",
+   "winner": "Jatin Chaudhary / Priyanshi Purva (Haryana)",
+   "score": "473.2",
+   "note": "Uttar Pradesh took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Shooting",
+   "event": "Men's skeet",
+   "winner": "Abdullah Imtiyaz Ali (Madhya Pradesh)",
+   "score": "29",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Shooting",
+   "event": "Women's skeet",
+   "winner": "Oshmi Shrivas (Madhya Pradesh)",
+   "score": "109",
+   "note": "Madhya Pradesh swept the podium.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Judo",
+   "event": "Men's 50kg",
+   "winner": "Kipa Chingpa (Arunachal Pradesh)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Judo",
+   "event": "Men's 55kg",
+   "winner": "Ramavath Tharun (Telangana)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Judo",
+   "event": "Men's 60kg",
+   "winner": "Vinay Acharya (Rajasthan)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Judo",
+   "event": "Women's 40kg",
+   "winner": "Punja Charoliya (Gujarat)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Judo",
+   "event": "Women's 44kg",
+   "winner": "Taniya Rathor (Rajasthan)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
+  {
+   "date": "18 Dec",
+   "sport": "Judo",
+   "event": "Women's 48kg",
+   "winner": "Tania Das (Tripura)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-virendra-ranaware-krishna-chandra-rewrite-meet-records-athul-tm-and-462349.html"
+  },
   {
    "date": "17 Dec",
    "sport": "Shooting",
