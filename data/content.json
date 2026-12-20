@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T02:41:34Z",
+ "updatedAt": "2026-12-20T02:40:00Z",
  "content": {
   "events": [
    {
@@ -101,15 +101,20 @@
     "venue": "KSLTA S.M. Krishna Tennis Stadium, Bengaluru",
     "note": "",
     "points": [
+     "**Final on 20 Dec**: the top two teams qualify, and **Kites** (62 points, unbeaten) and **Eagles** finished first and second",
+     "**Day 3 (19 Dec)**: **Kites 21–14 Falcons**. **Yuki Bhambri** and Belinda Bencic won the mixed doubles **6-4**; **Maaya Rajeshwaran Revathi** and Bencic won the women's doubles **6-1**",
+     "**Day 3**: **Eagles 20–17 Hawks**. **Sumit Nagal** beat Zizou Bergs **6-3**; **Vaishnavi Adkar** and **Ramkumar Ramanathan** won the mixed doubles **7-5** for the Hawks",
+     "**Dhakshineswar Suresh** beat **Yuki Bhambri 6-3** in an all-Indian men's singles set",
      "**Day 2 (18 Dec)**: **Hawks 24–21 Falcons**. **Dhakshineswar Suresh** beat **Zizou Bergs 7-6** on a sudden-death point in the men's singles set",
      "**Ramkumar Ramanathan** and Bergs won the men's doubles set **6-3** for the Hawks; **Shrivalli Bhamidipaty** and Harri Heliovaara won the mixed **7-6** for the Falcons",
+     "**Day 2**: **Kites 22–18 Eagles**, with **Sumit Nagal** beating Alexander Bublik **7-6**",
      "**Day 1 (17 Dec)**: **Kites 19–16 Hawks** and **Eagles 23–17 Falcons**",
      "**Dhakshineswar Suresh** beat **Sumit Nagal 7-6** in the all-Indian men's singles set; **Rutuja Bhosale** and Nick Kyrgios won the mixed doubles **6-1**",
-     "**Yuki Bhambri** and Alexander Bublik won the men's doubles set **6-3** · final on **20 Dec**",
+     "**Yuki Bhambri** and Alexander Bublik won the men's doubles set **6-3**",
      "Indian players named: **Sumit Nagal**, **Dhakshineswar Suresh**, **Ramkumar Ramanathan**, **Yuki Bhambri**, **Maaya Rajeshwaran Revathi**, **Shrivalli Rashmikaa Bhamidipaty**, **Rutuja Bhosale** and **Vaishnavi Adkar**",
-     "Indian players share the court with leading international names",
      "**Dhakshineswar Suresh** won all three of his matches in India's 2026 Davis Cup tie against the Netherlands"
-    ]
+    ],
+    "badge": "Final on 20 Dec"
    },
    {
     "type": "domestic",
@@ -121,6 +126,8 @@
     "venue": "Bhubaneswar, Odisha",
     "note": "",
     "points": [
+     "**Women's team title**: **Haryana** beat Andhra Pradesh **3–1** in the final on 18 Dec; **Unnati Hooda** won her singles and doubles and **Anmol Kharb** sealed it",
+     "**Men's team title**: **Airports Authority of India** beat Karnataka **3–0**, with straight-game wins for **Meiraba Luwang** and **Rounak Chouhan**",
      "India's **national championships**, with team and individual events for men and women",
      "Dates and venue as per the **BAI calendar**"
     ]
@@ -546,11 +553,13 @@
     "venue": "Visakhapatnam · Bengaluru · Ahmedabad · Rajkot · Cuttack · Pune",
     "note": "",
     "points": [
-     "**Series level at 1–1**; the decider is in **Ahmedabad on 19 Dec**",
+     "**India win the ODI series 2–1**; three T20Is follow from **22 Dec** in Rajkot",
+     "**3rd ODI (19 Dec)**: India win by **9 wickets** in Ahmedabad, chasing 312 · **Shubman Gill 172*** and **Virat Kohli 107***",
+     "**Rohit Sharma** is player of the series with **320 runs** and two hundreds",
      "**2nd ODI**: **Rohit Sharma's 179** powers India to **397/8** and a **96-run win**, India's 100th ODI win over Sri Lanka",
      "**1st ODI**: Sri Lanka chase **341** with 47 balls left despite hundreds from **Virat Kohli** and **Rohit Sharma (116)**; Kusal Mendis 123, Pavan Rathnayake 119"
     ],
-    "badge": "Series 1–1",
+    "badge": "India win ODIs 2–1",
     "sections": [
      {
       "t": "ODIs",
@@ -564,8 +573,8 @@
         "Won by 96 runs · IND 397/8, SL 301"
        ],
        [
-        "3rd · Ahmedabad",
-        "19 Dec"
+        "3rd · Ahmedabad · 19 Dec",
+        "Won by 9 wkts · SL 311/5, IND 314/1"
        ]
       ]
      },
@@ -679,6 +688,8 @@
     "venue": "Gqeberha · Paarl · Cape Town · Bloemfontein · Benoni · Potchefstroom",
     "note": "",
     "points": [
+     "**2nd ODI (19 Dec)**: India win by **130 runs** in Cape Town to **take the series 2–0** with one to play · **Sayali Satghare 4/43**",
+     "**India 366/5**: **Harmanpreet Kaur** falls just short of a hundred, **Richa Ghosh 79*** off 47, **Shafali Verma 75**, **Smriti Mandhana 66**",
      "**1st ODI (16 Dec)**: India win by **80 runs** in Paarl · **Harmanpreet Kaur 110** off 103, **Shree Charani 3/17**",
      "**Test drawn**: set **178** in 28 overs, India finished **103/6**; Nonkululeko Mlaba 3/16. Harmanpreet Kaur was player of the match",
      "**Day 3**: India all out for **457**, a **181-run lead** · **Harmanpreet Kaur 131** (maiden Test hundred), **Smriti Mandhana 95**, **Richa Ghosh 88** · debutant Caitlin Wyngaard **5/77**",
@@ -705,8 +716,8 @@
         "Won by 80 runs · IND 286, SA 206"
        ],
        [
-        "2nd ODI · Cape Town",
-        "19 Dec"
+        "2nd ODI · Cape Town · 19 Dec",
+        "Won by 130 runs · IND 366/5, SA 236"
        ],
        [
         "3rd ODI · Bloemfontein",
@@ -732,7 +743,7 @@
       ]
      }
     ],
-    "badge": "India lead ODIs 1–0"
+    "badge": "India lead ODIs 2–0"
    },
    {
     "type": "abroad",
@@ -798,7 +809,8 @@
     "dur": 2,
     "points": [
      "Season runs **10 Oct – 8 May**; **East Bengal** are defending champions",
-     "Recent results: **Kerala Blasters 0–0 Punjab FC** (14 Dec) · **SC Delhi win 1–0 at Odisha FC** through Mohammed Aimen and go sixth (16 Dec)",
+     "**17 Dec**: **Bengaluru FC 3–3 East Bengal**, Bengaluru still unbeaten · **Mumbai City 2–2 Mohun Bagan**",
+     "Earlier: **Chennaiyin 2–0 Inter Kashi** (16 Dec) · **Kerala Blasters 0–0 Punjab FC** (14 Dec) · **SC Delhi win 1–0 at Odisha FC** through Mohammed Aimen and go sixth (16 Dec)",
      "Next listed: **Odisha FC vs Kerala Blasters** (20 Dec, 7:30 PM)",
      "ISL Cup final on **8 May 2027**"
     ]
@@ -1189,13 +1201,43 @@
    }
   ],
   "site": {
-   "updated": "19 Dec 2026, 8:11 AM IST",
+   "updated": "20 Dec 2026, 8:10 AM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "19 Dec",
+     "t": "Khelo India: Maharashtra lead with 46 golds, Haryana close in on 35 and Rajasthan stay third with 14",
+     "go": "mt-title"
+    },
+    {
+     "d": "19 Dec",
+     "t": "Khelo India: 16 Day 9 golds added, with four meet records in athletics",
+     "go": "outcomes"
+    },
+    {
+     "d": "19 Dec",
+     "t": "Cricket: Gill's 172* and Kohli's 107* seal a nine-wicket win and a 2–1 ODI series over Sri Lanka",
+     "go": "ev-india-vs-sri-lanka-2026"
+    },
+    {
+     "d": "19 Dec",
+     "t": "Cricket: India Women win by 130 runs in Cape Town to take the ODI series with a match to spare",
+     "go": "ev-india-women-tour-of-south-africa"
+    },
+    {
+     "d": "19 Dec",
+     "t": "Tennis: Kites and Eagles finish in the top two at the World Tennis League; the final is on 20 Dec",
+     "go": "ev-world-tennis-league-2026"
+    },
+    {
+     "d": "18 Dec",
+     "t": "Badminton: Haryana women and Airports Authority men win the national team titles in Bhubaneswar",
+     "go": "ev-88th-senior-national-badminton-championships"
+    },
     {
      "d": "18 Dec",
      "t": "Squash: India's men win bronze, their first-ever World Team Championships medal, after a 1–2 semi-final loss to France"
@@ -1214,6 +1256,11 @@
      "d": "18 Dec",
      "t": "Tennis: Hawks beat Falcons 24–21 on day 2 of the World Tennis League",
      "go": "ev-world-tennis-league-2026"
+    },
+    {
+     "d": "17 Dec",
+     "t": "Football: Bengaluru FC and East Bengal draw 3–3 in the ISL",
+     "go": "ev-indian-super-league-2026-27"
     },
     {
      "d": "17 Dec",
@@ -1309,41 +1356,6 @@
      "d": "12 Dec",
      "t": "Badminton: Pranay Shettigar reaches the Odisha Masters final",
      "go": "ev-odisha-masters-2026"
-    },
-    {
-     "d": "11 Dec",
-     "t": "Badminton: Lakshya Sen beats world champion Alex Lanier to top his World Tour Finals group unbeaten",
-     "go": "ev-bwf-world-tour-finals-2026"
-    },
-    {
-     "d": "11 Dec",
-     "t": "Cricket: Harmanpreet Kaur's 131 gives India a 181-run first-innings lead in Gqeberha",
-     "go": "ev-india-women-tour-of-south-africa"
-    },
-    {
-     "d": "11 Dec",
-     "t": "Para archery: India top the Fazza World Archery Para Series in Dubai with 16 medals, 8 of them gold",
-     "go": "ev-fazza-world-archery-para-series-2026"
-    },
-    {
-     "d": "11 Dec",
-     "t": "Badminton: Lakshya Sen beats world No. 1 and No. 3 to reach the BWF World Tour Finals semi-finals",
-     "go": "ev-bwf-world-tour-finals-2026"
-    },
-    {
-     "d": "11 Dec",
-     "t": "Badminton: Khelo India Youth Games badminton (12–15 Dec) and Senior Nationals (17–24 Dec) added",
-     "go": "ev-88th-senior-national-badminton-championships"
-    },
-    {
-     "d": "10 Dec",
-     "t": "Chess: Javokhir Sindarov draws Game 13 to win the world title 7½–5½, ending Gukesh's reign",
-     "go": "chess-live"
-    },
-    {
-     "d": "10 Dec",
-     "t": "Cricket: Harmanpreet Kaur's maiden Test hundred puts India 388/6, 112 ahead of South Africa",
-     "go": "ev-india-women-tour-of-south-africa"
     }
    ]
   }

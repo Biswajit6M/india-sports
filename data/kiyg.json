@@ -1,84 +1,91 @@
 {
  "medals": {
-  "updatedAt": "2026-12-19T01:22:00Z",
+  "updatedAt": "2026-12-19T14:38:00Z",
   "source": "https://kiyg.telangana.gov.in/kimedaltally",
   "table": [
    {
     "team": "Maharashtra",
-    "g": 45,
-    "s": 17,
-    "b": 30,
-    "t": 92
+    "g": 46,
+    "s": 18,
+    "b": 32,
+    "t": 96
    },
    {
     "team": "Haryana",
-    "g": 31,
-    "s": 12,
-    "b": 12,
-    "t": 55
+    "g": 35,
+    "s": 14,
+    "b": 15,
+    "t": 64
    },
    {
     "team": "Rajasthan",
-    "g": 12,
+    "g": 14,
     "s": 9,
-    "b": 6,
-    "t": 27
+    "b": 7,
+    "t": 30
    },
    {
     "team": "Karnataka",
-    "g": 10,
-    "s": 22,
+    "g": 11,
+    "s": 23,
     "b": 12,
-    "t": 44
+    "t": 46
    },
    {
     "team": "Tamil Nadu",
-    "g": 10,
-    "s": 19,
-    "b": 14,
-    "t": 43
+    "g": 11,
+    "s": 21,
+    "b": 16,
+    "t": 48
    },
    {
     "team": "Manipur",
-    "g": 9,
+    "g": 10,
     "s": 12,
-    "b": 16,
-    "t": 37
+    "b": 17,
+    "t": 39
    },
    {
     "team": "Telangana",
-    "g": 7,
-    "s": 7,
-    "b": 15,
-    "t": 29
+    "g": 8,
+    "s": 9,
+    "b": 17,
+    "t": 34
    },
    {
     "team": "West Bengal",
     "g": 6,
     "s": 7,
-    "b": 9,
-    "t": 22
+    "b": 10,
+    "t": 23
    },
    {
     "team": "Uttar Pradesh",
     "g": 5,
-    "s": 10,
-    "b": 11,
-    "t": 26
+    "s": 12,
+    "b": 15,
+    "t": 32
+   },
+   {
+    "team": "Madhya Pradesh",
+    "g": 5,
+    "s": 7,
+    "b": 10,
+    "t": 22
    },
    {
     "team": "Assam",
     "g": 4,
-    "s": 8,
+    "s": 9,
     "b": 8,
-    "t": 20
+    "t": 21
    },
    {
-    "team": "Madhya Pradesh",
+    "team": "Punjab",
     "g": 4,
-    "s": 7,
-    "b": 10,
-    "t": 21
+    "s": 8,
+    "b": 13,
+    "t": 25
    },
    {
     "team": "Tripura",
@@ -95,11 +102,11 @@
     "t": 12
    },
    {
-    "team": "Punjab",
-    "g": 3,
-    "s": 7,
-    "b": 13,
-    "t": 23
+    "team": "Gujarat",
+    "g": 4,
+    "s": 2,
+    "b": 8,
+    "t": 14
    },
    {
     "team": "Andhra Pradesh",
@@ -109,18 +116,18 @@
     "t": 11
    },
    {
-    "team": "Gujarat",
-    "g": 3,
-    "s": 1,
-    "b": 8,
+    "team": "Kerala",
+    "g": 2,
+    "s": 6,
+    "b": 4,
     "t": 12
    },
    {
     "team": "Delhi",
     "g": 2,
-    "s": 3,
+    "s": 5,
     "b": 9,
-    "t": 14
+    "t": 16
    },
    {
     "team": "Andaman and Nicobar Islands",
@@ -137,25 +144,18 @@
     "t": 10
    },
    {
+    "team": "Jammu and Kashmir",
+    "g": 2,
+    "s": 2,
+    "b": 5,
+    "t": 9
+   },
+   {
     "team": "Chandigarh",
     "g": 2,
     "s": 0,
-    "b": 6,
-    "t": 8
-   },
-   {
-    "team": "Kerala",
-    "g": 1,
-    "s": 5,
-    "b": 2,
-    "t": 8
-   },
-   {
-    "team": "Jammu and Kashmir",
-    "g": 1,
-    "s": 2,
-    "b": 5,
-    "t": 8
+    "b": 7,
+    "t": 9
    },
    {
     "team": "Arunachal Pradesh",
@@ -168,8 +168,8 @@
     "team": "Jharkhand",
     "g": 1,
     "s": 0,
-    "b": 3,
-    "t": 4
+    "b": 4,
+    "t": 5
    },
    {
     "team": "Bihar",
@@ -203,41 +203,201 @@
     "team": "Mizoram",
     "g": 0,
     "s": 1,
-    "b": 0,
-    "t": 1
+    "b": 1,
+    "t": 2
    }
   ]
  },
  "stars": {
-  "after": "after Day 8",
+  "after": "after Day 9",
   "items": [
+   {
+    "who": "Lodenga Ramu (Telangana)",
+    "text": "400m gold for the hosts in a meet record 47.22s."
+   },
+   {
+    "who": "Kinjal Thakor (Gujarat)",
+    "text": "long jump gold with 5.84m, breaking a meet record that had stood since 2018."
+   },
+   {
+    "who": "Sehnoor Bawa (Punjab)",
+    "text": "400m gold and a meet record of 55.09s."
+   },
    {
     "who": "Krishna Chandra (Madhya Pradesh)",
     "text": "javelin gold with a meet record 79.31m, almost four metres past the old mark."
-   },
-   {
-    "who": "Virendra Ranaware (Maharashtra)",
-    "text": "high jump gold and a meet record of 2.10m."
    },
    {
     "who": "Aditi Hegde and Saanvi Deshwal (Maharashtra)",
     "text": "seven swimming golds each."
    },
    {
-    "who": "Nishad Naravane (Maharashtra)",
-    "text": "gymnastics all-round gold, then three more on pommel horse, rings and parallel bars."
-   },
-   {
     "who": "Gunjan (Haryana)",
     "text": "Youth Olympic boxing champion wins 48kg gold 5-0, one of 11 boxing golds for her state."
-   },
-   {
-    "who": "Lokesh Choudhary (Rajasthan)",
-    "text": "cycling hat-trick in the time trial, team sprint and individual pursuit."
    }
   ]
  },
  "results": [
+  {
+   "date": "19 Dec",
+   "sport": "Athletics",
+   "event": "Men's 400m",
+   "winner": "Lodenga Ramu (Telangana)",
+   "score": "47.22s",
+   "note": "Meet record, beating the previous best of 47.43s.",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Athletics",
+   "event": "Women's 400m",
+   "winner": "Sehnoor Bawa (Punjab)",
+   "score": "55.09s",
+   "note": "Meet record, beating the 55.75s set in 2023.",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Athletics",
+   "event": "Men's hammer throw",
+   "winner": "Ansh (Rajasthan)",
+   "score": "70.87m",
+   "note": "Meet record, beating the 70.13m set in 2022.",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Athletics",
+   "event": "Women's long jump",
+   "winner": "Kinjal Thakor (Gujarat)",
+   "score": "5.84m",
+   "note": "Meet record, beating Ancy Sojan's 5.80m from 2018.",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Athletics",
+   "event": "Men's heptathlon",
+   "winner": "Kanesh Singh Nagar (Madhya Pradesh)",
+   "score": "4,934 pts",
+   "note": "Adarsh Choudhary of Uttar Pradesh took silver with 4,864.",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Athletics",
+   "event": "Women's discus throw",
+   "winner": "Oshin (Haryana)",
+   "score": "45.30m",
+   "note": "State teammate Mansi Dangi took silver with 43.62m.",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Athletics",
+   "event": "Women's pole vault",
+   "winner": "S Karunya Devi (Tamil Nadu)",
+   "score": "3.00m",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Shooting",
+   "event": "Women's 50m rifle 3 positions",
+   "winner": "Rituparna Deshmukh (Maharashtra)",
+   "score": "350.4",
+   "note": "Taneea J of Tamil Nadu took silver with 348.2.",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Judo",
+   "event": "Men's 66kg",
+   "winner": "Sourav (Rajasthan)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Judo",
+   "event": "Men's 73kg",
+   "winner": "Ridhum Sharma (Jammu and Kashmir)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Judo",
+   "event": "Men's 81kg",
+   "winner": "Arvind (Haryana)",
+   "score": "",
+   "note": "State teammate Harshit took silver.",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Judo",
+   "event": "Women's 52kg",
+   "winner": "Disha (Haryana)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Judo",
+   "event": "Women's 57kg",
+   "winner": "Khushi (Haryana)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Judo",
+   "event": "Women's 63kg",
+   "winner": "Monika Khuyenthem (Manipur)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Kalarippayattu",
+   "event": "Men's long staff",
+   "winner": "Shuhas Ramapur / Bharath Krishnakumar (Karnataka)",
+   "score": "18.8",
+   "note": "Telangana took silver with 18.3.",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
+  {
+   "date": "19 Dec",
+   "sport": "Kalarippayattu",
+   "event": "Women's chuvadukal individual",
+   "winner": "Vijaya Nanda RR (Kerala)",
+   "score": "23.5",
+   "note": "Shivalika Badkas of Telangana took silver with 20.3.",
+   "video": "",
+   "sourceUrl": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+  },
   {
    "date": "18 Dec",
    "sport": "Athletics",
