@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T02:40:00Z",
+ "updatedAt": "2026-12-21T02:40:40Z",
  "content": {
   "events": [
    {
@@ -101,7 +101,9 @@
     "venue": "KSLTA S.M. Krishna Tennis Stadium, Bengaluru",
     "note": "",
     "points": [
-     "**Final on 20 Dec**: the top two teams qualify, and **Kites** (62 points, unbeaten) and **Eagles** finished first and second",
+     "**Final (20 Dec)**: **Kites 21–15 Eagles**. The Kites are the **first team to defend** the World Tennis League title",
+     "**Maaya Rajeshwaran Revathi** beat **Rutuja Bhosale 6-3** in the women's singles set, then won the doubles **6-2** with Belinda Bencic",
+     "Alexander Bublik beat **Sumit Nagal 6-4** to seal it; Nick Kyrgios and Paula Badosa won the mixed doubles **6-3** for the Eagles",
      "**Day 3 (19 Dec)**: **Kites 21–14 Falcons**. **Yuki Bhambri** and Belinda Bencic won the mixed doubles **6-4**; **Maaya Rajeshwaran Revathi** and Bencic won the women's doubles **6-1**",
      "**Day 3**: **Eagles 20–17 Hawks**. **Sumit Nagal** beat Zizou Bergs **6-3**; **Vaishnavi Adkar** and **Ramkumar Ramanathan** won the mixed doubles **7-5** for the Hawks",
      "**Dhakshineswar Suresh** beat **Yuki Bhambri 6-3** in an all-Indian men's singles set",
@@ -110,11 +112,9 @@
      "**Day 2**: **Kites 22–18 Eagles**, with **Sumit Nagal** beating Alexander Bublik **7-6**",
      "**Day 1 (17 Dec)**: **Kites 19–16 Hawks** and **Eagles 23–17 Falcons**",
      "**Dhakshineswar Suresh** beat **Sumit Nagal 7-6** in the all-Indian men's singles set; **Rutuja Bhosale** and Nick Kyrgios won the mixed doubles **6-1**",
-     "**Yuki Bhambri** and Alexander Bublik won the men's doubles set **6-3**",
-     "Indian players named: **Sumit Nagal**, **Dhakshineswar Suresh**, **Ramkumar Ramanathan**, **Yuki Bhambri**, **Maaya Rajeshwaran Revathi**, **Shrivalli Rashmikaa Bhamidipaty**, **Rutuja Bhosale** and **Vaishnavi Adkar**",
-     "**Dhakshineswar Suresh** won all three of his matches in India's 2026 Davis Cup tie against the Netherlands"
+     "**Yuki Bhambri** and Alexander Bublik won the men's doubles set **6-3**"
     ],
-    "badge": "Final on 20 Dec"
+    "winner": "Kites · title defended, unbeaten"
    },
    {
     "type": "domestic",
@@ -803,15 +803,11 @@
     "end": "2027-05-08",
     "venue": "Across India",
     "note": "",
-    "sessions": [
-     "2026-12-20T19:30"
-    ],
-    "dur": 2,
     "points": [
      "Season runs **10 Oct – 8 May**; **East Bengal** are defending champions",
+     "**20 Dec**: **Odisha FC 0–0 Kerala Blasters**",
      "**17 Dec**: **Bengaluru FC 3–3 East Bengal**, Bengaluru still unbeaten · **Mumbai City 2–2 Mohun Bagan**",
      "Earlier: **Chennaiyin 2–0 Inter Kashi** (16 Dec) · **Kerala Blasters 0–0 Punjab FC** (14 Dec) · **SC Delhi win 1–0 at Odisha FC** through Mohammed Aimen and go sixth (16 Dec)",
-     "Next listed: **Odisha FC vs Kerala Blasters** (20 Dec, 7:30 PM)",
      "ISL Cup final on **8 May 2027**"
     ]
    }
@@ -1092,6 +1088,22 @@
   },
   "recentWins": [
    {
+    "sport": "Cricket",
+    "title": "U-19 women win the Asia Cup",
+    "text": "India beat **Sri Lanka by 65 runs** in the final of the Under-19 Women's T20 Asia Cup, **172/4** against **107/9**. **Uma Kashvi** and **Maitri Maniar** took two wickets each.",
+    "medal": "Title",
+    "where": "Dubai",
+    "date": "2026-12-20"
+   },
+   {
+    "sport": "Archery",
+    "title": "8 golds at Asian Youth Archery",
+    "text": "India have **8 gold, 4 silver, 2 bronze** and lead the table after the **20 Dec** finals. **Nishtha Gupta** and **Devansh Singh** won three golds each in Under-18 compound.",
+    "medal": "8 Gold",
+    "where": "Sharjah, UAE",
+    "date": "2026-12-20"
+   },
+   {
     "sport": "Squash",
     "title": "First World Team medal",
     "text": "India's men win **bronze**, their **first-ever medal** at the World Squash Team Championships. They beat **Switzerland 2–0** in the quarter-final, then lost **1–2** to **France** in the semi-final.",
@@ -1201,13 +1213,36 @@
    }
   ],
   "site": {
-   "updated": "20 Dec 2026, 8:10 AM IST",
+   "updated": "21 Dec 2026, 8:10 AM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "20 Dec",
+     "t": "Khelo India: 34 Day 10 golds added, with meet records for Ranjana Yadav and Sakshi",
+     "go": "outcomes"
+    },
+    {
+     "d": "20 Dec",
+     "t": "Cricket: India win the Under-19 Women's T20 Asia Cup, beating Sri Lanka by 65 runs in Dubai"
+    },
+    {
+     "d": "20 Dec",
+     "t": "Archery: India reach 8 golds at the Asian Youth Championships in Sharjah, three each for Nishtha Gupta and Devansh Singh"
+    },
+    {
+     "d": "20 Dec",
+     "t": "Tennis: Kites beat Eagles 21–15 to defend their World Tennis League title",
+     "go": "ev-world-tennis-league-2026"
+    },
+    {
+     "d": "20 Dec",
+     "t": "Football: Odisha FC and Kerala Blasters draw 0–0 in the ISL",
+     "go": "ev-indian-super-league-2026-27"
+    },
     {
      "d": "19 Dec",
      "t": "Khelo India: Maharashtra lead with 46 golds, Haryana close in on 35 and Rajasthan stay third with 14",
@@ -1331,31 +1366,6 @@
      "d": "12 Dec",
      "t": "Tennis: World Tennis League (17–20 Dec, Bengaluru) added with Sumit Nagal and Yuki Bhambri",
      "go": "ev-world-tennis-league-2026"
-    },
-    {
-     "d": "12 Dec",
-     "t": "New: Khelo India top 3 shown as a podium, plus a back-to-top button",
-     "go": "mt-title"
-    },
-    {
-     "d": "12 Dec",
-     "t": "Khelo India: Day 1 and Day 2 results added, plus star performers so far",
-     "go": "outcomes"
-    },
-    {
-     "d": "12 Dec",
-     "t": "Khelo India: Maharashtra lead after Day 2; Lokesh Choudhary completes a cycling hat-trick and Telangana win their first gold",
-     "go": "mt-title"
-    },
-    {
-     "d": "12 Dec",
-     "t": "Hockey: both Indian teams reach the Youth Hockey5s World Cup finals; men face South Africa, women face Ukraine",
-     "go": "ev-fih-youth-hockey5s-world-cup-2026"
-    },
-    {
-     "d": "12 Dec",
-     "t": "Badminton: Pranay Shettigar reaches the Odisha Masters final",
-     "go": "ev-odisha-masters-2026"
     }
    ]
   }

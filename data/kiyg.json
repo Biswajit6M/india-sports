@@ -209,19 +209,23 @@
   ]
  },
  "stars": {
-  "after": "after Day 9",
+  "after": "after Day 10",
   "items": [
+   {
+    "who": "Ranjana Yadav (Madhya Pradesh)",
+    "text": "3km race walk gold in 13:48.19, breaking a meet record from 2018."
+   },
+   {
+    "who": "Sakshi (Haryana)",
+    "text": "hammer throw gold with 63.69m, more than five metres past the old meet record."
+   },
+   {
+    "who": "Vasu Yadav (Rajasthan)",
+    "text": "two archery golds in a day, in men's compound and the mixed team."
+   },
    {
     "who": "Lodenga Ramu (Telangana)",
     "text": "400m gold for the hosts in a meet record 47.22s."
-   },
-   {
-    "who": "Kinjal Thakor (Gujarat)",
-    "text": "long jump gold with 5.84m, breaking a meet record that had stood since 2018."
-   },
-   {
-    "who": "Sehnoor Bawa (Punjab)",
-    "text": "400m gold and a meet record of 55.09s."
    },
    {
     "who": "Krishna Chandra (Madhya Pradesh)",
@@ -230,14 +234,350 @@
    {
     "who": "Aditi Hegde and Saanvi Deshwal (Maharashtra)",
     "text": "seven swimming golds each."
-   },
-   {
-    "who": "Gunjan (Haryana)",
-    "text": "Youth Olympic boxing champion wins 48kg gold 5-0, one of 11 boxing golds for her state."
    }
   ]
  },
  "results": [
+  {
+   "date": "20 Dec",
+   "sport": "Athletics",
+   "event": "Women's 3km race walk",
+   "winner": "Ranjana Yadav (Madhya Pradesh)",
+   "score": "13:48.19",
+   "note": "Meet record, beating a mark from 2018.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Athletics",
+   "event": "Women's hammer throw",
+   "winner": "Sakshi (Haryana)",
+   "score": "63.69m",
+   "note": "Meet record, beating the 58.53m set in 2018.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Athletics",
+   "event": "Men's 4x100m relay",
+   "winner": "Tamil Nadu",
+   "score": "42.12s",
+   "note": "Uttar Pradesh took silver in 42.57s.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Athletics",
+   "event": "Women's 4x100m relay",
+   "winner": "Maharashtra",
+   "score": "47.74s",
+   "note": "Karnataka took silver in 47.88s.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Athletics",
+   "event": "Men's 5000m race walk",
+   "winner": "Lalkrishna Shibu (Kerala)",
+   "score": "21:51.93",
+   "note": "Pawan Singh Gurjar of Rajasthan took silver in 21:54.12.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Athletics",
+   "event": "Men's long jump",
+   "winner": "Chirag Kulhari (Rajasthan)",
+   "score": "7.14m",
+   "note": "One centimetre ahead of Bihar's Prem Raj (7.13m).",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Athletics",
+   "event": "Men's pole vault",
+   "winner": "Stephen Lakra (Madhya Pradesh)",
+   "score": "4.30m",
+   "note": "Jomson Cheriyan of Kerala took silver with 4.20m.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Athletics",
+   "event": "Men's discus throw",
+   "winner": "Dheeraj Sahu (Haryana)",
+   "score": "57.94m",
+   "note": "State teammate Yash Jaglan took silver with 56.60m.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Athletics",
+   "event": "Women's heptathlon",
+   "winner": "Anamika Ajesh (Kerala)",
+   "score": "4,848 pts",
+   "note": "Muskan of Haryana took silver with 4,743.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Archery",
+   "event": "Men's compound",
+   "winner": "Vasu Yadav (Rajasthan)",
+   "score": "",
+   "note": "Swarit Dhavan of Maharashtra took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Archery",
+   "event": "Women's compound",
+   "winner": "Veeravalli Joshitha (Telangana)",
+   "score": "",
+   "note": "Lakeisha Gahlyan of Delhi took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Archery",
+   "event": "Mixed compound team",
+   "winner": "Vasu Yadav / Yagini (Rajasthan)",
+   "score": "",
+   "note": "Telangana took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Archery",
+   "event": "Men's recurve",
+   "winner": "Mohit Vaibhav (Rajasthan)",
+   "score": "",
+   "note": "Reyaansh Thakur of Maharashtra took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Archery",
+   "event": "Women's recurve",
+   "winner": "Sunita Naik (Odisha)",
+   "score": "",
+   "note": "Shreya Dahiya of Haryana took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Archery",
+   "event": "Mixed recurve team",
+   "winner": "Jannat / Saksham Ahlawat (Haryana)",
+   "score": "",
+   "note": "Maharashtra took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Shooting",
+   "event": "Men's 10m air rifle",
+   "winner": "Ansh Dabas (Uttar Pradesh)",
+   "score": "249.5",
+   "note": "Pritam Kendre of Maharashtra took silver with 249.3.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Shooting",
+   "event": "Women's 10m air rifle",
+   "winner": "Pranju Somani (Chhattisgarh)",
+   "score": "252.7",
+   "note": "Kopal Dubery of Uttar Pradesh took silver with 250.1.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Shooting",
+   "event": "Women's 25m pistol",
+   "winner": "Aaradhya Mishra (Madhya Pradesh)",
+   "score": "23",
+   "note": "Pridhi of Delhi took silver with 19.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Softball",
+   "event": "Men's final",
+   "winner": "Punjab",
+   "score": "5-4",
+   "note": "Beat Rajasthan.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Softball",
+   "event": "Women's final",
+   "winner": "Rajasthan",
+   "score": "10-5",
+   "note": "Beat Punjab.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Wrestling",
+   "event": "Men's freestyle 60kg",
+   "winner": "Dhanraj Jamnik (Maharashtra)",
+   "score": "",
+   "note": "Sitender of Haryana took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Wrestling",
+   "event": "Men's freestyle 71kg",
+   "winner": "Krishna (Haryana)",
+   "score": "",
+   "note": "Vishvajeet of Rajasthan took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Wrestling",
+   "event": "Men's Greco-Roman 60kg",
+   "winner": "Dilawar Singh (Haryana)",
+   "score": "",
+   "note": "Gurpinder Singh of Punjab took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Wrestling",
+   "event": "Men's Greco-Roman 92kg",
+   "winner": "Kartik (Uttar Pradesh)",
+   "score": "",
+   "note": "Ayush Singh of Jharkhand took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Wrestling",
+   "event": "Women's 53kg",
+   "winner": "Rupankshi (Haryana)",
+   "score": "",
+   "note": "Gunjan Yadav of Rajasthan took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Wrestling",
+   "event": "Women's 57kg",
+   "winner": "Sukhman Kaur (Madhya Pradesh)",
+   "score": "",
+   "note": "Vaishnavi Patil of Maharashtra took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Wrestling",
+   "event": "Women's 65kg",
+   "winner": "Antra Malik (Haryana)",
+   "score": "",
+   "note": "Srushti Kare of Maharashtra took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Judo",
+   "event": "Men's 90kg",
+   "winner": "Ram Kumar (Punjab)",
+   "score": "",
+   "note": "Avnesh Rathi of Uttar Pradesh took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Judo",
+   "event": "Men's +90kg",
+   "winner": "Mayank (Haryana)",
+   "score": "",
+   "note": "Harshvardhan Nage of Maharashtra took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Judo",
+   "event": "Women's 70kg",
+   "winner": "Nonganleima Chanu Asem (Manipur)",
+   "score": "",
+   "note": "Mehar Preet Kaur of Punjab took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Judo",
+   "event": "Women's +70kg",
+   "winner": "Aleena Takhellambam (Manipur)",
+   "score": "",
+   "note": "Danika Shetty of Maharashtra took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Kalarippayattu",
+   "event": "Men's chuvadukal individual",
+   "winner": "V Surjith (Tamil Nadu)",
+   "score": "",
+   "note": "Pinniti Abhinav Reddy of Telangana took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Kalarippayattu",
+   "event": "Women's long staff",
+   "winner": "Chakali Ventaka Laxmi / Dandla Sruthi (Telangana)",
+   "score": "",
+   "note": "Kerala took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
+  {
+   "date": "20 Dec",
+   "sport": "Kalarippayattu",
+   "event": "Women's high kick",
+   "winner": "Karthika M (Kerala)",
+   "score": "",
+   "note": "Vamika Shyam of Karnataka took silver.",
+   "video": "",
+   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-full-results-medal-tally-on-december-20-as-ranjana-yadav-sakshi-set-462567.html"
+  },
   {
    "date": "19 Dec",
    "sport": "Athletics",
