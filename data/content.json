@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T02:40:40Z",
+ "updatedAt": "2026-12-22T02:41:06Z",
  "content": {
   "events": [
    {
@@ -1088,19 +1088,19 @@
   },
   "recentWins": [
    {
+    "sport": "Archery",
+    "title": "India top Asian Youth Archery",
+    "text": "India finish **top of the table** with **10 gold, 7 silver, 2 bronze** (19 medals), ahead of Chinese Taipei's 8 golds. **Nishtha Gupta** and **Devansh Singh** won three golds each in Under-18 compound.",
+    "medal": "10 Gold",
+    "where": "Sharjah, UAE",
+    "date": "2026-12-21"
+   },
+   {
     "sport": "Cricket",
     "title": "U-19 women win the Asia Cup",
     "text": "India beat **Sri Lanka by 65 runs** in the final of the Under-19 Women's T20 Asia Cup, **172/4** against **107/9**. **Uma Kashvi** and **Maitri Maniar** took two wickets each.",
     "medal": "Title",
     "where": "Dubai",
-    "date": "2026-12-20"
-   },
-   {
-    "sport": "Archery",
-    "title": "8 golds at Asian Youth Archery",
-    "text": "India have **8 gold, 4 silver, 2 bronze** and lead the table after the **20 Dec** finals. **Nishtha Gupta** and **Devansh Singh** won three golds each in Under-18 compound.",
-    "medal": "8 Gold",
-    "where": "Sharjah, UAE",
     "date": "2026-12-20"
    },
    {
@@ -1213,13 +1213,27 @@
    }
   ],
   "site": {
-   "updated": "21 Dec 2026, 8:10 AM IST",
+   "updated": "22 Dec 2026, 8:11 AM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "21 Dec",
+     "t": "Archery: India top the Asian Youth Championships in Sharjah with 10 golds and 19 medals"
+    },
+    {
+     "d": "21 Dec",
+     "t": "Khelo India: 37 Day 11 golds added, with doubles for Lodenga Ramu and Anamika Ajesh",
+     "go": "outcomes"
+    },
+    {
+     "d": "21 Dec",
+     "t": "Khelo India: Maharashtra lead with 49 golds, Haryana have 44 and Rajasthan 19 on the official table",
+     "go": "mt-title"
+    },
     {
      "d": "20 Dec",
      "t": "Khelo India: 34 Day 10 golds added, with meet records for Ranjana Yadav and Sakshi",
@@ -1351,21 +1365,6 @@
      "d": "12 Dec",
      "t": "Hockey: DOUBLE WORLD CHAMPIONS! India win both men's and women's Youth Hockey5s World Cup titles in Cairo",
      "go": "spotlight"
-    },
-    {
-     "d": "12 Dec",
-     "t": "Badminton: Lakshya Sen's World Tour Finals run ends in the semi-finals, 11-21, 13-21 to Anders Antonsen",
-     "go": "ev-bwf-world-tour-finals-2026"
-    },
-    {
-     "d": "12 Dec",
-     "t": "Tennis: India vs Canada Davis Cup 2027 Qualifiers tie (Feb 2027) added",
-     "go": "ev-davis-cup-2027-qualifiers-india-vs-canada"
-    },
-    {
-     "d": "12 Dec",
-     "t": "Tennis: World Tennis League (17–20 Dec, Bengaluru) added with Sumit Nagal and Yuki Bhambri",
-     "go": "ev-world-tennis-league-2026"
     }
    ]
   }

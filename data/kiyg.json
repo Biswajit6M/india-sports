@@ -1,91 +1,105 @@
 {
  "medals": {
-  "updatedAt": "2026-12-19T14:38:00Z",
+  "updatedAt": "2026-12-21T09:14:00Z",
   "source": "https://kiyg.telangana.gov.in/kimedaltally",
   "table": [
    {
     "team": "Maharashtra",
-    "g": 46,
-    "s": 18,
-    "b": 32,
-    "t": 96
+    "g": 49,
+    "s": 26,
+    "b": 36,
+    "t": 111
    },
    {
     "team": "Haryana",
-    "g": 35,
-    "s": 14,
-    "b": 15,
-    "t": 64
+    "g": 44,
+    "s": 18,
+    "b": 21,
+    "t": 83
    },
    {
     "team": "Rajasthan",
+    "g": 19,
+    "s": 14,
+    "b": 11,
+    "t": 44
+   },
+   {
+    "team": "Tamil Nadu",
     "g": 14,
-    "s": 9,
-    "b": 7,
-    "t": 30
+    "s": 21,
+    "b": 18,
+    "t": 53
+   },
+   {
+    "team": "Manipur",
+    "g": 13,
+    "s": 12,
+    "b": 18,
+    "t": 43
    },
    {
     "team": "Karnataka",
     "g": 11,
-    "s": 23,
-    "b": 12,
-    "t": 46
-   },
-   {
-    "team": "Tamil Nadu",
-    "g": 11,
-    "s": 21,
-    "b": 16,
-    "t": 48
-   },
-   {
-    "team": "Manipur",
-    "g": 10,
-    "s": 12,
-    "b": 17,
-    "t": 39
+    "s": 26,
+    "b": 15,
+    "t": 52
    },
    {
     "team": "Telangana",
+    "g": 11,
+    "s": 11,
+    "b": 19,
+    "t": 41
+   },
+   {
+    "team": "Madhya Pradesh",
+    "g": 9,
+    "s": 8,
+    "b": 14,
+    "t": 31
+   },
+   {
+    "team": "Uttar Pradesh",
     "g": 8,
-    "s": 9,
+    "s": 16,
+    "b": 19,
+    "t": 43
+   },
+   {
+    "team": "Punjab",
+    "g": 6,
+    "s": 12,
     "b": 17,
-    "t": 34
+    "t": 35
    },
    {
     "team": "West Bengal",
     "g": 6,
-    "s": 7,
-    "b": 10,
-    "t": 23
+    "s": 8,
+    "b": 13,
+    "t": 27
    },
    {
-    "team": "Uttar Pradesh",
+    "team": "Kerala",
     "g": 5,
-    "s": 12,
-    "b": 15,
-    "t": 32
+    "s": 8,
+    "b": 6,
+    "t": 19
    },
    {
-    "team": "Madhya Pradesh",
+    "team": "Odisha",
     "g": 5,
-    "s": 7,
-    "b": 10,
-    "t": 22
+    "s": 4,
+    "b": 4,
+    "t": 13
    },
    {
     "team": "Assam",
     "g": 4,
     "s": 9,
-    "b": 8,
-    "t": 21
-   },
-   {
-    "team": "Punjab",
-    "g": 4,
-    "s": 8,
-    "b": 13,
-    "t": 25
+    "b": 10,
+    "t": 23
    },
    {
     "team": "Tripura",
@@ -95,39 +109,25 @@
     "t": 13
    },
    {
-    "team": "Odisha",
-    "g": 4,
-    "s": 4,
-    "b": 4,
-    "t": 12
-   },
-   {
     "team": "Gujarat",
     "g": 4,
-    "s": 2,
-    "b": 8,
-    "t": 14
+    "s": 3,
+    "b": 9,
+    "t": 16
    },
    {
     "team": "Andhra Pradesh",
     "g": 3,
     "s": 3,
-    "b": 5,
-    "t": 11
-   },
-   {
-    "team": "Kerala",
-    "g": 2,
-    "s": 6,
-    "b": 4,
+    "b": 6,
     "t": 12
    },
    {
     "team": "Delhi",
     "g": 2,
-    "s": 5,
-    "b": 9,
-    "t": 16
+    "s": 7,
+    "b": 15,
+    "t": 24
    },
    {
     "team": "Andaman and Nicobar Islands",
@@ -153,8 +153,15 @@
    {
     "team": "Chandigarh",
     "g": 2,
-    "s": 0,
-    "b": 7,
+    "s": 1,
+    "b": 8,
+    "t": 11
+   },
+   {
+    "team": "Chhattisgarh",
+    "g": 1,
+    "s": 4,
+    "b": 4,
     "t": 9
    },
    {
@@ -167,37 +174,30 @@
    {
     "team": "Jharkhand",
     "g": 1,
-    "s": 0,
-    "b": 4,
-    "t": 5
+    "s": 1,
+    "b": 6,
+    "t": 8
    },
    {
     "team": "Bihar",
     "g": 1,
-    "s": 0,
+    "s": 1,
     "b": 1,
-    "t": 2
-   },
-   {
-    "team": "Chhattisgarh",
-    "g": 0,
-    "s": 4,
-    "b": 2,
-    "t": 6
+    "t": 3
    },
    {
     "team": "Himachal Pradesh",
     "g": 0,
     "s": 3,
-    "b": 2,
-    "t": 5
+    "b": 3,
+    "t": 6
    },
    {
     "team": "Puducherry",
     "g": 0,
     "s": 1,
-    "b": 1,
-    "t": 2
+    "b": 2,
+    "t": 3
    },
    {
     "team": "Mizoram",
@@ -209,8 +209,16 @@
   ]
  },
  "stars": {
-  "after": "after Day 10",
+  "after": "after Day 11",
   "items": [
+   {
+    "who": "Lodenga Ramu (Telangana)",
+    "text": "400m and 200m golds for the hosts, both in meet records (47.22s and 21.24s)."
+   },
+   {
+    "who": "Anamika Ajesh (Kerala)",
+    "text": "heptathlon gold, then the 100m hurdles in a meet record 13.84s."
+   },
    {
     "who": "Ranjana Yadav (Madhya Pradesh)",
     "text": "3km race walk gold in 13:48.19, breaking a meet record from 2018."
@@ -224,20 +232,382 @@
     "text": "two archery golds in a day, in men's compound and the mixed team."
    },
    {
-    "who": "Lodenga Ramu (Telangana)",
-    "text": "400m gold for the hosts in a meet record 47.22s."
-   },
-   {
-    "who": "Krishna Chandra (Madhya Pradesh)",
-    "text": "javelin gold with a meet record 79.31m, almost four metres past the old mark."
-   },
-   {
     "who": "Aditi Hegde and Saanvi Deshwal (Maharashtra)",
     "text": "seven swimming golds each."
    }
   ]
  },
  "results": [
+  {
+   "date": "21 Dec",
+   "sport": "Athletics",
+   "event": "Men's 200m",
+   "winner": "Lodenga Ramu (Telangana)",
+   "score": "21.24s",
+   "note": "Meet record and his second gold after the 400m; Manas Shinde of Maharashtra also clocked 21.24s and took silver in a photo finish.",
+   "video": "",
+   "sourceUrl": "https://telanganatoday.com/khelo-india-youth-games-2026-lodenga-ramu-sets-second-meet-record"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Athletics",
+   "event": "Women's 100m hurdles",
+   "winner": "Anamika Ajesh (Kerala)",
+   "score": "13.84s",
+   "note": "Meet record; her second gold after the heptathlon.",
+   "video": "",
+   "sourceUrl": "https://www.sports-now.com/athletics/khelo-india-youth-games-2026-athletics-records-ramu-ajesh-article-156709068"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Athletics",
+   "event": "Men's 110m hurdles",
+   "winner": "Harsh Patil (Maharashtra)",
+   "score": "13.29s",
+   "note": "Meet record.",
+   "video": "",
+   "sourceUrl": "https://www.sports-now.com/athletics/khelo-india-youth-games-2026-athletics-records-ramu-ajesh-article-156709068"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Athletics",
+   "event": "Women's 200m",
+   "winner": "Bhoomika Nehate (Maharashtra)",
+   "score": "24.41s",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Athletics",
+   "event": "Men's 4x400m relay",
+   "winner": "Tamil Nadu",
+   "score": "3:19.49",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Athletics",
+   "event": "Women's 4x400m relay",
+   "winner": "Tamil Nadu",
+   "score": "3:56.67",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Athletics",
+   "event": "Men's shot put",
+   "winner": "Meet Singh Gill (Uttar Pradesh)",
+   "score": "19.52m",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Athletics",
+   "event": "Women's high jump",
+   "winner": "Gunjan (Haryana)",
+   "score": "1.61m",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Athletics",
+   "event": "Women's javelin throw",
+   "winner": "Sahiba Bano (Madhya Pradesh)",
+   "score": "53.10m",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Cycling",
+   "event": "Men's 30km time trial",
+   "winner": "Ansh Mantena (Telangana)",
+   "score": "40:03.708",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://telanganatoday.com/khelo-india-youth-games-2026-lodenga-ramu-sets-second-meet-record"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Cycling",
+   "event": "Women's 20km time trial",
+   "winner": "Manasi Mahajan (Maharashtra)",
+   "score": "30:22.189",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Kabaddi",
+   "event": "Girls' kabaddi",
+   "winner": "Haryana",
+   "score": "52-27",
+   "note": "Beat Maharashtra in the final.",
+   "video": "",
+   "sourceUrl": "https://www.sports-now.com/athletics/khelo-india-youth-games-2026-athletics-records-ramu-ajesh-article-156709068"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Kabaddi",
+   "event": "Boys' kabaddi",
+   "winner": "Rajasthan",
+   "score": "",
+   "note": "Beat Uttar Pradesh in the final.",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Football",
+   "event": "Boys' football",
+   "winner": "Punjab",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Football",
+   "event": "Girls' football",
+   "winner": "Manipur",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Tennis",
+   "event": "Girls' singles",
+   "winner": "Jensi Kanabar (Gujarat)",
+   "score": "6-3, 6-0",
+   "note": "Beat Diya Ramesh of Tamil Nadu in the final.",
+   "video": "",
+   "sourceUrl": "https://www.sports-now.com/athletics/khelo-india-youth-games-2026-athletics-records-ramu-ajesh-article-156709068"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Tennis",
+   "event": "Boys' singles",
+   "winner": "Ribhav Saroha (Chandigarh)",
+   "score": "6-2, 6-2",
+   "note": "Beat Om Patel in the final.",
+   "video": "",
+   "sourceUrl": "https://www.sports-now.com/athletics/khelo-india-youth-games-2026-athletics-records-ramu-ajesh-article-156709068"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Shooting",
+   "event": "Men's trap",
+   "winner": "Navjeet Bishnoi (Madhya Pradesh)",
+   "score": "27",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Shooting",
+   "event": "Women's trap",
+   "winner": "Heena Bairwa (Madhya Pradesh)",
+   "score": "27",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Shooting",
+   "event": "Mixed 10m air rifle team",
+   "winner": "Ansh Dabas / Kopal Dubey (Uttar Pradesh)",
+   "score": "498.6",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Wrestling",
+   "event": "Men's freestyle 51kg",
+   "winner": "Shekhar Mhamulkar (Maharashtra)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Wrestling",
+   "event": "Men's freestyle 92kg",
+   "winner": "Kartik (Uttar Pradesh)",
+   "score": "",
+   "note": "His second gold after the Greco-Roman 92kg.",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Wrestling",
+   "event": "Men's Greco-Roman 55kg",
+   "winner": "Ashish Yadav (Uttar Pradesh)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Wrestling",
+   "event": "Men's Greco-Roman 65kg",
+   "winner": "Kunal Dagar (Delhi)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Wrestling",
+   "event": "Men's Greco-Roman 80kg",
+   "winner": "Suraj Sharma (Uttar Pradesh)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Wrestling",
+   "event": "Women's 49kg",
+   "winner": "Anshika (Uttar Pradesh)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Wrestling",
+   "event": "Women's 61kg",
+   "winner": "Mohaditi Kaur (Punjab)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Gatka",
+   "event": "Men's fari soti team",
+   "winner": "Punjab",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Gatka",
+   "event": "Men's fari soti individual",
+   "winner": "Balraj Singh (Punjab)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Gatka",
+   "event": "Men's soti single",
+   "winner": "Agamdeep Singh (Punjab)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Gatka",
+   "event": "Women's fari soti team",
+   "winner": "Punjab",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Gatka",
+   "event": "Women's fari soti individual",
+   "winner": "Sonu Kaur (Punjab)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Gatka",
+   "event": "Women's soti single",
+   "winner": "Jasmeet Kaur (Chandigarh)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Mallakhamb",
+   "event": "Men's individual all-round",
+   "winner": "Yuvraj Rao Ghade (Madhya Pradesh)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Mallakhamb",
+   "event": "Women's individual all-round",
+   "winner": "Hrudaya Dalvi (Maharashtra)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Mallakhamb",
+   "event": "Women's rope",
+   "winner": "Veera Rathore (Madhya Pradesh)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
+  {
+   "date": "21 Dec",
+   "sport": "Mallakhamb",
+   "event": "Women's pole",
+   "winner": "Hem Kanwar (Rajasthan)",
+   "score": "",
+   "note": "",
+   "video": "",
+   "sourceUrl": "https://www.socialnews.xyz/2026/12/21/kiyg-2026-telangana-lodenga-ramu-anamika-ajesh-complete-golden-double-with-meet-records/"
+  },
   {
    "date": "20 Dec",
    "sport": "Athletics",
@@ -1367,276 +1737,6 @@
    "note": "",
    "video": "",
    "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Rowing",
-   "event": "Men's quadruple scull",
-   "winner": "Uttar Pradesh",
-   "score": "6:48.2",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Rowing",
-   "event": "Women's coxless pair",
-   "winner": "Kumkum / Palak Chahal (Haryana)",
-   "score": "8:55.3",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Rowing",
-   "event": "Women's coxless four",
-   "winner": "Haryana",
-   "score": "8:07.3",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Rowing",
-   "event": "Women's quadruple scull",
-   "winner": "Haryana",
-   "score": "7:45.0",
-   "note": "One of six rowing golds for Haryana on the day.",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Rowing",
-   "event": "Women's double scull",
-   "winner": "Leitanthem Roshibina Devi / Swevia Heisnam (Manipur)",
-   "score": "8:35.7",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Gymnastics",
-   "event": "Men's pommel horse, rings and parallel bars",
-   "winner": "Nishad Naravane (Maharashtra)",
-   "score": "3 golds",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Gymnastics",
-   "event": "Men's floor, vault and horizontal bar",
-   "winner": "Yatharth Kesharwani (Uttar Pradesh)",
-   "score": "3 golds",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Gymnastics",
-   "event": "Women's balance beam and floor",
-   "winner": "Shreyanshi Roy (Tripura)",
-   "score": "2 golds",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Gymnastics",
-   "event": "Women's vault",
-   "winner": "Ravina (Rajasthan)",
-   "score": "12.150",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Gymnastics",
-   "event": "Women's uneven bars",
-   "winner": "Paromita Bera (West Bengal)",
-   "score": "10.767",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Swimming",
-   "event": "Men's 200m individual medley",
-   "winner": "Arnav Kadu (Maharashtra)",
-   "score": "2:09.42",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Swimming",
-   "event": "Men's 200m backstroke",
-   "winner": "Samarth Gowda BS (Karnataka)",
-   "score": "2:08.39",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Swimming",
-   "event": "Men's 800m freestyle",
-   "winner": "Sharan S (Karnataka)",
-   "score": "8:26.93",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Swimming",
-   "event": "Women's 200m individual medley",
-   "winner": "Saanvi Deshwal (Maharashtra)",
-   "score": "2:20.68",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Swimming",
-   "event": "Women's 200m backstroke",
-   "winner": "Naisha (Karnataka)",
-   "score": "2:24.04",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Table tennis",
-   "event": "Men's doubles",
-   "winner": "Rupam Sardar / Soham Mukherjee (West Bengal)",
-   "score": "",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Table tennis",
-   "event": "Women's doubles",
-   "winner": "Sukrati Sharma / Kavya Bhatt (Maharashtra)",
-   "score": "",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Fencing",
-   "event": "Men's sabre team",
-   "winner": "Uttarakhand",
-   "score": "",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Fencing",
-   "event": "Women's epee team",
-   "winner": "Maharashtra",
-   "score": "",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Fencing",
-   "event": "Women's foil team",
-   "winner": "Haryana",
-   "score": "",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Weightlifting",
-   "event": "Men's 95kg",
-   "winner": "Hemraj (Haryana)",
-   "score": "282kg",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Weightlifting",
-   "event": "Men's +95kg",
-   "winner": "Gulbhar (Uttar Pradesh)",
-   "score": "266kg",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Weightlifting",
-   "event": "Women's 77kg",
-   "winner": "Ananadi Sangale (Maharashtra)",
-   "score": "185kg",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Yogasana",
-   "event": "Men's traditional single",
-   "winner": "Vidhish Raut (Maharashtra)",
-   "score": "62.25",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Yogasana",
-   "event": "Men's artistic single",
-   "winner": "Ansh Mayekar (Maharashtra)",
-   "score": "108.25",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "15 Dec",
-   "sport": "Yogasana",
-   "event": "Men's artistic pair",
-   "winner": "Tanmay Mahalashkar / Ansh Mayekar (Maharashtra)",
-   "score": "94.03",
-   "note": "",
-   "video": "",
-   "sourceUrl": "https://www.mykhel.com/more-sports/khelo-india-youth-games-2026-haryana-win-six-rowing-gold-medals-on-day-5-461895.html"
-  },
-  {
-   "date": "12 Dec",
-   "sport": "Swimming",
-   "event": "Men's 50m butterfly",
-   "winner": "Baggu Goutham Shashi Vardhan Naidu (Telangana)",
-   "score": "24.81",
-   "note": "The hosts' first gold of the Games.",
-   "video": "",
-   "sourceUrl": "https://dailypioneer.com/telangana/telangana-gets-first-gold-medal-at-khelo-india-youth-games-2026"
   }
  ],
  "videos": []
