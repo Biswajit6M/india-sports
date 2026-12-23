@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T02:41:06Z",
+ "updatedAt": "2026-12-23T02:40:29Z",
  "content": {
   "events": [
    {
@@ -553,13 +553,14 @@
     "venue": "Visakhapatnam · Bengaluru · Ahmedabad · Rajkot · Cuttack · Pune",
     "note": "",
     "points": [
-     "**India win the ODI series 2–1**; three T20Is follow from **22 Dec** in Rajkot",
+     "**1st T20I (22 Dec)**: India win by **5 wickets** with **21 balls** to spare in Rajkot, reaching **169** in 16.3 overs · **Axar Patel 4/26**, his best T20I figures; **Abhishek Sharma 48** off 19, **Ishan Kishan 41** off 22",
+     "**India won the ODI series 2–1**; the T20I series continues in **Cuttack (24 Dec)** and **Pune (27 Dec)**",
      "**3rd ODI (19 Dec)**: India win by **9 wickets** in Ahmedabad, chasing 312 · **Shubman Gill 172*** and **Virat Kohli 107***",
      "**Rohit Sharma** is player of the series with **320 runs** and two hundreds",
      "**2nd ODI**: **Rohit Sharma's 179** powers India to **397/8** and a **96-run win**, India's 100th ODI win over Sri Lanka",
      "**1st ODI**: Sri Lanka chase **341** with 47 balls left despite hundreds from **Virat Kohli** and **Rohit Sharma (116)**; Kusal Mendis 123, Pavan Rathnayake 119"
     ],
-    "badge": "India win ODIs 2–1",
+    "badge": "India lead T20Is 1–0",
     "sections": [
      {
       "t": "ODIs",
@@ -582,8 +583,8 @@
       "t": "T20Is",
       "rows": [
        [
-        "1st · Rajkot",
-        "22 Dec"
+        "1st · Rajkot · 22 Dec",
+        "Won by 5 wkts · IND 169/5 (16.3 ov)"
        ],
        [
         "2nd · Cuttack",
@@ -1213,13 +1214,23 @@
    }
   ],
   "site": {
-   "updated": "22 Dec 2026, 8:11 AM IST",
+   "updated": "23 Dec 2026, 8:10 AM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "22 Dec",
+     "t": "Cricket: India beat Sri Lanka by 5 wickets in the 1st T20I in Rajkot, Axar Patel taking 4/26",
+     "go": "ev-india-vs-sri-lanka-2026"
+    },
+    {
+     "d": "22 Dec",
+     "t": "Khelo India: Maharashtra crowned champions for the fourth straight time with 58 golds; 12 final-day golds added",
+     "go": "outcomes"
+    },
     {
      "d": "21 Dec",
      "t": "Archery: India top the Asian Youth Championships in Sharjah with 10 golds and 19 medals"
@@ -1355,16 +1366,6 @@
      "d": "13 Dec",
      "t": "Cricket: Sri Lanka chase 341 to win the 1st ODI by six wickets",
      "go": "ev-india-vs-sri-lanka-2026"
-    },
-    {
-     "d": "12 Dec",
-     "t": "Cricket: India Women draw the one-off Test in Gqeberha, finishing 103/6",
-     "go": "ev-india-women-tour-of-south-africa"
-    },
-    {
-     "d": "12 Dec",
-     "t": "Hockey: DOUBLE WORLD CHAMPIONS! India win both men's and women's Youth Hockey5s World Cup titles in Cairo",
-     "go": "spotlight"
     }
    ]
   }
