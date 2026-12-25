@@ -1,0 +1,16 @@
+# Cloudflare Pages headers for sports.globaltechstories.org (India Sports Tracker + chess tracker)
+/*
+  Strict-Transport-Security: max-age=63072000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+
+/data/*
+  Cache-Control: no-cache
+
+/chess/sw.js
+  Cache-Control: no-cache
+
+/tools/*
+  X-Robots-Tag: noindex
