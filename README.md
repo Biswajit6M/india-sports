@@ -15,3 +15,4 @@ GitHub Pages publishes the `main` branch automatically.
 - `chess/`: the chess tracker (The Race to 7½ and the Istanbul World Rapid & Blitz tab), copied from gts-chess-tracker. Its Istanbul results still come from the `data` branch of gts-chess-tracker.
 - `_headers`: security and cache headers for Cloudflare Pages.
 - No build step: Cloudflare Pages serves the repo folder as it is.
+- Test copy: Cloudflare Pages project gts-sports (preview of this branch).
