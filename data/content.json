@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T02:40:29Z",
+ "updatedAt": "2026-12-25T02:40:27Z",
  "content": {
   "events": [
    {
@@ -126,10 +126,48 @@
     "venue": "Bhubaneswar, Odisha",
     "note": "",
     "points": [
+     "**Women's singles**: **Anmol Kharb** beat top seed **Ashmita Chaliha 15-6, 15-9** in the final on 24 Dec",
+     "**Men's singles**: **Dhruv Negi** (6th seed) beat **Tankara Gnana Dattu Talasila** (Telangana) **15-8, 15-6**",
+     "**Mixed doubles**: **Divyansh Rawat** and **Dianka Waldia** (Delhi) beat second seeds Sathwik Reddy K. and Amrutha Pramuthesh **15-10, 9-15, 15-7**",
+     "**Doubles**: **Bhargav Ram Arigela/Viswa Tej Gobburu** win the men's title **15-12, 15-11**; **Diya Bheemaiah B./Angel Punera** (AAI) win the women's **15-9, 15-6**",
      "**Women's team title**: **Haryana** beat Andhra Pradesh **3–1** in the final on 18 Dec; **Unnati Hooda** won her singles and doubles and **Anmol Kharb** sealed it",
-     "**Men's team title**: **Airports Authority of India** beat Karnataka **3–0**, with straight-game wins for **Meiraba Luwang** and **Rounak Chouhan**",
-     "India's **national championships**, with team and individual events for men and women",
-     "Dates and venue as per the **BAI calendar**"
+     "**Men's team title**: **Airports Authority of India** beat Karnataka **3–0**, with straight-game wins for **Meiraba Luwang** and **Rounak Chouhan**"
+    ],
+    "winner": "Anmol Kharb · Dhruv Negi",
+    "sections": [
+     {
+      "t": "Champions",
+      "rows": [
+       [
+        "Women's singles",
+        "Anmol Kharb"
+       ],
+       [
+        "Men's singles",
+        "Dhruv Negi"
+       ],
+       [
+        "Women's doubles",
+        "Diya Bheemaiah B. / Angel Punera"
+       ],
+       [
+        "Men's doubles",
+        "Bhargav Ram Arigela / Viswa Tej Gobburu"
+       ],
+       [
+        "Mixed doubles",
+        "Divyansh Rawat / Dianka Waldia"
+       ],
+       [
+        "Women's team",
+        "Haryana"
+       ],
+       [
+        "Men's team",
+        "Airports Authority of India"
+       ]
+      ]
+     }
     ]
    },
    {
@@ -553,14 +591,15 @@
     "venue": "Visakhapatnam · Bengaluru · Ahmedabad · Rajkot · Cuttack · Pune",
     "note": "",
     "points": [
+     "**2nd T20I (24 Dec)**: India win by **30 runs** in Cuttack to **take the T20I series 2–0** with one to play · **India 191/8**, Sri Lanka **161/7** · **Ishan Kishan 82** off 54",
      "**1st T20I (22 Dec)**: India win by **5 wickets** with **21 balls** to spare in Rajkot, reaching **169** in 16.3 overs · **Axar Patel 4/26**, his best T20I figures; **Abhishek Sharma 48** off 19, **Ishan Kishan 41** off 22",
-     "**India won the ODI series 2–1**; the T20I series continues in **Cuttack (24 Dec)** and **Pune (27 Dec)**",
+     "**India won the ODI series 2–1**; the last T20I is in **Pune (27 Dec)**",
      "**3rd ODI (19 Dec)**: India win by **9 wickets** in Ahmedabad, chasing 312 · **Shubman Gill 172*** and **Virat Kohli 107***",
      "**Rohit Sharma** is player of the series with **320 runs** and two hundreds",
      "**2nd ODI**: **Rohit Sharma's 179** powers India to **397/8** and a **96-run win**, India's 100th ODI win over Sri Lanka",
      "**1st ODI**: Sri Lanka chase **341** with 47 balls left despite hundreds from **Virat Kohli** and **Rohit Sharma (116)**; Kusal Mendis 123, Pavan Rathnayake 119"
     ],
-    "badge": "India lead T20Is 1–0",
+    "badge": "India win T20Is 2–0",
     "sections": [
      {
       "t": "ODIs",
@@ -587,8 +626,8 @@
         "Won by 5 wkts · IND 169/5 (16.3 ov)"
        ],
        [
-        "2nd · Cuttack",
-        "24 Dec"
+        "2nd · Cuttack · 24 Dec",
+        "Won by 30 runs · IND 191/8, SL 161/7"
        ],
        [
         "3rd · Pune",
@@ -689,7 +728,9 @@
     "venue": "Gqeberha · Paarl · Cape Town · Bloemfontein · Benoni · Potchefstroom",
     "note": "",
     "points": [
-     "**2nd ODI (19 Dec)**: India win by **130 runs** in Cape Town to **take the series 2–0** with one to play · **Sayali Satghare 4/43**",
+     "**3rd ODI (22 Dec)**: India win by **154 runs** in Bloemfontein to **sweep the series 3–0** · **Smriti Mandhana 137** and **Shafali Verma 131** (her maiden ODI hundred) in **378/5**; South Africa **224** all out",
+     "Three **T20Is** follow: **Benoni (26 Dec)** and **Potchefstroom (29 and 30 Dec)**",
+     "**2nd ODI (19 Dec)**: India win by **130 runs** in Cape Town to **take the series 2–0** · **Sayali Satghare 4/43**",
      "**India 366/5**: **Harmanpreet Kaur** falls just short of a hundred, **Richa Ghosh 79*** off 47, **Shafali Verma 75**, **Smriti Mandhana 66**",
      "**1st ODI (16 Dec)**: India win by **80 runs** in Paarl · **Harmanpreet Kaur 110** off 103, **Shree Charani 3/17**",
      "**Test drawn**: set **178** in 28 overs, India finished **103/6**; Nonkululeko Mlaba 3/16. Harmanpreet Kaur was player of the match",
@@ -721,8 +762,8 @@
         "Won by 130 runs · IND 366/5, SA 236"
        ],
        [
-        "3rd ODI · Bloemfontein",
-        "22 Dec"
+        "3rd ODI · Bloemfontein · 22 Dec",
+        "Won by 154 runs · IND 378/5, SA 224"
        ]
       ]
      },
@@ -744,7 +785,7 @@
       ]
      }
     ],
-    "badge": "India lead ODIs 2–0"
+    "badge": "India win ODIs 3–0"
    },
    {
     "type": "abroad",
@@ -1085,9 +1126,17 @@
     }
    ],
    "today": [],
-   "todayNote": "Tournament complete. Isharani Baruah is women's singles champion, with Tanvi Sharma runner-up and Anmol Kharb bronze. Rounak Chouhan is men's singles runner-up. Next in Indian badminton: the Senior Nationals in Bhubaneswar, 17–24 Dec."
+   "todayNote": "Tournament complete. Isharani Baruah is women's singles champion, with Tanvi Sharma runner-up and Anmol Kharb bronze. Rounak Chouhan is men's singles runner-up."
   },
   "recentWins": [
+   {
+    "sport": "Cricket",
+    "title": "Women sweep ODIs in South Africa",
+    "text": "India beat **South Africa by 154 runs** in Bloemfontein to win the ODI series **3–0**. **Smriti Mandhana (137)** and **Shafali Verma (131)** hit hundreds in **378/5**.",
+    "medal": "Series 3–0",
+    "where": "Bloemfontein, South Africa",
+    "date": "2026-12-22"
+   },
    {
     "sport": "Archery",
     "title": "India top Asian Youth Archery",
@@ -1214,13 +1263,33 @@
    }
   ],
   "site": {
-   "updated": "23 Dec 2026, 8:10 AM IST",
+   "updated": "25 Dec 2026, 8:11 AM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "24 Dec",
+     "t": "Cricket: India beat Sri Lanka by 30 runs in Cuttack to take the T20I series 2–0, Ishan Kishan scoring 82",
+     "go": "ev-india-vs-sri-lanka-2026"
+    },
+    {
+     "d": "24 Dec",
+     "t": "Badminton: Anmol Kharb and Dhruv Negi win the singles titles at the Senior Nationals in Bhubaneswar",
+     "go": "ev-88th-senior-national-badminton-championships"
+    },
+    {
+     "d": "22 Dec",
+     "t": "Cricket: India Women sweep the ODI series 3–0 in South Africa, Mandhana (137) and Shafali Verma (131) hitting hundreds",
+     "go": "ev-india-women-tour-of-south-africa"
+    },
+    {
+     "d": "22 Dec",
+     "t": "Khelo India: final medal table recorded — Maharashtra 58 golds and 143 medals, Haryana 105 medals, Rajasthan 57",
+     "go": "mt-title"
+    },
     {
      "d": "22 Dec",
      "t": "Cricket: India beat Sri Lanka by 5 wickets in the 1st T20I in Rajkot, Axar Patel taking 4/26",
@@ -1346,26 +1415,6 @@
      "d": "16 Dec",
      "t": "Khelo India: Telangana women win their first basketball title; Haryana take 11 boxing golds",
      "go": "outcomes"
-    },
-    {
-     "d": "16 Dec",
-     "t": "Football: SC Delhi beat Odisha FC 1–0 in the ISL",
-     "go": "ev-indian-super-league-2026-27"
-    },
-    {
-     "d": "15 Dec",
-     "t": "Khelo India: Tamil Nadu sweep all four badminton golds",
-     "go": "ev-khelo-india-youth-games-badminton"
-    },
-    {
-     "d": "13 Dec",
-     "t": "Badminton: Pranay Shettigar finishes runner-up at the Odisha Masters",
-     "go": "ev-odisha-masters-2026"
-    },
-    {
-     "d": "13 Dec",
-     "t": "Cricket: Sri Lanka chase 341 to win the 1st ODI by six wickets",
-     "go": "ev-india-vs-sri-lanka-2026"
     }
    ]
   }

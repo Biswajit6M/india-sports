@@ -1,35 +1,56 @@
 {
  "medals": {
-  "updatedAt": "2026-12-21T09:14:00Z",
+  "updatedAt": "2026-12-22T13:58:00Z",
   "source": "https://kiyg.telangana.gov.in/kimedaltally",
   "table": [
    {
     "team": "Maharashtra",
-    "g": 49,
-    "s": 26,
-    "b": 36,
-    "t": 111
+    "g": 58,
+    "s": 35,
+    "b": 50,
+    "t": 143
    },
    {
     "team": "Haryana",
-    "g": 44,
-    "s": 18,
-    "b": 21,
-    "t": 83
+    "g": 49,
+    "s": 25,
+    "b": 31,
+    "t": 105
    },
    {
     "team": "Rajasthan",
-    "g": 19,
-    "s": 14,
-    "b": 11,
-    "t": 44
+    "g": 22,
+    "s": 18,
+    "b": 17,
+    "t": 57
    },
    {
     "team": "Tamil Nadu",
+    "g": 19,
+    "s": 26,
+    "b": 25,
+    "t": 70
+   },
+   {
+    "team": "Uttar Pradesh",
     "g": 14,
-    "s": 21,
-    "b": 18,
-    "t": 53
+    "s": 17,
+    "b": 25,
+    "t": 56
+   },
+   {
+    "team": "Punjab",
+    "g": 14,
+    "s": 15,
+    "b": 19,
+    "t": 48
+   },
+   {
+    "team": "Madhya Pradesh",
+    "g": 14,
+    "s": 13,
+    "b": 16,
+    "t": 43
    },
    {
     "team": "Manipur",
@@ -40,66 +61,59 @@
    },
    {
     "team": "Karnataka",
-    "g": 11,
-    "s": 26,
-    "b": 15,
-    "t": 52
+    "g": 12,
+    "s": 28,
+    "b": 18,
+    "t": 58
    },
    {
     "team": "Telangana",
-    "g": 11,
-    "s": 11,
-    "b": 19,
-    "t": 41
+    "g": 12,
+    "s": 13,
+    "b": 27,
+    "t": 52
    },
    {
-    "team": "Madhya Pradesh",
+    "team": "Kerala",
     "g": 9,
-    "s": 8,
-    "b": 14,
-    "t": 31
-   },
-   {
-    "team": "Uttar Pradesh",
-    "g": 8,
-    "s": 16,
-    "b": 19,
-    "t": 43
-   },
-   {
-    "team": "Punjab",
-    "g": 6,
-    "s": 12,
-    "b": 17,
-    "t": 35
+    "s": 10,
+    "b": 9,
+    "t": 28
    },
    {
     "team": "West Bengal",
     "g": 6,
-    "s": 8,
-    "b": 13,
-    "t": 27
+    "s": 9,
+    "b": 14,
+    "t": 29
    },
    {
-    "team": "Kerala",
+    "team": "Assam",
     "g": 5,
-    "s": 8,
-    "b": 6,
-    "t": 19
+    "s": 9,
+    "b": 10,
+    "t": 24
    },
    {
     "team": "Odisha",
     "g": 5,
-    "s": 4,
+    "s": 6,
     "b": 4,
-    "t": 13
+    "t": 15
    },
    {
-    "team": "Assam",
+    "team": "Gujarat",
+    "g": 5,
+    "s": 4,
+    "b": 9,
+    "t": 18
+   },
+   {
+    "team": "Chandigarh",
     "g": 4,
-    "s": 9,
-    "b": 10,
-    "t": 23
+    "s": 4,
+    "b": 11,
+    "t": 19
    },
    {
     "team": "Tripura",
@@ -109,11 +123,11 @@
     "t": 13
    },
    {
-    "team": "Gujarat",
-    "g": 4,
-    "s": 3,
-    "b": 9,
-    "t": 16
+    "team": "Delhi",
+    "g": 3,
+    "s": 8,
+    "b": 20,
+    "t": 31
    },
    {
     "team": "Andhra Pradesh",
@@ -123,11 +137,18 @@
     "t": 12
    },
    {
-    "team": "Delhi",
+    "team": "Chhattisgarh",
     "g": 2,
-    "s": 7,
-    "b": 15,
-    "t": 24
+    "s": 8,
+    "b": 5,
+    "t": 15
+   },
+   {
+    "team": "Jammu and Kashmir",
+    "g": 2,
+    "s": 3,
+    "b": 5,
+    "t": 10
    },
    {
     "team": "Andaman and Nicobar Islands",
@@ -140,29 +161,8 @@
     "team": "Uttarakhand",
     "g": 2,
     "s": 2,
-    "b": 6,
-    "t": 10
-   },
-   {
-    "team": "Jammu and Kashmir",
-    "g": 2,
-    "s": 2,
-    "b": 5,
-    "t": 9
-   },
-   {
-    "team": "Chandigarh",
-    "g": 2,
-    "s": 1,
-    "b": 8,
+    "b": 7,
     "t": 11
-   },
-   {
-    "team": "Chhattisgarh",
-    "g": 1,
-    "s": 4,
-    "b": 4,
-    "t": 9
    },
    {
     "team": "Arunachal Pradesh",
@@ -175,8 +175,8 @@
     "team": "Jharkhand",
     "g": 1,
     "s": 1,
-    "b": 6,
-    "t": 8
+    "b": 8,
+    "t": 10
    },
    {
     "team": "Bihar",
@@ -189,8 +189,15 @@
     "team": "Himachal Pradesh",
     "g": 0,
     "s": 3,
-    "b": 3,
-    "t": 6
+    "b": 7,
+    "t": 10
+   },
+   {
+    "team": "Mizoram",
+    "g": 0,
+    "s": 1,
+    "b": 2,
+    "t": 3
    },
    {
     "team": "Puducherry",
@@ -198,18 +205,11 @@
     "s": 1,
     "b": 2,
     "t": 3
-   },
-   {
-    "team": "Mizoram",
-    "g": 0,
-    "s": 1,
-    "b": 1,
-    "t": 2
    }
   ]
  },
  "stars": {
-  "after": "after Day 11",
+  "after": "after Day 12",
   "items": [
    {
     "who": "Lodenga Ramu (Telangana)",
