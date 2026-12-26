@@ -191,6 +191,10 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
 #ist{display:flex;flex-direction:column;gap:20px}
 #secTabs{flex-wrap:nowrap}#secTabs .tab{flex:1 1 0;text-align:center;justify-content:center;display:inline-flex;align-items:center;gap:4px;padding:8px 10px}
 @media(max-width:600px){#secTabs{gap:6px}#secTabs .tab{flex-direction:column;gap:0;padding:6px 4px;font-size:12px;line-height:1.2;min-height:0}}
+.recap{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.recap li{padding:10px 12px;border-radius:10px;background:rgba(5,15,40,.4);border:1px solid rgba(242,193,78,.3);font-size:14px}
+.recap .rh{font-weight:700}.recap .rh b{color:#F6DC94}.recap .rf{font-size:13px;color:#DCE6FA;margin-top:3px}
+.recap a{color:#F6DC94;font-size:12px;font-weight:700;margin-left:6px}
 .ikick{text-align:center;line-height:1.35}
 .ikick .kmain{font-size:clamp(15px,2.6vw,19px);font-weight:900;letter-spacing:.06em;text-transform:uppercase;background:linear-gradient(180deg,#FFF0B8,#F2C14E 55%,#CF9625);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px rgba(242,193,78,.35))}
 .ikick .kmain::before{content:"\265B\FE0E  ";color:var(--gold);-webkit-text-fill-color:var(--gold)}
@@ -274,6 +278,11 @@ footer .m{font-size:15px;letter-spacing:.04em}footer .m b{color:var(--gold)}foot
 
   <section class="card hot" id="istDay"><h2><span class="b">&#9200;&#65038;</span>Story of the day <span class="seclab" id="dayLab"></span></h2>
     <div class="cstep"><div class="when">⚡ Upset of the day · clock story</div><div id="upsetBody"></div></div>
+  </section>
+
+  <section class="card" id="istRecap"><h2><span class="b">&#9820;&#65038;</span>Daily recap <span class="seclab" id="recapLab"></span></h2>
+    <p class="stat" id="recapDay"></p>
+    <ol class="recap" id="recapBody"></ol>
   </section>
 
   <section class="card" id="istSched"><h2><span class="b">&#9818;&#65038;</span>When to watch</h2>
@@ -1123,6 +1132,16 @@ const drawSec = () => {
       : "<b>Who can still win:</b> " + (r.inRaceCount <= 6 ? r.inRace.map((x) => esc(x.name.split(",")[0])).join(", ") : r.inRaceCount + " players") + ", with " + r.left + " rounds left.";
   }
   $("raceLine").innerHTML = rl; $("raceLine").hidden = !rl;
+
+  /* daily recap: board 1 of each round on the latest day */
+  $("recapLab").textContent = info.t;
+  const rc = s && s.recap;
+  $("recapDay").innerHTML = rc ? "Top board of every round on " + esc(dlabel(new Date(rc.day + "T12:00:00Z"))) + "." : "After each day of play, the top-board game of every round appears here.";
+  $("recapBody").innerHTML = rc ? rc.games.map((g) => { const W = g.white.split(",")[0], B = g.black.split(",")[0];
+    const what = g.result === "1/2-1/2" ? esc(W) + " drew with " + esc(B) : g.result === "1-0" ? "<b>" + esc(W) + "</b> beat " + esc(B) : "<b>" + esc(B) + "</b> beat " + esc(W);
+    return '<li><div class="rh"><b>R' + g.round + "</b> · " + what + (g.moves ? " in " + g.moves + " moves" : "") + (g.url ? '<a href="' + esc(g.url) + '" target="_blank" rel="noopener">Replay</a>' : "") + "</div>" +
+      '<div class="rf">' + [g.opening].concat(g.facts || []).filter(Boolean).map(esc).join(" · ") + "</div></li>"; }).join("") : "";
+  $("recapBody").hidden = !rc;
 
   /* story of the day */
   $("dayLab").textContent = info.t;
