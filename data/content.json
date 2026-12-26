@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T02:40:27Z",
+ "updatedAt": "2026-12-26T02:34:38Z",
  "content": {
   "events": [
    {
@@ -832,8 +832,13 @@
     "venue": "Indore, Madhya Pradesh",
     "note": "",
     "points": [
+     "**Men's semi-finals (Sat 26 Dec)**: **Tamil Nadu vs Karnataka** and **Railways vs Services**",
+     "**Men's quarter-finals (25 Dec)**: **Karnataka 87–74 Delhi** · **Railways 97–61 Kerala** · **Tamil Nadu 108–66 Haryana** · **Services 85–68 Rajasthan**",
+     "**Women's quarter-finals (25 Dec)**: **Maharashtra 76–54 Karnataka** and **Railways 97–29 Punjab** reach the semi-finals",
+     "Group stage: **Karnataka men** edged **Services 91–87**; **Railways** beat Karnataka **92–53**",
      "State teams from across India compete for the **men's and women's** national titles"
-    ]
+    ],
+    "badge": "Semi-finals set"
    },
    {
     "type": "domestic",
@@ -847,9 +852,11 @@
     "note": "",
     "points": [
      "Season runs **10 Oct – 8 May**; **East Bengal** are defending champions",
+     "**22 Dec**: **FC Goa 2–1 Mohun Bagan** in Margao · Chiki and **Muhammed Nemil** score before Dejan Dražić pulls one back",
+     "Last matchday before the **winter break**: **Bengaluru FC 0–0 Punjab FC**; Bengaluru top the table with **21 points** from 9 games, Mohun Bagan second on 20 from 11",
      "**20 Dec**: **Odisha FC 0–0 Kerala Blasters**",
-     "**17 Dec**: **Bengaluru FC 3–3 East Bengal**, Bengaluru still unbeaten · **Mumbai City 2–2 Mohun Bagan**",
-     "Earlier: **Chennaiyin 2–0 Inter Kashi** (16 Dec) · **Kerala Blasters 0–0 Punjab FC** (14 Dec) · **SC Delhi win 1–0 at Odisha FC** through Mohammed Aimen and go sixth (16 Dec)",
+     "**19 Dec**: **Churchill Brothers 2–1 SC Delhi** in New Delhi, a 96th-minute penalty ending Delhi's seven-match unbeaten run",
+     "**17 Dec**: **Bengaluru FC 3–3 East Bengal** · **Mumbai City 2–2 Mohun Bagan**",
      "ISL Cup final on **8 May 2027**"
     ]
    }
@@ -1263,13 +1270,23 @@
    }
   ],
   "site": {
-   "updated": "25 Dec 2026, 8:11 AM IST",
+   "updated": "26 Dec 2026, 8:15 AM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "26 Dec",
+     "t": "Basketball: Tamil Nadu, Karnataka, Railways and Services reach the men's semi-finals at the Senior Nationals in Indore",
+     "go": "ev-76th-senior-national-basketball-championship"
+    },
+    {
+     "d": "26 Dec",
+     "t": "Football: FC Goa beat Mohun Bagan 2–1 before the ISL winter break; Bengaluru FC stay top",
+     "go": "ev-indian-super-league-2026-27"
+    },
     {
      "d": "24 Dec",
      "t": "Cricket: India beat Sri Lanka by 30 runs in Cuttack to take the T20I series 2–0, Ishan Kishan scoring 82",
@@ -1405,16 +1422,6 @@
      "d": "16 Dec",
      "t": "Cricket: Rohit Sharma's 179 sets up a 96-run win over Sri Lanka, series level at 1–1",
      "go": "ev-india-vs-sri-lanka-2026"
-    },
-    {
-     "d": "16 Dec",
-     "t": "Cricket: Harmanpreet Kaur's 110 gives India Women an 80-run win in the 1st ODI in Paarl",
-     "go": "ev-india-women-tour-of-south-africa"
-    },
-    {
-     "d": "16 Dec",
-     "t": "Khelo India: Telangana women win their first basketball title; Haryana take 11 boxing golds",
-     "go": "outcomes"
     }
    ]
   }
