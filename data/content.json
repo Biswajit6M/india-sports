@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:34:08Z",
+ "updatedAt": "2026-12-27T14:34:33Z",
  "content": {
   "events": [
    {
@@ -833,15 +833,16 @@
     "venue": "Indore, Madhya Pradesh",
     "note": "",
     "points": [
+     "**Women's final (27 Dec)**: **Tamil Nadu 71–61 Kerala**, Tamil Nadu's **first women's national title** · **Pushpa Senthilkumar 29** points",
      "**Men's semi-finals (26 Dec)**: **Tamil Nadu 86–82 Karnataka** · defending champions **Railways 86–77 Services**",
      "**Women's semi-finals (26 Dec)**: **Keralam 110–62 Maharashtra** · **Tamil Nadu 64–57 Railways**",
-     "**Finals (27 Dec)**: men **Tamil Nadu vs Railways**, women **Tamil Nadu vs Keralam**",
+     "**Men's final (27 Dec)**: **Tamil Nadu vs Railways**",
      "**Men's quarter-finals (25 Dec)**: **Karnataka 87–74 Delhi** · **Railways 97–61 Kerala** · **Tamil Nadu 108–66 Haryana** · **Services 85–68 Rajasthan**",
      "**Women's quarter-finals (25 Dec)**: **Maharashtra 76–54 Karnataka** and **Railways 97–29 Punjab** reach the semi-finals",
      "Group stage: **Karnataka men** edged **Services 91–87**; **Railways** beat Karnataka **92–53**",
      "State teams from across India compete for the **men's and women's** national titles"
     ],
-    "badge": "Finals set"
+    "badge": "TN women win maiden title"
    },
    {
     "type": "domestic",
@@ -1140,6 +1141,14 @@
   },
   "recentWins": [
    {
+    "sport": "Billiards",
+    "title": "Kothari wins the Asian billiards title",
+    "text": "**Sourav Kothari** beat Myanmar's **Min Sithu Tun 4–2** in the final of the **Asian Billiards Championship**, adding the Asian crown to his world and national titles this year.",
+    "medal": "Gold",
+    "where": "Bangkok, Thailand",
+    "date": "2026-12-26"
+   },
+   {
     "sport": "Cricket",
     "title": "Women sweep ODIs in South Africa",
     "text": "India beat **South Africa by 154 runs** in Bloemfontein to win the ODI series **3–0**. **Smriti Mandhana (137)** and **Shafali Verma (131)** hit hundreds in **378/5**.",
@@ -1273,13 +1282,22 @@
    }
   ],
   "site": {
-   "updated": "27 Dec 2026, 8:20 AM IST",
+   "updated": "27 Dec 2026, 8:10 PM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "27 Dec",
+     "t": "Basketball: Tamil Nadu beat Kerala 71–61 to win their first women's title at the Senior Nationals in Indore",
+     "go": "ev-76th-senior-national-basketball-championship"
+    },
+    {
+     "d": "27 Dec",
+     "t": "Billiards: Sourav Kothari beats Min Sithu Tun 4–2 to win the Asian Billiards Championship in Bangkok"
+    },
     {
      "d": "27 Dec",
      "t": "Cricket: India Women beat South Africa by 5 wickets in the 1st T20I in Benoni, Shafali Verma 61 not out",
@@ -1415,16 +1433,6 @@
      "d": "18 Dec",
      "t": "Tennis: Hawks beat Falcons 24–21 on day 2 of the World Tennis League",
      "go": "ev-world-tennis-league-2026"
-    },
-    {
-     "d": "17 Dec",
-     "t": "Football: Bengaluru FC and East Bengal draw 3–3 in the ISL",
-     "go": "ev-indian-super-league-2026-27"
-    },
-    {
-     "d": "17 Dec",
-     "t": "Khelo India: Maharashtra lead with 43 golds, Haryana second on 28 after winning both 10m air pistol titles",
-     "go": "mt-title"
     }
    ]
   }
