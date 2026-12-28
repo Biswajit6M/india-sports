@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:34:33Z",
+ "updatedAt": "2026-12-28T02:34:25Z",
  "content": {
   "events": [
    {
@@ -591,15 +591,16 @@
     "venue": "Visakhapatnam · Bengaluru · Ahmedabad · Rajkot · Cuttack · Pune",
     "note": "",
     "points": [
+     "**3rd T20I (27 Dec)**: India win by **17 runs** in Pune to **sweep the T20Is 3–0** · **India 259/6**, Sri Lanka **242** all out in 19.4 overs · **Vaibhav Sooryavanshi 66** off 25, **Tilak Varma 54**, **Shreyas Iyer 51**; Dasun Shanaka 76 off 29",
      "**2nd T20I (24 Dec)**: India win by **30 runs** in Cuttack to **take the T20I series 2–0** with one to play · **India 191/8**, Sri Lanka **161/7** · **Ishan Kishan 82** off 54",
      "**1st T20I (22 Dec)**: India win by **5 wickets** with **21 balls** to spare in Rajkot, reaching **169** in 16.3 overs · **Axar Patel 4/26**, his best T20I figures; **Abhishek Sharma 48** off 19, **Ishan Kishan 41** off 22",
-     "**India won the ODI series 2–1**; the last T20I is in **Pune (27 Dec)**",
+     "**India won the ODI series 2–1** and **swept the T20Is 3–0**",
      "**3rd ODI (19 Dec)**: India win by **9 wickets** in Ahmedabad, chasing 312 · **Shubman Gill 172*** and **Virat Kohli 107***",
      "**Rohit Sharma** is player of the series with **320 runs** and two hundreds",
      "**2nd ODI**: **Rohit Sharma's 179** powers India to **397/8** and a **96-run win**, India's 100th ODI win over Sri Lanka",
      "**1st ODI**: Sri Lanka chase **341** with 47 balls left despite hundreds from **Virat Kohli** and **Rohit Sharma (116)**; Kusal Mendis 123, Pavan Rathnayake 119"
     ],
-    "badge": "India win T20Is 2–0",
+    "badge": "India win T20Is 3–0",
     "sections": [
      {
       "t": "ODIs",
@@ -630,12 +631,13 @@
         "Won by 30 runs · IND 191/8, SL 161/7"
        ],
        [
-        "3rd · Pune",
-        "27 Dec"
+        "3rd · Pune · 27 Dec",
+        "Won by 17 runs · IND 259/6, SL 242"
        ]
       ]
      }
-    ]
+    ],
+    "winner": "India · T20Is 3–0, ODIs 2–1"
    },
    {
     "type": "abroad",
@@ -833,16 +835,18 @@
     "venue": "Indore, Madhya Pradesh",
     "note": "",
     "points": [
+     "**Men's final (27 Dec)**: **Tamil Nadu 63–58 Railways**, beating the defending champions to complete a **men's and women's double**",
      "**Women's final (27 Dec)**: **Tamil Nadu 71–61 Kerala**, Tamil Nadu's **first women's national title** · **Pushpa Senthilkumar 29** points",
+     "**Women's bronze (27 Dec)**: **Railways 101–63 Maharashtra**",
      "**Men's semi-finals (26 Dec)**: **Tamil Nadu 86–82 Karnataka** · defending champions **Railways 86–77 Services**",
      "**Women's semi-finals (26 Dec)**: **Keralam 110–62 Maharashtra** · **Tamil Nadu 64–57 Railways**",
-     "**Men's final (27 Dec)**: **Tamil Nadu vs Railways**",
      "**Men's quarter-finals (25 Dec)**: **Karnataka 87–74 Delhi** · **Railways 97–61 Kerala** · **Tamil Nadu 108–66 Haryana** · **Services 85–68 Rajasthan**",
      "**Women's quarter-finals (25 Dec)**: **Maharashtra 76–54 Karnataka** and **Railways 97–29 Punjab** reach the semi-finals",
      "Group stage: **Karnataka men** edged **Services 91–87**; **Railways** beat Karnataka **92–53**",
      "State teams from across India compete for the **men's and women's** national titles"
     ],
-    "badge": "TN women win maiden title"
+    "badge": "Tamil Nadu win both titles",
+    "winner": "Tamil Nadu · men's and women's titles"
    },
    {
     "type": "domestic",
@@ -1141,6 +1145,14 @@
   },
   "recentWins": [
    {
+    "sport": "Cricket",
+    "title": "India sweep Sri Lanka in T20Is",
+    "text": "India beat **Sri Lanka by 17 runs** in Pune to win the T20I series **3–0**, after taking the ODIs 2–1. **Vaibhav Sooryavanshi 66** off 25 led India to **259/6**.",
+    "medal": "Series 3–0",
+    "where": "Pune",
+    "date": "2026-12-27"
+   },
+   {
     "sport": "Billiards",
     "title": "Kothari wins the Asian billiards title",
     "text": "**Sourav Kothari** beat Myanmar's **Min Sithu Tun 4–2** in the final of the **Asian Billiards Championship**, adding the Asian crown to his world and national titles this year.",
@@ -1282,13 +1294,23 @@
    }
   ],
   "site": {
-   "updated": "27 Dec 2026, 8:10 PM IST",
+   "updated": "28 Dec 2026, 8:04 AM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "28 Dec",
+     "t": "Cricket: India beat Sri Lanka by 17 runs in Pune to sweep the T20I series 3–0, Vaibhav Sooryavanshi 66 off 25",
+     "go": "ev-india-vs-sri-lanka-2026"
+    },
+    {
+     "d": "28 Dec",
+     "t": "Basketball: Tamil Nadu beat Railways 63–58 for the men's title, completing a double at the Senior Nationals in Indore",
+     "go": "ev-76th-senior-national-basketball-championship"
+    },
     {
      "d": "27 Dec",
      "t": "Basketball: Tamil Nadu beat Kerala 71–61 to win their first women's title at the Senior Nationals in Indore",
@@ -1423,16 +1445,6 @@
      "d": "18 Dec",
      "t": "Khelo India: Maharashtra lead with 45 golds, Haryana have 31 and Rajasthan climb to third with 12",
      "go": "mt-title"
-    },
-    {
-     "d": "18 Dec",
-     "t": "Khelo India: 20 Day 8 golds added, with meet records in the men's javelin and high jump",
-     "go": "outcomes"
-    },
-    {
-     "d": "18 Dec",
-     "t": "Tennis: Hawks beat Falcons 24–21 on day 2 of the World Tennis League",
-     "go": "ev-world-tennis-league-2026"
     }
    ]
   }
