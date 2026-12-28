@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T02:34:25Z",
+ "updatedAt": "2026-12-28T14:35:00Z",
  "content": {
   "events": [
    {
@@ -1294,13 +1294,17 @@
    }
   ],
   "site": {
-   "updated": "28 Dec 2026, 8:04 AM IST",
+   "updated": "28 Dec 2026, 8:05 PM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "28 Dec",
+     "t": "Hockey: Punjab beat Odisha 1–0 to win the Senior Women National Championship in Kolkata, Rajwinder Kaur scoring; Maharashtra take bronze"
+    },
     {
      "d": "28 Dec",
      "t": "Cricket: India beat Sri Lanka by 17 runs in Pune to sweep the T20I series 3–0, Vaibhav Sooryavanshi 66 off 25",
@@ -1440,11 +1444,6 @@
     {
      "d": "18 Dec",
      "t": "Squash: India's men win bronze, their first-ever World Team Championships medal, after a 1–2 semi-final loss to France"
-    },
-    {
-     "d": "18 Dec",
-     "t": "Khelo India: Maharashtra lead with 45 golds, Haryana have 31 and Rajasthan climb to third with 12",
-     "go": "mt-title"
     }
    ]
   }
