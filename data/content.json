@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T02:45:00Z",
+ "updatedAt": "2026-12-29T14:35:00Z",
  "content": {
   "events": [
    {
@@ -228,16 +228,13 @@
     "type": "domestic",
     "sport": "Hockey",
     "name": "Hockey India League 2027",
-    "start": "2027-01-01",
-    "end": "2027-01-31",
-    "venue": "Venues to be announced",
+    "start": "2027-01-03",
+    "end": "2027-01-24",
+    "venue": "Olympian Balbir Singh Senior International Hockey Stadium, Mohali, Punjab",
     "note": "",
     "points": [
-     "**Men's and women's** franchise hockey",
-     "Schedule **not announced yet**"
-    ],
-    "tba": true,
-    "when": "January 2027"
+     "Fixtures announced: the **men's and women's** franchise leagues are both in **Mohali**, **3–24 January 2027**"
+    ]
    },
    {
     "type": "intl",
@@ -1303,13 +1300,18 @@
    }
   ],
   "site": {
-   "updated": "29 Dec 2026, 8:15 AM IST",
+   "updated": "29 Dec 2026, 8:05 PM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "29 Dec",
+     "t": "Hockey: Hockey India League 2027 fixtures out, with the men's and women's leagues in Mohali from 3 to 24 January",
+     "go": "ev-hockey-india-league-2027"
+    },
     {
      "d": "29 Dec",
      "t": "Chess: Pranav V wins the World Rapid title in Istanbul, beating Praggnanandhaa in the last round; first Indian winner since Anand in 2017",
@@ -1449,11 +1451,6 @@
      "d": "19 Dec",
      "t": "Tennis: Kites and Eagles finish in the top two at the World Tennis League; the final is on 20 Dec",
      "go": "ev-world-tennis-league-2026"
-    },
-    {
-     "d": "18 Dec",
-     "t": "Badminton: Haryana women and Airports Authority men win the national team titles in Bhubaneswar",
-     "go": "ev-88th-senior-national-badminton-championships"
     }
    ]
   }
