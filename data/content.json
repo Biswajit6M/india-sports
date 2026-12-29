@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T14:35:00Z",
+ "updatedAt": "2026-12-29T02:45:00Z",
  "content": {
   "events": [
    {
@@ -1145,6 +1145,15 @@
   },
   "recentWins": [
    {
+    "sport": "Chess",
+    "title": "Pranav V is World Rapid champion",
+    "text": "45th seed **Pranav V** won the **FIDE World Rapid Championship** in Istanbul, beating **R Praggnanandhaa** in the final round. He is the first Indian to win the open title since **Viswanathan Anand** in 2017.",
+    "medal": "Gold",
+    "tone": "g",
+    "where": "Istanbul, Turkey",
+    "date": "2026-12-28"
+   },
+   {
     "sport": "Cricket",
     "title": "India sweep Sri Lanka in T20Is",
     "text": "India beat **Sri Lanka by 17 runs** in Pune to win the T20I series **3–0**, after taking the ODIs 2–1. **Vaibhav Sooryavanshi 66** off 25 led India to **259/6**.",
@@ -1294,13 +1303,18 @@
    }
   ],
   "site": {
-   "updated": "28 Dec 2026, 8:05 PM IST",
+   "updated": "29 Dec 2026, 8:15 AM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "29 Dec",
+     "t": "Chess: Pranav V wins the World Rapid title in Istanbul, beating Praggnanandhaa in the last round; first Indian winner since Anand in 2017",
+     "go": "outcomes"
+    },
     {
      "d": "28 Dec",
      "t": "Hockey: Punjab beat Odisha 1–0 to win the Senior Women National Championship in Kolkata, Rajwinder Kaur scoring; Maharashtra take bronze"
@@ -1440,10 +1454,6 @@
      "d": "18 Dec",
      "t": "Badminton: Haryana women and Airports Authority men win the national team titles in Bhubaneswar",
      "go": "ev-88th-senior-national-badminton-championships"
-    },
-    {
-     "d": "18 Dec",
-     "t": "Squash: India's men win bronze, their first-ever World Team Championships medal, after a 1–2 semi-final loss to France"
     }
    ]
   }
