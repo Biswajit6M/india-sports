@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T14:35:00Z",
+ "updatedAt": "2026-12-30T02:33:44Z",
  "content": {
   "events": [
    {
@@ -727,9 +727,10 @@
     "venue": "Gqeberha · Paarl · Cape Town · Bloemfontein · Benoni · Potchefstroom",
     "note": "",
     "points": [
+     "**2nd T20I (29 Dec)**: South Africa win by **29 runs** in Potchefstroom to **level the series 1–1** · South Africa **179/6**, India **150/9** · **Marizanne Kapp 71** off 39, five wickets for **Chloe Tryon**; Amanjot Kaur 39*, Smriti Mandhana 27",
+     "**3rd T20I** decider in **Potchefstroom** on **30 Dec**",
      "**1st T20I (26 Dec)**: India win by **5 wickets** with **15 balls** to spare in Benoni · South Africa **157/9**, India **159/5** in 17.3 overs · **Shafali Verma 61*** off 45, Harmanpreet Kaur 34; Marizanne Kapp 2/34",
      "**3rd ODI (22 Dec)**: India win by **154 runs** in Bloemfontein to **sweep the series 3–0** · **Smriti Mandhana 137** and **Shafali Verma 131** (her maiden ODI hundred) in **378/5**; South Africa **224** all out",
-     "Two more **T20Is** in **Potchefstroom (29 and 30 Dec)**",
      "**2nd ODI (19 Dec)**: India win by **130 runs** in Cape Town to **take the series 2–0** · **Sayali Satghare 4/43**",
      "**India 366/5**: **Harmanpreet Kaur** falls just short of a hundred, **Richa Ghosh 79*** off 47, **Shafali Verma 75**, **Smriti Mandhana 66**",
      "**1st ODI (16 Dec)**: India win by **80 runs** in Paarl · **Harmanpreet Kaur 110** off 103, **Shree Charani 3/17**",
@@ -737,8 +738,7 @@
      "**Day 3**: India all out for **457**, a **181-run lead** · **Harmanpreet Kaur 131** (maiden Test hundred), **Smriti Mandhana 95**, **Richa Ghosh 88** · debutant Caitlin Wyngaard **5/77**",
      "**Day 3**: South Africa **159/2** at stumps (Wolvaardt 70, Candler 54)",
      "**Day 1**: South Africa **276 all out** (Kapp 60, Luus 51) · **Sayali Satghare 4/52**, **Sneh Rana 3/75**",
-     "**Smriti Mandhana** debuts as Test captain and leads all three formats",
-     "ODIs count for the **ICC Women's Championship**"
+     "**Smriti Mandhana** debuts as Test captain and leads all three formats"
     ],
     "sections": [
      {
@@ -775,8 +775,8 @@
         "Won by 5 wkts · SA 157/9, IND 159/5"
        ],
        [
-        "2nd T20I · Potchefstroom",
-        "29 Dec"
+        "2nd T20I · Potchefstroom · 29 Dec",
+        "Lost by 29 runs · SA 179/6, IND 150/9"
        ],
        [
         "3rd T20I · Potchefstroom",
@@ -785,7 +785,7 @@
       ]
      }
     ],
-    "badge": "India lead T20Is 1–0"
+    "badge": "T20Is level 1–1"
    },
    {
     "type": "abroad",
@@ -1300,13 +1300,23 @@
    }
   ],
   "site": {
-   "updated": "29 Dec 2026, 8:05 PM IST",
+   "updated": "30 Dec 2026, 8:05 AM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "30 Dec",
+     "t": "Chess: Arjun Erigaisi 4th and Praggnanandhaa 6th after day 1 of the World Blitz in Istanbul, Pragg beating Carlsen; Hans Niemann leads",
+     "go": "outcomes"
+    },
+    {
+     "d": "30 Dec",
+     "t": "Cricket: South Africa beat India Women by 29 runs in the 2nd T20I in Potchefstroom to level the series 1–1, Marizanne Kapp 71",
+     "go": "ev-india-women-tour-of-south-africa"
+    },
     {
      "d": "29 Dec",
      "t": "Hockey: Hockey India League 2027 fixtures out, with the men's and women's leagues in Mohali from 3 to 24 January",
@@ -1441,16 +1451,6 @@
      "d": "19 Dec",
      "t": "Cricket: Gill's 172* and Kohli's 107* seal a nine-wicket win and a 2–1 ODI series over Sri Lanka",
      "go": "ev-india-vs-sri-lanka-2026"
-    },
-    {
-     "d": "19 Dec",
-     "t": "Cricket: India Women win by 130 runs in Cape Town to take the ODI series with a match to spare",
-     "go": "ev-india-women-tour-of-south-africa"
-    },
-    {
-     "d": "19 Dec",
-     "t": "Tennis: Kites and Eagles finish in the top two at the World Tennis League; the final is on 20 Dec",
-     "go": "ev-world-tennis-league-2026"
     }
    ]
   }
