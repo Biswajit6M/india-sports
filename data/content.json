@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T02:45:00Z",
+ "updatedAt": "2026-12-31T14:33:38Z",
  "content": {
   "events": [
    {
@@ -1302,13 +1302,17 @@
    }
   ],
   "site": {
-   "updated": "31 Dec 2026, 8:15 AM IST",
+   "updated": "31 Dec 2026, 8:03 PM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "31 Dec",
+     "t": "Cycling: Rajasthan win the overall title at the 31st National Road Cycling Championships in Coimbatore, with Haryana runners-up"
+    },
     {
      "d": "31 Dec",
      "t": "Cricket: South Africa beat India Women by 7 wickets in the 3rd T20I in Potchefstroom to win the series 2–1; India won the ODIs 3–0",
@@ -1448,11 +1452,6 @@
      "d": "20 Dec",
      "t": "Football: Odisha FC and Kerala Blasters draw 0–0 in the ISL",
      "go": "ev-indian-super-league-2026-27"
-    },
-    {
-     "d": "19 Dec",
-     "t": "Khelo India: Maharashtra lead with 46 golds, Haryana close in on 35 and Rajasthan stay third with 14",
-     "go": "mt-title"
     }
    ]
   }
