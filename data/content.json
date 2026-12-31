@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:33:40Z",
+ "updatedAt": "2026-12-31T02:45:00Z",
  "content": {
   "events": [
    {
@@ -728,8 +728,9 @@
     "venue": "Gqeberha · Paarl · Cape Town · Bloemfontein · Benoni · Potchefstroom",
     "note": "",
     "points": [
+     "**3rd T20I (30 Dec)**: South Africa win by **7 wickets** with 16 balls to spare in Potchefstroom to **take the T20Is 2–1** · India **134/7**, South Africa **136/3** (17.2 ov) · **Sune Luus 66***, **Laura Wolvaardt 54**, **Tumi Sekhukhune 4/20**; Smriti Mandhana 37",
+     "**Tour result**: India **swept the ODIs 3–0**, the Test was drawn and South Africa **won the T20Is 2–1** · Player of the T20I series: **Marizanne Kapp**",
      "**2nd T20I (29 Dec)**: South Africa win by **29 runs** in Potchefstroom to **level the series 1–1** · South Africa **179/6**, India **150/9** · **Marizanne Kapp 71** off 39, five wickets for **Chloe Tryon**; Amanjot Kaur 39*, Smriti Mandhana 27",
-     "**3rd T20I** decider in **Potchefstroom** on **30 Dec**, starting **9:30 PM IST**",
      "**1st T20I (26 Dec)**: India win by **5 wickets** with **15 balls** to spare in Benoni · South Africa **157/9**, India **159/5** in 17.3 overs · **Shafali Verma 61*** off 45, Harmanpreet Kaur 34; Marizanne Kapp 2/34",
      "**3rd ODI (22 Dec)**: India win by **154 runs** in Bloemfontein to **sweep the series 3–0** · **Smriti Mandhana 137** and **Shafali Verma 131** (her maiden ODI hundred) in **378/5**; South Africa **224** all out",
      "**2nd ODI (19 Dec)**: India win by **130 runs** in Cape Town to **take the series 2–0** · **Sayali Satghare 4/43**",
@@ -738,7 +739,6 @@
      "**Test drawn**: set **178** in 28 overs, India finished **103/6**; Nonkululeko Mlaba 3/16. Harmanpreet Kaur was player of the match",
      "**Day 3**: India all out for **457**, a **181-run lead** · **Harmanpreet Kaur 131** (maiden Test hundred), **Smriti Mandhana 95**, **Richa Ghosh 88** · debutant Caitlin Wyngaard **5/77**",
      "**Day 3**: South Africa **159/2** at stumps (Wolvaardt 70, Candler 54)",
-     "**Day 1**: South Africa **276 all out** (Kapp 60, Luus 51) · **Sayali Satghare 4/52**, **Sneh Rana 3/75**",
      "**Smriti Mandhana** debuts as Test captain and leads all three formats"
     ],
     "sections": [
@@ -780,13 +780,14 @@
         "Lost by 29 runs · SA 179/6, IND 150/9"
        ],
        [
-        "3rd T20I · Potchefstroom",
-        "30 Dec · 9:30 PM IST"
+        "3rd T20I · Potchefstroom · 30 Dec",
+        "Lost by 7 wkts · IND 134/7, SA 136/3"
        ]
       ]
      }
     ],
-    "badge": "T20Is level 1–1"
+    "badge": "SA win T20Is 2–1",
+    "winner": "India ODIs 3–0 · SA T20Is 2–1"
    },
    {
     "type": "abroad",
@@ -1301,13 +1302,23 @@
    }
   ],
   "site": {
-   "updated": "30 Dec 2026, 8:10 PM IST",
+   "updated": "31 Dec 2026, 8:15 AM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "31 Dec",
+     "t": "Cricket: South Africa beat India Women by 7 wickets in the 3rd T20I in Potchefstroom to win the series 2–1; India won the ODIs 3–0",
+     "go": "ev-india-women-tour-of-south-africa"
+    },
+    {
+     "d": "31 Dec",
+     "t": "Chess: Magnus Carlsen wins the World Blitz title in Istanbul, beating Ediz Gurel in the final; no Indian reached the semi-finals",
+     "go": "outcomes"
+    },
     {
      "d": "30 Dec",
      "t": "Chess: Arjun Erigaisi 4th and Praggnanandhaa 6th after day 1 of the World Blitz in Istanbul, Pragg beating Carlsen; Hans Niemann leads",
@@ -1442,16 +1453,6 @@
      "d": "19 Dec",
      "t": "Khelo India: Maharashtra lead with 46 golds, Haryana close in on 35 and Rajasthan stay third with 14",
      "go": "mt-title"
-    },
-    {
-     "d": "19 Dec",
-     "t": "Khelo India: 16 Day 9 golds added, with four meet records in athletics",
-     "go": "outcomes"
-    },
-    {
-     "d": "19 Dec",
-     "t": "Cricket: Gill's 172* and Kohli's 107* seal a nine-wicket win and a 2–1 ODI series over Sri Lanka",
-     "go": "ev-india-vs-sri-lanka-2026"
     }
    ]
   }
