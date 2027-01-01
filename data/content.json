@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T14:33:38Z",
+ "updatedAt": "2027-01-01T02:34:38Z",
  "content": {
   "events": [
    {
@@ -1144,6 +1144,14 @@
   },
   "recentWins": [
    {
+    "sport": "Throwball",
+    "title": "India win both Throwball Cup titles",
+    "text": "India won the **men's and women's titles** at the **Throwball International Cup 2026** in Itanagar, the men beating **Bangladesh** in the final.",
+    "medal": "2 titles",
+    "where": "Itanagar, Arunachal Pradesh",
+    "date": "2026-12-29"
+   },
+   {
     "sport": "Chess",
     "title": "Pranav V is World Rapid champion",
     "text": "45th seed **Pranav V** won the **FIDE World Rapid Championship** in Istanbul, beating **R Praggnanandhaa** in the final round. He is the first Indian to win the open title since **Viswanathan Anand** in 2017.",
@@ -1302,13 +1310,22 @@
    }
   ],
   "site": {
-   "updated": "31 Dec 2026, 8:03 PM IST",
+   "updated": "1 Jan 2027, 8:15 AM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "1 Jan",
+     "t": "Throwball: India win both the men's and women's titles at the Throwball International Cup in Itanagar, the men beating Bangladesh in the final",
+     "go": "outcomes"
+    },
+    {
+     "d": "1 Jan",
+     "t": "Cricket: India's men qualify directly for the T20 event at the LA 2028 Olympics, according to the ICC"
+    },
     {
      "d": "31 Dec",
      "t": "Cycling: Rajasthan win the overall title at the 31st National Road Cycling Championships in Coimbatore, with Haryana runners-up"
@@ -1442,16 +1459,6 @@
     {
      "d": "20 Dec",
      "t": "Archery: India reach 8 golds at the Asian Youth Championships in Sharjah, three each for Nishtha Gupta and Devansh Singh"
-    },
-    {
-     "d": "20 Dec",
-     "t": "Tennis: Kites beat Eagles 21–15 to defend their World Tennis League title",
-     "go": "ev-world-tennis-league-2026"
-    },
-    {
-     "d": "20 Dec",
-     "t": "Football: Odisha FC and Kerala Blasters draw 0–0 in the ISL",
-     "go": "ev-indian-super-league-2026-27"
     }
    ]
   }
