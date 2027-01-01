@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T02:34:38Z",
+ "updatedAt": "2027-01-01T14:34:03Z",
  "content": {
   "events": [
    {
@@ -233,6 +233,9 @@
     "venue": "Olympian Balbir Singh Senior International Hockey Stadium, Mohali, Punjab",
     "note": "",
     "points": [
+     "**Opening day (3 Jan)**: **Hyderabad Toofans vs APL Pipers** in the men's league; **APL Pipers vs Ranchi** in the women's",
+     "**Five** men's teams and **four** women's teams; entry to all matches is **free**",
+     "Women's final on **17 Jan**; men's bronze and gold-medal matches on **24 Jan**",
      "Fixtures announced: the **men's and women's** franchise leagues are both in **Mohali**, **3–24 January 2027**"
     ]
    },
@@ -851,7 +854,7 @@
     "type": "domestic",
     "sport": "Football",
     "name": "Indian Super League 2026–27",
-    "badge": "Season in progress",
+    "badge": "Winter break",
     "level": "ISL · 13th season",
     "start": "2026-10-10",
     "end": "2027-05-08",
@@ -859,6 +862,7 @@
     "note": "",
     "points": [
      "Season runs **10 Oct – 8 May**; **East Bengal** are defending champions",
+     "**Phase 2** starts on **22 Jan** with **Punjab FC vs NorthEast United** in Delhi; the **Kolkata derby** is on **28 Feb** and the playoffs begin on **24 Apr**",
      "**22 Dec**: **FC Goa 2–1 Mohun Bagan** in Margao · Chiki and **Muhammed Nemil** score before Dejan Dražić pulls one back",
      "Last matchday before the **winter break**: **Bengaluru FC 0–0 Punjab FC**; Bengaluru top the table with **21 points** from 9 games, Mohun Bagan second on 20 from 11",
      "**20 Dec**: **Odisha FC 0–0 Kerala Blasters**",
@@ -1310,13 +1314,23 @@
    }
   ],
   "site": {
-   "updated": "1 Jan 2027, 8:15 AM IST",
+   "updated": "1 Jan 2027, 8:04 PM IST",
    "maintenance": {
     "on": false,
     "title": "Tracker under maintenance",
     "msg": "We're updating scores and layout. Some numbers may be out of date until we're back, usually within the hour."
    },
    "changes": [
+    {
+     "d": "1 Jan",
+     "t": "Hockey: Hockey India League opens in Mohali on 3 Jan with Hyderabad Toofans vs APL Pipers (men) and APL Pipers vs Ranchi (women)",
+     "go": "ev-hockey-india-league-2027"
+    },
+    {
+     "d": "1 Jan",
+     "t": "Football: ISL is on its winter break; Phase 2 starts on 22 Jan with Punjab FC vs NorthEast United in Delhi",
+     "go": "ev-indian-super-league-2026-27"
+    },
     {
      "d": "1 Jan",
      "t": "Throwball: India win both the men's and women's titles at the Throwball International Cup in Itanagar, the men beating Bangladesh in the final",
@@ -1451,14 +1465,6 @@
      "d": "20 Dec",
      "t": "Khelo India: 34 Day 10 golds added, with meet records for Ranjana Yadav and Sakshi",
      "go": "outcomes"
-    },
-    {
-     "d": "20 Dec",
-     "t": "Cricket: India win the Under-19 Women's T20 Asia Cup, beating Sri Lanka by 65 runs in Dubai"
-    },
-    {
-     "d": "20 Dec",
-     "t": "Archery: India reach 8 golds at the Asian Youth Championships in Sharjah, three each for Nishtha Gupta and Devansh Singh"
     }
    ]
   }
